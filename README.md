@@ -1,58 +1,58 @@
 # Log Belanja FLOP (testnet)
 
-> Update terakhir: **2026-12-18 23:24:14** WIB
+> Update terakhir: **2026-12-18 23:40:33** WIB
 
 ## Ringkasan
 
 | | Sukses | Gagal | FLOP |
 |:---|---:|---:|---:|
-| Claim | 42 | 16 | +210 |
-| Spend | 0 | 0 | -0 |
+| Claim | 43 | 17 | +215 |
+| Spend | 1 | 0 | -1.6851 |
 | Recover | 0 | 0 | |
 
 ## Log detail per hari
 
 | Tanggal | File | Wallet |
 |:---|:---|---:|
-| 2026-12-18 | [2026-12-18.md](log/2026-12-18.md) | 58 |
+| 2026-12-18 | [2026-12-18.md](log/2026-12-18.md) | 61 |
 
 ## Ditahan sebelum aksi
 
 | Penahan | Kali |
 |:---|---:|
-| R02 fee | 195 |
+| R02 fee | 235 |
 
 ## 30 aksi terakhir
 
 | No | Waktu | Wallet | State | Aksi | Hasil | FLOP | Saldo | Durasi | Tx |
 |---:|:---|:---|:---|:---:|:---|---:|:---|---:|:---|
-| 58 | 2026-12-18 23:22:42 | `alapberjaya` | ST1 BARU T0 | CLAIM | BELUM CAIR - lihat respon | - | 0 → 0 | 6s | - |
-| 57 | 2026-12-18 23:21:32 | `adisumatra9` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 57s | `0x8054dfc663c1…` |
-| 56 | 2026-12-18 23:20:53 | `anggrekpertala` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 124s | `0xb81dfe9d3c10…` |
-| 55 | 2026-12-18 23:20:14 | `arjunamerdeka` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 20s | `0x3fda5bb018ce…` |
-| 54 | 2026-12-18 23:18:43 | `akasiaberjaya` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 225s | `0x514362265cef…` |
-| 53 | 2026-12-18 23:15:58 | `antarejapersada` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 313s | `0x9b31a89ae705…` |
-| 52 | 2026-12-18 23:15:29 | `anoanagari` | ST1 BARU T0 | CLAIM | BELUM CAIR - lihat respon | - | 0 → 0 | 6s | - |
-| 51 | 2026-12-18 23:14:39 | `akasiacahaya` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 64s | `0x4f35e23d0c4b…` |
-| 50 | 2026-12-18 23:13:13 | `angkasaintan` | ST1 BARU T0 | CLAIM | BELUM CAIR - lihat respon | - | 0 → 0 | 6s | - |
-| 49 | 2026-12-18 23:12:42 | `abimanyugemilang` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 448s | `0x684360fc32cd…` |
-| 48 | 2026-12-18 23:12:01 | `angkasasurya` | ST1 BARU T0 | CLAIM | BELUM CAIR - lihat respon | - | 0 → 0 | 5s | - |
-| 47 | 2026-12-18 23:11:22 | `anggreknagari` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 483s | `0x5cc5815f1b18…` |
-| 46 | 2026-12-18 23:10:54 | `anggatoba9` | ST1 BARU T0 | CLAIM | RATE LIMIT 429 | - | 0 → 0 | 131s | - |
-| 45 | 2026-12-18 23:10:52 | `apexmorrison` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 216s | `0x67fe6efb859b…` |
-| 44 | 2026-12-18 23:10:49 | `abigail46viper` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 267s | `0x1a4c26e7289d…` |
-| 43 | 2026-12-18 23:10:11 | `adlerbecker` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 23s | `0xd40487eee1bc…` |
-| 42 | 2026-12-18 23:09:42 | `agungbrio` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 338s | `0x1a4c26e7289d…` |
-| 41 | 2026-12-18 23:09:01 | `angkasapersada` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 91s | `0xd40487eee1bc…` |
-| 40 | 2026-12-18 23:08:41 | `angkasayudha` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 419s | `0x4f35e23d0c4b…` |
-| 39 | 2026-12-18 23:08:28 | `akasiapermai` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 647s | `0x1c1b2a5bedac…` |
-| 38 | 2026-12-18 23:08:10 | `auroragoh` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 59s | `0xa1bad12d0f9f…` |
-| 37 | 2026-12-18 23:07:52 | `adlerherzog` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 301s | `0x19ad8fa664bd…` |
-| 36 | 2026-12-18 23:06:15 | `alphasejahtera` | ST1 BARU T0 | CLAIM | ANTRIAN PENUH (capacity full) | - | 0 → 0 | 1077s | - |
-| 35 | 2026-12-18 23:06:07 | `adlerkoenig` | ST1 BARU T0 | CLAIM | RATE LIMIT 429 | - | 0 → 0 | 404s | - |
+| 61 | 2026-12-18 23:30:04 | `adisumatra9` | ST2 PUNYA T0 | SPEND | OK | 1.6851 | 5 → 2.1719 | 628s | - |
+| 60 | 2026-12-18 23:22:42 | `alapberjaya` | ST1 BARU T0 | CLAIM | BELUM CAIR - lihat respon | - | 0 → 0 | 6s | - |
+| 59 | 2026-12-18 23:21:32 | `adisumatra9` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 57s | `0x8054dfc663c1…` |
+| 58 | 2026-12-18 23:20:53 | `anggrekpertala` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 124s | `0xb81dfe9d3c10…` |
+| 57 | 2026-12-18 23:20:14 | `arjunamerdeka` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 20s | `0x3fda5bb018ce…` |
+| 56 | 2026-12-18 23:18:43 | `akasiaberjaya` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 225s | `0x514362265cef…` |
+| 55 | 2026-12-18 23:15:58 | `antarejapersada` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 313s | `0x9b31a89ae705…` |
+| 54 | 2026-12-18 23:15:52 | `arjunapertala` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 540s | `0x2f816acd0b3f…` |
+| 53 | 2026-12-18 23:15:29 | `anoanagari` | ST1 BARU T0 | CLAIM | BELUM CAIR - lihat respon | - | 0 → 0 | 6s | - |
+| 52 | 2026-12-18 23:14:39 | `akasiacahaya` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 64s | `0x4f35e23d0c4b…` |
+| 51 | 2026-12-18 23:13:13 | `angkasaintan` | ST1 BARU T0 | CLAIM | BELUM CAIR - lihat respon | - | 0 → 0 | 6s | - |
+| 50 | 2026-12-18 23:12:42 | `abimanyugemilang` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 448s | `0x684360fc32cd…` |
+| 49 | 2026-12-18 23:12:01 | `angkasasurya` | ST1 BARU T0 | CLAIM | BELUM CAIR - lihat respon | - | 0 → 0 | 5s | - |
+| 48 | 2026-12-18 23:11:22 | `anggreknagari` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 483s | `0x5cc5815f1b18…` |
+| 47 | 2026-12-18 23:10:54 | `anggatoba9` | ST1 BARU T0 | CLAIM | RATE LIMIT 429 | - | 0 → 0 | 131s | - |
+| 46 | 2026-12-18 23:10:52 | `apexmorrison` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 216s | `0x67fe6efb859b…` |
+| 45 | 2026-12-18 23:10:49 | `abigail46viper` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 267s | `0x1a4c26e7289d…` |
+| 44 | 2026-12-18 23:10:11 | `adlerbecker` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 23s | `0xd40487eee1bc…` |
+| 43 | 2026-12-18 23:09:42 | `agungbrio` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 338s | `0x1a4c26e7289d…` |
+| 42 | 2026-12-18 23:09:01 | `angkasapersada` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 91s | `0xd40487eee1bc…` |
+| 41 | 2026-12-18 23:08:41 | `angkasayudha` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 419s | `0x4f35e23d0c4b…` |
+| 40 | 2026-12-18 23:08:28 | `akasiapermai` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 647s | `0x1c1b2a5bedac…` |
+| 39 | 2026-12-18 23:08:10 | `auroragoh` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 59s | `0xa1bad12d0f9f…` |
+| 38 | 2026-12-18 23:07:52 | `adlerherzog` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 301s | `0x19ad8fa664bd…` |
+| 37 | 2026-12-18 23:06:15 | `alphasejahtera` | ST1 BARU T0 | CLAIM | ANTRIAN PENUH (capacity full) | - | 0 → 0 | 1077s | - |
+| 36 | 2026-12-18 23:06:07 | `adlerkoenig` | ST1 BARU T0 | CLAIM | RATE LIMIT 429 | - | 0 → 0 | 404s | - |
+| 35 | 2026-12-18 23:05:36 | `agung66makmur` | ST1 BARU T0 | CLAIM | ANTRIAN PENUH (capacity full) | - | 0 → 0 | 1118s | - |
 | 34 | 2026-12-18 23:05:21 | `antarejapermata` | ST1 BARU T0 | CLAIM | ANTRIAN PENUH (capacity full) | - | 0 → 0 | 425s | - |
 | 33 | 2026-12-18 23:05:14 | `adipatiperkasa` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 319s | `0xd40487eee1bc…` |
 | 32 | 2026-12-18 23:05:03 | `abimanyuteguh` | ST1 BARU T0 | CLAIM | RATE LIMIT 429 | - | 0 → 0 | 63s | - |
-| 31 | 2026-12-18 23:04:42 | `anoawira` | ST1 BARU T0 | CLAIM | OK | 5 | 0 → 5 | 324s | `0x01015568c36e…` |
-| 30 | 2026-12-18 23:04:18 | `admiralfletcher` | ST1 BARU T0 | CLAIM | ANTRIAN PENUH (capacity full) | - | 0 → 0 | 1074s | - |
-| 29 | 2026-12-18 23:03:30 | `apexporter` | ST1 BARU T0 | CLAIM | RATE LIMIT 429 | - | 0 → 0 | 63s | - |
