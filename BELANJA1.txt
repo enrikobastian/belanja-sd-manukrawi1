@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 06:01:32
-hari ini: sukses 8 | gagal 13 | belum diverifikasi 1 | ke miner 5.68 | grant 60.00 | fee hangus ±23.43
+BELANJA1 | update 2026-12-19 06:03:48
+hari ini: sukses 9 | gagal 13 | belum diverifikasi 0 | ke miner 6.29 | grant 60.00 | fee hangus ±23.43
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -31,13 +31,13 @@ total selisih akun yang sudah selesai: +28.99 FLOP
 
 --- 2026-12-19 ----------------------------------------
 
-#23  05:47  abimanyubudiman  [BELUM DIVERIFIKASI]
+#23  05:47  abimanyubudiman  [SUKSES]
   wallet : 5F93iKQGmJ...exDNpd
-  miner  : edge-02.f.tensormesh.app
+  miner  : edge-02.f.tensormesh.app (5Fs8Yr6E34...i6oms2)
   model  : qwen/qwen3-14b
-  spend  : bayar 0.71 | fee 0.84 | 565s
+  spend  : bayar 0.71 | ke miner 0.61 | fee 0.84 | 565s
   saldo  : 5.00 -> 3.44
-  channel: belum terbaca / -
+  channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xc4e7f43388f15a9eb49cc905631bddab187e9204919fbf7258719bd06ac92031
 
 #22  05:27  abimanyuberwibawa  [GAGAL]

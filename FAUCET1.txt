@@ -1,5 +1,5 @@
-FAUCET1 | update 2026-12-19 06:01:36
-total wallet: 1000 | siap belanja (>=3 FLOP): 983 | total FLOP: 4960.72
+FAUCET1 | update 2026-12-19 06:03:51
+total wallet: 1000 | siap belanja (>=3 FLOP): 983 | total FLOP: 4959.27
 sumber: faucet resmi FLOP lewat @flop-labs/sdk
 
 === 30 CLAIM TERAKHIR ====
@@ -43,7 +43,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   wallet : 5HonKVYXNc...bQAHXJ
   jenis  : claim pertama
   hasil  : +5 FLOP | 209s
-  saldo  : 5 FLOP (sekarang, dari chain)
+  saldo  : 3.55 FLOP (sekarang, dari chain)
 
 12-19 00:37  adlerbecker  [SUKSES]
   wallet : 5DvPda2Qk5...ncL14J
@@ -215,7 +215,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
  981  04:32:57  abimanyuagung              13.56  5D1pkq6pTo...wbRumi
  980  01:59:21  aarontoyota32              13.55  5CcDdaytyt...GmrnTZ
  979  01:57:52  aaron90kingfisher          13.57  5Ek3sveuda...RX1mrY
- 978  01:23:21  abimanyucahaya              5.00  5HonKVYXNc...bQAHXJ
+ 978  01:23:21  abimanyucahaya              3.55  5HonKVYXNc...bQAHXJ
  977  00:37:44  adlerbecker                10.27  5DvPda2Qk5...ncL14J
 
 --- 2026-12-18 ------------------------------
