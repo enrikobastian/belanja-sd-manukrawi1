@@ -1,13 +1,12 @@
-STATUS | update 2026-12-19 03:02:28 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 03:04:46 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
 SEDANG DIKERJAKAN: 0 akun
   folder    wallet                 aksi    menit  channel
   (tidak ada)
 
-CHANNEL (diperiksa 03:02:26)
-  wallet: 12 | sukses: 4 | refund: 9 | menunggu: 0 | terkunci: 1
-  terkunci: abigail24challenger (1 channel)
+CHANNEL (diperiksa 03:03:53)
+  wallet: 12 | sukses: 4 | refund: 10 | menunggu: 0 | terkunci: 0
 
 BOT HIDUP
   bot              jumlah  menit
