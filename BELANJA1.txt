@@ -1,4 +1,4 @@
-BELANJA1 | update 2026-12-19 01:57:07
+BELANJA1 | update 2026-12-19 01:57:24
 hari ini: sukses 1 | gagal 2 | belum diverifikasi 0 | ke miner 1.69 | grant 10.00 | fee hangus ±4.80
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
@@ -38,11 +38,11 @@ SUKSES = FLOPScan menyatakan PAID
 
 --- 2026-12-18 ----------------------------------------
 
-#1  23:30  adisumatra9  [BELUM DIVERIFIKASI]
+#1  23:30  adisumatra9  [SUKSES]
   wallet : 5Co8jHsefq...6GQ5kp
-  miner  : flop.leccaventures.com
+  miner  : flop.leccaventures.com (5FZAzdnV1u...tGbgHu)
   model  : qwen/qwen3-14b
-  spend  : bayar 1.98 | fee 0.85 | 628s
+  spend  : bayar 1.98 | ke miner 1.69 | fee 0.85 | 628s
   saldo  : 5.00 -> 2.17
-  channel: belum terbaca / -
+  channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xca1b53d270bd5252a35ed4953fe1b720e7c4564487bfa7b2a71d7dc733bfa967
