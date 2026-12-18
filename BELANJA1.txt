@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 06:10:38
-hari ini: sukses 9 | gagal 13 | belum diverifikasi 0 | ke miner 6.29 | grant 60.00 | fee hangus ±23.43
+BELANJA1 | update 2026-12-19 06:11:05
+hari ini: sukses 9 | gagal 14 | belum diverifikasi 0 | ke miner 6.29 | grant 60.00 | fee hangus ±25.58
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -24,14 +24,15 @@ abimanyuberdaya          5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyubudiman          5.00      0   3.44    -1.56    1/0    BONCOS
 adipatimahkota           5.00      0   3.06    -1.94    0/1    BONCOS
 anggreknagari            5.00      0   2.89    -2.11    0/1    BONCOS
+abimanyubestari          5.00      0   2.85    -2.15    0/1    BONCOS
 abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
 abigail24challenger      5.00      0   2.82    -2.18    0/1    BONCOS
 abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +28.99 FLOP
+total selisih akun yang sudah selesai: +26.84 FLOP
 
 --- 2026-12-19 ----------------------------------------
 
-#23  05:47  abimanyubudiman  [SUKSES]
+#24  05:47  abimanyubudiman  [SUKSES]
   wallet : 5F93iKQGmJ...exDNpd
   miner  : edge-02.f.tensormesh.app (5Fs8Yr6E34...i6oms2)
   model  : qwen/qwen3-14b
@@ -39,6 +40,16 @@ total selisih akun yang sudah selesai: +28.99 FLOP
   saldo  : 5.00 -> 3.44
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xc4e7f43388f15a9eb49cc905631bddab187e9204919fbf7258719bd06ac92031
+
+#23  05:35  abimanyubestari  [GAGAL]
+  wallet : 5CmM3n5Mip...BypdaU
+  miner  : edge-24.f.tensormesh.app
+  model  : qwen/qwen3-14b
+  spend  : bayar 0.60 | fee hangus ±2.15 | 2100s
+  saldo  : 5.00 -> 2.85
+  channel: belum terbaca / -
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0xff605aabcf75f2e86bb9400cf2b8e460096ac9f52b13ee061f36b7fce84f7b20
+  sebab  : SESI DI-REFUND - jaringan tidak bayar
 
 #22  05:27  abimanyuberwibawa  [GAGAL]
   wallet : 5GGgdWYtUU...TqbT8U
