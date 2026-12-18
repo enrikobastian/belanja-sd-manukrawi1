@@ -1,20 +1,20 @@
 # Log Belanja FLOP (testnet)
 
-> Update terakhir: **2026-12-19 01:15:12** WIB
+> Update terakhir: **2026-12-19 01:18:11** WIB
 
 ## Ringkasan
 
 | | Sukses | Gagal | FLOP |
 |:---|---:|---:|---:|
 | Claim | 44 | 17 | +225 |
-| Spend | 2 | 0 | -3.3702 |
+| Spend | 2 | 1 | -3.3702 |
 | Recover | 0 | 0 | |
 
 ## Log detail per hari
 
 | Tanggal | File | Wallet |
 |:---|:---|---:|
-| 2026-12-19 | [2026-12-19.md](log/2026-12-19.md) | 1 |
+| 2026-12-19 | [2026-12-19.md](log/2026-12-19.md) | 2 |
 | 2026-12-18 | [2026-12-18.md](log/2026-12-18.md) | 61 |
 
 ## Log txt per akun (sama seperti di CMD)
@@ -33,6 +33,7 @@
 
 | No | Waktu | Wallet | State | Aksi | Hasil | FLOP | Saldo | Durasi | Tx |
 |---:|:---|:---|:---|:---:|:---|---:|:---|---:|:---|
+| 63 | 2026-12-19 00:37:52 | `adipatimahkota` | ST2 PUNYA T0 | SPEND | SESI DI-REFUND - jaringan tidak bayar | - | 5 → 2.21501 | 2414s | - |
 | 62 | 2026-12-19 00:19:32 | `adlerbecker` | ST2 PUNYA T0 | CLAIM | OK | 10 | 5 → 12.2842 | 456s | `0xeed9bb08b57f…` |
 | 62 | 2026-12-19 00:19:32 | `adlerbecker` | ST2 PUNYA T0 | SPEND | OK | 1.6851 | 5 → 12.2842 | 634s | - |
 | 61 | 2026-12-18 23:30:04 | `adisumatra9` | ST2 PUNYA T0 | SPEND | OK | 1.6851 | 5 → 2.1719 | 628s | - |
@@ -62,4 +63,3 @@
 | 37 | 2026-12-18 23:06:15 | `alphasejahtera` | ST1 BARU T0 | CLAIM | ANTRIAN PENUH (capacity full) | - | 0 → 0 | 1077s | - |
 | 36 | 2026-12-18 23:06:07 | `adlerkoenig` | ST1 BARU T0 | CLAIM | RATE LIMIT 429 | - | 0 → 0 | 404s | - |
 | 35 | 2026-12-18 23:05:36 | `agung66makmur` | ST1 BARU T0 | CLAIM | ANTRIAN PENUH (capacity full) | - | 0 → 0 | 1118s | - |
-| 34 | 2026-12-18 23:05:21 | `antarejapermata` | ST1 BARU T0 | CLAIM | ANTRIAN PENUH (capacity full) | - | 0 → 0 | 425s | - |

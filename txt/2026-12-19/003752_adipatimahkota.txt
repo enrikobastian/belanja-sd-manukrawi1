@@ -1,0 +1,37 @@
+waktu: 2026-12-19 00:37:52 | hasil: gagal | durasi: 2416s
+
+adipatimahkota  ST2 PUNYA tier=T0 saldo=5 | saldo 5.000 siap dihabiskan (spend)
+(disusun dari catatan; rekaman CMD belum ada saat wallet ini diproses)
+  R11 journal: lolos journal 0 channel beres
+  R02 fee: lolos dipaksa pemilik: fee 92x > 50x - tunda spend (fee kebakar, tanpa voucher)
+  R03 sibuk: lolos data sesi masih tipis (2), lanjut saja
+  R09 retry: lolos riwayat bersih
+  channel sesudah spend: lolos dibayar=0 dikembalikan=1 menunggu=0 terkunci=0
+  [SPEND] 01:18:09 2414s
+      | Checking 284 miners (FLOPScan, endpoint, chain capacity); this can take 1–2 minutes...
+      | (The connection to the FLOP network dropped; the tool reconnects by itself)
+      | [1] flop.leccaventures.com · qwen/qwen3-14b · paying 1.9825 FLOP
+      | Prompt: How does a solar panel make electricity? Explain briefly.
+      | … 1 min; channel: waiting for the miner's acknowledgement (block 1593436)
+      | … 2 min; channel: waiting for the miner's acknowledgement (block 1593480)
+      | … 3 min; channel: waiting for the miner's acknowledgement (block 1593516)
+      | … 4 min; channel: waiting for the miner's acknowledgement (block 1593564)
+      | … 5 min; channel: waiting for the miner's acknowledgement (block 1593612)
+      | … 6 min; channel: waiting for the miner's acknowledgement (block 1593657)
+      | … 9 min; channel: open (block 1593800)
+      | … 12 min; channel: open (block 1593920)
+      | … 15 min; channel: open (block 1594035)
+      | … 18 min; channel: open (block 1594164)
+      | … 21 min; channel: open (block 1594285)
+      | … 24 min; channel: open (block 1594431)
+      | … 27 min; channel: open (block 1594549)
+      | … 30 min; channel: open (block 1594671)
+      | … 33 min; channel: open (block 1594781)
+      | … 36 min; channel: open (block 1594916)
+      | [1] Session failed: https://flop.leccaventures.com/session/open → 503 {"error":"session evidence publication unavailable; existing sessions retained"} (channel 0x3d76af2993309550bee2efc55efadd93446524d2853c31bd431f716b8dc4ade9)
+      | SDK recovery: TIMED_OUT_REFUNDED (confirmed)
+      | Channel journaled: 0x3d76af2993309550bee2efc55efadd93446524d2853c31bd431f716b8dc4ade9
+      | Channel closed; nothing left locked.
+      | Summary: 0 sessions done, 1 failed. Spent: 0.0000 FLOP. Network fees: ~1.9410 FLOP. Balance: 5.0000 → 3.0589 FLOP.
+  > GAGAL SESI DI-REFUND - jaringan tidak bayar
+saldo: 5 -> 2.21501 FLOP
