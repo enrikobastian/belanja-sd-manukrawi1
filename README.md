@@ -1,6 +1,6 @@
 # Log Belanja FLOP (testnet)
 
-> Update terakhir: **2026-12-19 00:35:33** WIB
+> Update terakhir: **2026-12-19 00:36:13** WIB
 
 ## Ringkasan
 
@@ -18,6 +18,7 @@
 
 ## Log txt per akun (sama seperti di CMD)
 
+- [LOG.txt: semua akun hari ini, halaman polos](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/LOG.txt)
 - [2026-12-18](txt/2026-12-18)
 
 ## Ditahan sebelum aksi
