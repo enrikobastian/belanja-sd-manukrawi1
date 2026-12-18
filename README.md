@@ -1,6 +1,6 @@
 # Log Belanja FLOP (testnet)
 
-> Update terakhir: **2026-12-19 00:31:51** WIB
+> Update terakhir: **2026-12-19 00:35:33** WIB
 
 ## Ringkasan
 
@@ -15,6 +15,10 @@
 | Tanggal | File | Wallet |
 |:---|:---|---:|
 | 2026-12-18 | [2026-12-18.md](log/2026-12-18.md) | 61 |
+
+## Log txt per akun (sama seperti di CMD)
+
+- [2026-12-18](txt/2026-12-18)
 
 ## Ditahan sebelum aksi
 

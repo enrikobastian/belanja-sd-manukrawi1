@@ -1,0 +1,24 @@
+waktu: 2026-12-18 23:30:04 | hasil: ok | durasi: 628s
+
+adisumatra9  ST2 PUNYA tier=T0 saldo=5 | saldo 5.000 siap dihabiskan (spend)
+(disusun dari catatan; rekaman CMD belum ada saat wallet ini diproses)
+  [SPEND] 23:40:33 628s
+      | Connecting: wss://testnet.flop.network
+      | Wallet: 5Co8jHsefq...6GQ5kp
+      | Balance: 5.000000 FLOP (available)
+      | Network fees right now: ~0.8448 FLOP to open a channel (every session), ~1.3531 FLOP more for the refund if a session fails (on top of the payment).
+      | Read 283 miner endpoints from GitHub.
+      | Checking 284 miners (FLOPScan, endpoint, chain capacity); this can take 1–2 minutes...
+      | [1] flop.leccaventures.com · qwen/qwen3-14b · paying 1.9825 FLOP
+      | Prompt: How does a solar panel make electricity? Explain briefly.
+      | … 1 min; channel: open (block 1590712)
+      | … 2 min; channel: open (block 1590749)
+      | … 3 min; channel: open (block 1590791)
+      | … 4 min; channel: open (block 1590841)
+      | … 5 min; channel: open (block 1590879)
+      | … 6 min; channel: open (block 1590915)
+      | [1] Done ✓ payment settled (1.6851 FLOP to the miner). Channel 0xca1b53d270bd5252a35ed4953fe1b720e7c4564487bfa7b2a71d7dc733bfa967
+      | Reply: ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?
+      | Summary: 1 sessions done, 0 failed. Spent: 1.9825 FLOP. Network fees: ~0.8455 FLOP. Balance: 5.0000 → 2.1719 FLOP.
+  > OK 1.6851 FLOP
+saldo: 5 -> 2.1719 FLOP
