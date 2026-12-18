@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 02:04:16
-hari ini: sukses 3 | gagal 2 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±4.80
+BELANJA1 | update 2026-12-19 02:06:18
+hari ini: sukses 3 | gagal 3 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±6.91
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -9,12 +9,13 @@ aaron90kingfisher        5.00     10  13.57    +8.57    1/0    PROFIT
 aarontoyota32            5.00     10  13.55    +8.55    1/0    PROFIT
 adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
 adipatimahkota           5.00      0   3.06    -1.94    0/1    BONCOS
+anggreknagari            5.00      0   2.89    -2.11    0/1    BONCOS
 adisumatra9              5.00      0   2.17    -2.83    1/0    BONCOS
-total selisih akun yang sudah selesai: +17.62 FLOP
+total selisih akun yang sudah selesai: +15.51 FLOP
 
 --- 2026-12-19 ----------------------------------------
 
-#6  01:43  aarontoyota32  [SUKSES]
+#7  01:43  aarontoyota32  [SUKSES]
   wallet : 5CcDdaytyt...GmrnTZ
   miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
   model  : qwen/qwen3-14b
@@ -25,7 +26,7 @@ total selisih akun yang sudah selesai: +17.62 FLOP
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xd75e39367bd392843b6eff8ff7d80ba3837836a4194c804ac49c3ca13af47746
   tx     : 0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
 
-#5  01:42  aaron90kingfisher  [SUKSES]
+#6  01:42  aaron90kingfisher  [SUKSES]
   wallet : 5Ek3sveuda...RX1mrY
   miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
   model  : qwen/qwen3-14b
@@ -35,6 +36,16 @@ total selisih akun yang sudah selesai: +17.62 FLOP
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x278c9e319479396de821582c3551103a5ca9db81e082f19383cbf99f7d36e7dc
   tx     : 0xc993a63d7846740ac45af56e0af27676370c144176224ddc3c6166cd25796886
+
+#5  01:19  anggreknagari  [GAGAL]
+  wallet : 5HTdC39XG4...bJ545q
+  miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
+  model  : qwen/qwen3-14b
+  spend  : bayar 0.73 | fee hangus ±2.11 | 2781s
+  saldo  : 5.00 -> 2.89
+  channel: timedout / REFUNDED
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x8ad9f61807cb01c752dee36554e19c0ad42c42ee71a8e82e75e22bb1244d3e9a
+  sebab  : SESI DI-REFUND - jaringan tidak bayar
 
 #4  01:03  adlerbecker  [GAGAL]
   wallet : 5DvPda2Qk5...ncL14J
