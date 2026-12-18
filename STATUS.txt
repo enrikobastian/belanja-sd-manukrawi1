@@ -1,18 +1,16 @@
-STATUS | update 2026-12-19 01:16:49 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 01:18:56 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
-SEDANG DIKERJAKAN: 2 akun
+SEDANG DIKERJAKAN: 1 akun
   folder    wallet                 aksi    menit  channel
-  belanja1  adipatimahkota         spend      39  prepared
-  belanja1  adlerbecker            spend      13  prepared
+  belanja1  adlerbecker            spend      15  failed
 
 BOT HIDUP
   bot              jumlah  menit
-  worker                1     58
-  penghenti RUN         1     13
-  tes bayar 10          1     13
+  tes bayar 10          1     15
 
 HASIL TERAKHIR
+  01:18:09  adipatimahkota         spend   GAGAL
   00:37:44  adlerbecker            claim   OK
   00:30:07  adlerbecker            spend   OK
   23:40:33  adisumatra9            spend   OK
@@ -20,4 +18,3 @@ HASIL TERAKHIR
   23:24:16  agung66makmur          claim   GAGAL
   23:24:13  alphasejahtera         claim   GAGAL
   23:23:03  alapberjaya            claim   GAGAL
-  23:23:00  anggrekpertala         claim   OK
