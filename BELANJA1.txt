@@ -1,4 +1,4 @@
-BELANJA1 | update 2026-12-19 06:11:05
+BELANJA1 | update 2026-12-19 06:12:56
 hari ini: sukses 9 | gagal 14 | belum diverifikasi 0 | ke miner 6.29 | grant 60.00 | fee hangus ±25.58
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
@@ -43,11 +43,11 @@ total selisih akun yang sudah selesai: +26.84 FLOP
 
 #23  05:35  abimanyubestari  [GAGAL]
   wallet : 5CmM3n5Mip...BypdaU
-  miner  : edge-24.f.tensormesh.app
+  miner  : edge-24.f.tensormesh.app (5GpF3ztimb...dydDaK)
   model  : qwen/qwen3-14b
   spend  : bayar 0.60 | fee hangus ±2.15 | 2100s
   saldo  : 5.00 -> 2.85
-  channel: belum terbaca / -
+  channel: timedout / REFUNDED
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xff605aabcf75f2e86bb9400cf2b8e460096ac9f52b13ee061f36b7fce84f7b20
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
