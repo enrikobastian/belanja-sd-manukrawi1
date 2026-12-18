@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 06:21:44
-hari ini: sukses 9 | gagal 15 | belum diverifikasi 1 | ke miner 6.29 | grant 60.00 | fee hangus ±27.10
+BELANJA1 | update 2026-12-19 06:22:02
+hari ini: sukses 10 | gagal 15 | belum diverifikasi 0 | ke miner 6.80 | grant 60.00 | fee hangus ±27.10
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -34,13 +34,13 @@ total selisih akun yang sudah selesai: +23.87 FLOP
 
 --- 2026-12-19 ----------------------------------------
 
-#26  05:58  abimanyucahaya  [BELUM DIVERIFIKASI]
+#26  05:58  abimanyucahaya  [SUKSES]
   wallet : 5HonKVYXNc...bQAHXJ
-  miner  : granbluefantasy.eu:28645
+  miner  : granbluefantasy.eu:28645 (5GTANkJoWP...JBKSnC)
   model  : qwen/qwen3-14b
-  spend  : bayar 0.60 | fee 0.85 | 1400s
+  spend  : bayar 0.60 | ke miner 0.51 | fee 0.85 | 1400s
   saldo  : 5.00 -> 3.55
-  channel: belum terbaca / -
+  channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x64afc17241aa1e52a0627da9a70e752dcfd89bd446777f40d90c1b05adb1cff5
 
 #25  05:47  abimanyubudiman  [SUKSES]
