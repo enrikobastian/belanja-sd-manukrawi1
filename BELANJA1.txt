@@ -1,4 +1,4 @@
-BELANJA1 | update 2026-12-19 02:42:59
+BELANJA1 | update 2026-12-19 02:43:49
 hari ini: sukses 3 | gagal 5 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±11.28
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
@@ -29,11 +29,11 @@ total selisih akun yang sudah selesai: +21.15 FLOP
 
 #8  01:59  abadieko  [GAGAL]
   wallet : 5CuzmE5VK1...L3Vqf2
-  miner  : flop.leccaventures.com
+  miner  : flop.leccaventures.com (5FZAzdnV1u...tGbgHu)
   model  : qwen/qwen3-14b
   spend  : bayar 1.98 | fee hangus ±2.17 | 2627s
   saldo  : 5.00 -> 2.83
-  channel: belum terbaca / -
+  channel: timedout / REFUNDED
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x55b1b024500d09908d40e418dea6a3b5aabac9cd52202cf97aca490927ee939f
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
