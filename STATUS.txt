@@ -1,21 +1,20 @@
-STATUS | update 2026-12-19 01:54:19 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 01:56:29 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
 SEDANG DIKERJAKAN: 3 akun
   folder    wallet                 aksi    menit  channel
-  belanja1  anggreknagari          spend      34  failed
-  belanja1  aaron90kingfisher      spend      11  prepared
-  belanja1  aarontoyota32          spend      10  prepared
+  belanja1  anggreknagari          spend      37  failed
+  belanja1  aarontoyota32          spend      13  prepared
+  belanja1  aaron90kingfisher      claim       2  -
 
-CHANNEL (diperiksa 01:53:22)
-  wallet: 9 | sukses: 2 | refund: 6 | menunggu: 0 | terkunci: 3
-  terkunci: aaron90kingfisher (1 channel)
+CHANNEL (diperiksa 01:55:32)
+  wallet: 9 | sukses: 3 | refund: 6 | menunggu: 0 | terkunci: 2
   terkunci: aarontoyota32 (1 channel)
   terkunci: anggreknagari (1 channel)
 
 BOT HIDUP
   bot              jumlah  menit
-  BELANJA1.bat          3     35
+  BELANJA1.bat          3     37
 
 HASIL TERAKHIR
   01:42:49  adlerbecker            spend   GAGAL
