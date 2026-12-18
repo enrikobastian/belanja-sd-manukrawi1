@@ -1,4 +1,4 @@
-BELANJA1 | update 2026-12-19 02:30:59
+BELANJA1 | update 2026-12-19 02:33:12
 hari ini: sukses 3 | gagal 3 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±6.91
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
@@ -7,11 +7,11 @@ SUKSES = FLOPScan menyatakan PAID
 wallet                   awal  claim   kini  selisih ok/gagal  hasil
 aaron90kingfisher        5.00     10  13.57    +8.57    1/0    PROFIT
 aarontoyota32            5.00     10  13.55    +8.55    1/0    PROFIT
+adisumatra9              5.00      0  12.17    +7.17    1/0    PROFIT
 adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
 adipatimahkota           5.00      0   3.06    -1.94    0/1    BONCOS
 anggreknagari            5.00      0   2.89    -2.11    0/1    BONCOS
-adisumatra9              5.00      0   2.17    -2.83    1/0    BONCOS
-total selisih akun yang sudah selesai: +15.51 FLOP
+total selisih akun yang sudah selesai: +25.51 FLOP
 
 --- 2026-12-19 ----------------------------------------
 
