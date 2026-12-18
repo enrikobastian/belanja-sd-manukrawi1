@@ -1,4 +1,4 @@
-STATUS | update 2026-12-19 01:16:42 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 01:16:49 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
 SEDANG DIKERJAKAN: 2 akun
@@ -8,7 +8,7 @@ SEDANG DIKERJAKAN: 2 akun
 
 BOT HIDUP
   bot              jumlah  menit
-  worker                1     57
+  worker                1     58
   penghenti RUN         1     13
   tes bayar 10          1     13
 
