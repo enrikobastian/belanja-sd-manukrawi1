@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 06:19:45
-hari ini: sukses 9 | gagal 14 | belum diverifikasi 0 | ke miner 6.29 | grant 60.00 | fee hangus ±25.58
+BELANJA1 | update 2026-12-19 06:20:09
+hari ini: sukses 9 | gagal 15 | belum diverifikasi 0 | ke miner 6.29 | grant 60.00 | fee hangus ±27.10
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -14,6 +14,7 @@ adisumatra9              5.00      0  12.17    +7.17    1/0    PROFIT
 adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
 abimanyuberdikari        5.00      0   3.56    -1.44    1/0    BONCOS
 abimanyuampuh            5.00      0   3.56    -1.44    1/0    BONCOS
+abimanyubuana            5.00      0   3.48    -1.52    0/1    BONCOS
 abigail46viper           5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyuberwibawa        5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyubermartabat      5.00      0   3.47    -1.53    0/1    BONCOS
@@ -28,11 +29,11 @@ abimanyubestari          5.00      0   2.85    -2.15    0/1    BONCOS
 abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
 abigail24challenger      5.00      0   2.82    -2.18    0/1    BONCOS
 abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +26.84 FLOP
+total selisih akun yang sudah selesai: +25.32 FLOP
 
 --- 2026-12-19 ----------------------------------------
 
-#24  05:47  abimanyubudiman  [SUKSES]
+#25  05:47  abimanyubudiman  [SUKSES]
   wallet : 5F93iKQGmJ...exDNpd
   miner  : edge-02.f.tensormesh.app (5Fs8Yr6E34...i6oms2)
   model  : qwen/qwen3-14b
@@ -40,6 +41,16 @@ total selisih akun yang sudah selesai: +26.84 FLOP
   saldo  : 5.00 -> 3.44
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xc4e7f43388f15a9eb49cc905631bddab187e9204919fbf7258719bd06ac92031
+
+#24  05:42  abimanyubuana  [GAGAL]
+  wallet : 5DqMgc8RWd...BukoaH
+  miner  : miner09.95-216-35-23.sslip.io
+  model  : qwen/qwen3-14b
+  spend  : bayar 1.00 | fee hangus ±1.52 | 2256s
+  saldo  : 5.00 -> 3.48
+  channel: belum terbaca / -
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0xfd93835d0be890c8abaaa816e357fefd64b2ad0fc32aaf1e44e1628162c93873
+  sebab  : SESI DI-REFUND - jaringan tidak bayar
 
 #23  05:35  abimanyubestari  [GAGAL]
   wallet : 5CmM3n5Mip...BypdaU
