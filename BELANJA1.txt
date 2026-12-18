@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 04:49:09
-hari ini: sukses 5 | gagal 7 | belum diverifikasi 0 | ke miner 3.73 | grant 50.00 | fee hangus ±14.25
+BELANJA1 | update 2026-12-19 04:49:58
+hari ini: sukses 6 | gagal 7 | belum diverifikasi 0 | ke miner 4.66 | grant 60.00 | fee hangus ±14.25
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -9,6 +9,7 @@ aaron90kingfisher        5.00     10  13.57    +8.57    1/0    PROFIT
 abigailbrooklyncd        5.00     10  13.56    +8.56    1/0    PROFIT
 abimanyuagung            5.00     10  13.56    +8.56    1/0    PROFIT
 aarontoyota32            5.00     10  13.55    +8.55    1/0    PROFIT
+abimanyubenteng          5.00     10  13.05    +8.05    1/0    PROFIT
 adisumatra9              5.00      0  12.17    +7.17    1/0    PROFIT
 adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
 abigail46viper           5.00      0   3.47    -1.53    0/1    BONCOS
@@ -17,9 +18,20 @@ anggreknagari            5.00      0   2.89    -2.11    0/1    BONCOS
 abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
 abigail24challenger      5.00      0   2.82    -2.18    0/1    BONCOS
 abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +34.55 FLOP
+total selisih akun yang sudah selesai: +42.61 FLOP
 
 --- 2026-12-19 ----------------------------------------
+
+#14  04:39  abimanyubenteng  [SUKSES]
+  wallet : 5FPA1NnqL7...N7BMQm
+  miner  : edge-24.f.tensormesh.app (5GpF3ztimb...dydDaK)
+  model  : qwen/qwen3-14b
+  spend  : bayar 1.10 | ke miner 0.94 | fee 0.84 | 568s
+  claim  : +10.00 (faucet)
+  saldo  : 5.00 -> 13.05
+  channel: settled / PAID
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x949e707a9b583b700477505384aa7be51ae87eb01fbcb497ece61f0bf9ade9bc
+  tx     : 0xa467c7c28483b567be55c3e834d0e82bfb0fc63533415d4415731220a3d87f37
 
 #13  04:07  abigail46viper  [GAGAL]
   wallet : 5GomijJHa2...rFApdd
