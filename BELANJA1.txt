@@ -1,73 +1,48 @@
-BELANJA1 | update 2026-12-19 01:56:21
-dibayar ke miner: 3.37 FLOP | grant claim: 225.00 FLOP
+BELANJA1 | update 2026-12-19 01:57:07
+hari ini: sukses 1 | gagal 2 | belum diverifikasi 0 | ke miner 1.69 | grant 10.00 | fee hangus ±4.80
+claim tanpa spend hari ini: 0
+SUKSES = FLOPScan menyatakan PAID
 
---- 2026-12-19 ------------------------------
-  no  jam       wallet                  aksi    hasil    FLOP    saldo
-  65  01:42:49  adlerbecker             spend   GAGAL    0.00    10.27
-  64  01:18:09  adipatimahkota          spend   GAGAL    0.00     2.22
-  63  00:37:44  adlerbecker             claim   OK      10.00    12.28
-  62  00:30:07  adlerbecker             spend   OK       1.69    12.28
+--- 2026-12-19 ----------------------------------------
 
---- 2026-12-18 ------------------------------
-  no  jam       wallet                  aksi    hasil    FLOP    saldo
-  61  23:40:33  adisumatra9             spend   OK       1.69     2.17
-  60  23:24:53  arjunapertala           claim   OK       5.00     5.00
-  59  23:24:16  agung66makmur           claim   GAGAL    0.00     0.00
-  58  23:24:13  alphasejahtera          claim   GAGAL    0.00     0.00
-  57  23:23:03  alapberjaya             claim   GAGAL    0.00     0.00
-  56  23:23:00  anggrekpertala          claim   OK       5.00     5.00
-  55  23:22:45  akasiaberjaya           claim   OK       5.00     5.00
-  54  23:22:31  adisumatra9             claim   OK       5.00     5.00
-  53  23:22:14  admiralfletcher         claim   GAGAL    0.00     0.00
-  52  23:21:26  antarejapersada         claim   OK       5.00     5.00
-  51  23:20:36  arjunamerdeka           claim   OK       5.00     5.00
-  50  23:20:33  aidenwarriors           claim   GAGAL    0.00     0.00
-  49  23:20:12  abimanyugemilang        claim   OK       5.00     5.00
-  48  23:19:29  anggreknagari           claim   OK       5.00     5.00
-  47  23:19:20  akasiapermai            claim   OK       5.00     5.00
-  46  23:18:06  anoadewatapembina       claim   OK       5.00     5.00
-  45  23:15:48  akasiacahaya            claim   OK       5.00     5.00
-  44  23:15:42  angkasayudha            claim   OK       5.00     5.00
-  43  23:15:38  anoanagari              claim   GAGAL    0.00     0.00
-  42  23:15:27  adipatimahkota          claim   OK       5.00     5.00
-  41  23:15:22  agungbrio               claim   OK       5.00     5.00
-  40  23:15:19  abigail46viper          claim   OK       5.00     5.00
-  39  23:14:31  apexmorrison            claim   OK       5.00     5.00
-  38  23:13:23  angkasaintan            claim   GAGAL    0.00     0.00
-  37  23:13:08  anggatoba9              claim   GAGAL    0.00     0.00
-  36  23:12:55  adlerherzog             claim   OK       5.00     5.00
-  35  23:12:53  adlerkoenig             claim   GAGAL    0.00     0.00
-  34  23:12:29  antarejapermata         claim   GAGAL    0.00     0.00
-  33  23:12:09  angkasasurya            claim   GAGAL    0.00     0.00
-  32  23:11:44  arjunapraja             claim   OK       5.00     5.00
-  31  23:10:50  antarejamahardika       claim   OK       5.00     5.00
-  30  23:10:44  avanzakartika           claim   OK       5.00     5.00
-  29  23:10:37  adlerbecker             claim   OK       5.00     5.00
-  28  23:10:36  adipatiperkasa          claim   OK       5.00     5.00
-  27  23:10:35  angkasapersada          claim   OK       5.00     5.00
-  26  23:10:09  anoawira                claim   OK       5.00     5.00
-  25  23:09:11  auroragoh               claim   OK       5.00     5.00
-  24  23:08:59  antarejacahaya          claim   OK       5.00     5.00
-  23  23:08:46  arjunabuana             claim   OK       5.00     5.00
-  22  23:08:39  anoaprima               claim   OK       5.00     5.00
-  21  23:08:29  anggreksejati           claim   OK       5.00     0.00
-  20  23:07:57  admiralmerdeka          claim   OK       5.00     5.00
-  19  23:07:50  admiralporter           claim   OK       5.00     5.00
-  18  23:07:45  adlerblickvogel         claim   OK       5.00     5.00
-  17  23:07:32  anoapersada             claim   GAGAL    0.00     0.00
-  16  23:06:08  abimanyuteguh           claim   GAGAL    0.00     0.00
-  15  23:06:05  anggrekutama            claim   OK       5.00     5.00
-  14  23:05:12  anoadewataberdaulat     claim   GAGAL    0.00     0.00
-  13  23:05:12  abigail24challenger     claim   OK       5.00     5.00
-  12  23:05:05  angkasazamrud           claim   OK       5.00     5.00
-  11  23:04:39  apexporter              claim   GAGAL    0.00     0.00
-  10  23:04:15  alexander37schwarz      claim   OK       5.00     5.00
-   9  23:03:28  admiralschmidt          claim   GAGAL    0.00     0.00
-   8  23:02:57  averycorvette13         claim   OK       5.00     5.00
-   7  23:02:45  agungkencana            claim   OK       5.00     5.00
-   6  23:02:36  agungpermata            claim   OK       5.00     5.00
-   5  23:02:10  adipatimustika          claim   OK       5.00     5.00
-   4  21:54:06  abigail22dallas         claim   OK       5.00     5.00
-   3  18:44:29  abadieko                claim   OK       5.00        -
-   2  18:36:44  aaron90kingfisher       claim   OK       5.00     5.00
-   1  18:22:05  aaron90kingfisher       claim   GAGAL    0.00        -
+#4  01:03  adlerbecker  [GAGAL]
+  wallet : 5DvPda2Qk5...ncL14J
+  miner  : m10.flopminer.org (5FsUpWCKQs...FLFFe1)
+  model  : qwen/qwen3-8b
+  spend  : bayar 10.00 | fee hangus ±2.01 | 2332s
+  saldo  : 12.28 -> 10.27
+  channel: timedout / REFUNDED
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x38e3f059977c2363ef886a1e6a61a0cb38154d8c212565f301f22a8a1b8d635e
+  sebab  : REFUND
+
+#3  00:37  adipatimahkota  [GAGAL]
+  wallet : 5F7PgtydDR...ofHuBd
+  miner  : flop.leccaventures.com (5FZAzdnV1u...tGbgHu)
+  model  : qwen/qwen3-14b
+  spend  : bayar 1.98 | fee hangus ±2.78 | 2414s
+  saldo  : 5.00 -> 2.22
+  channel: timedout / REFUNDED
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x3d76af2993309550bee2efc55efadd93446524d2853c31bd431f716b8dc4ade9
+  sebab  : SESI DI-REFUND - jaringan tidak bayar
+
+#2  00:19  adlerbecker  [SUKSES]
+  wallet : 5DvPda2Qk5...ncL14J
+  miner  : flop.leccaventures.com (5FZAzdnV1u...tGbgHu)
+  model  : qwen/qwen3-14b
+  spend  : bayar 1.98 | ke miner 1.69 | fee 0.73 | 634s
+  claim  : +10.00 (faucet)
+  saldo  : 5.00 -> 12.28
+  channel: settled / PAID
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x2199ed4e7715a49a1723a885e11ec5c4c0d0146c83bbe1bebe9382a3e79812cf
+  tx     : 0xeed9bb08b57fbd73a4c2f7d3136de456fbebe749d4cdf992c9ac9f4fb9534e8c
+
+--- 2026-12-18 ----------------------------------------
+
+#1  23:30  adisumatra9  [BELUM DIVERIFIKASI]
+  wallet : 5Co8jHsefq...6GQ5kp
+  miner  : flop.leccaventures.com
+  model  : qwen/qwen3-14b
+  spend  : bayar 1.98 | fee 0.85 | 628s
+  saldo  : 5.00 -> 2.17
+  channel: belum terbaca / -
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0xca1b53d270bd5252a35ed4953fe1b720e7c4564487bfa7b2a71d7dc733bfa967
