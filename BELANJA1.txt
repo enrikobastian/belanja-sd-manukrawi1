@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 05:45:37
-hari ini: sukses 8 | gagal 12 | belum diverifikasi 0 | ke miner 5.68 | grant 60.00 | fee hangus ±21.90
+BELANJA1 | update 2026-12-19 05:46:38
+hari ini: sukses 8 | gagal 13 | belum diverifikasi 0 | ke miner 5.68 | grant 60.00 | fee hangus ±23.43
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -15,6 +15,7 @@ adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
 abimanyuberdikari        5.00      0   3.56    -1.44    1/0    BONCOS
 abimanyuampuh            5.00      0   3.56    -1.44    1/0    BONCOS
 abigail46viper           5.00      0   3.47    -1.53    0/1    BONCOS
+abimanyuberwibawa        5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyubermartabat      5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyuberdaulat        5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyubertuah          5.00      0   3.47    -1.53    0/1    BONCOS
@@ -25,9 +26,19 @@ anggreknagari            5.00      0   2.89    -2.11    0/1    BONCOS
 abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
 abigail24challenger      5.00      0   2.82    -2.18    0/1    BONCOS
 abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +32.08 FLOP
+total selisih akun yang sudah selesai: +30.55 FLOP
 
 --- 2026-12-19 ----------------------------------------
+
+#22  05:27  abimanyuberwibawa  [GAGAL]
+  wallet : 5GGgdWYtUU...TqbT8U
+  miner  : miner17.95-216-35-23.sslip.io
+  model  : qwen/qwen3-8b
+  spend  : bayar 1.50 | fee hangus ±1.53 | 1139s
+  saldo  : 5.00 -> 3.47
+  channel: belum terbaca / -
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0xfa6bfb128f884034b0716034d7572c0bbbd7c58a02f6d0006f26a316d2717506
+  sebab  : SESI DI-REFUND - jaringan tidak bayar
 
 #21  05:21  abimanyubertuah  [GAGAL]
   wallet : 5GYUpMBPSs...M8sVAp
