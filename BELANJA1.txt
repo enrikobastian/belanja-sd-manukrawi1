@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 03:04:36
-hari ini: sukses 3 | gagal 6 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±12.72
+BELANJA1 | update 2026-12-19 03:05:20
+hari ini: sukses 2 | gagal 6 | belum diverifikasi 1 | ke miner 2.20 | grant 30.00 | fee hangus ±12.72
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -28,11 +28,11 @@ total selisih akun yang sudah selesai: +18.96 FLOP
 
 #9  02:00  abigail22dallas  [GAGAL]
   wallet : 5GK7Y5zFsq...FrEVpv
-  miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
+  miner  : edge-13.f.tensormesh.app
   model  : qwen/qwen3-14b
   spend  : bayar 0.60 | fee hangus ±2.20 | 2192s
   saldo  : 5.00 -> 2.80
-  channel: timedout / REFUNDED
+  channel: belum terbaca / -
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xc8180d752d0f29960bb3f71d7eb929ef384347d24fa5e509ccec30ab10023d53
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
@@ -57,14 +57,14 @@ total selisih akun yang sudah selesai: +18.96 FLOP
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xd75e39367bd392843b6eff8ff7d80ba3837836a4194c804ac49c3ca13af47746
   tx     : 0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
 
-#6  01:42  aaron90kingfisher  [SUKSES]
+#6  01:42  aaron90kingfisher  [BELUM DIVERIFIKASI]
   wallet : 5Ek3sveuda...RX1mrY
-  miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
+  miner  : edge-13.f.tensormesh.app
   model  : qwen/qwen3-14b
-  spend  : bayar 0.60 | ke miner 0.51 | fee 0.83 | 726s
+  spend  : bayar 0.60 | fee 0.83 | 726s
   claim  : +10.00 (faucet)
   saldo  : 5.00 -> 13.57
-  channel: settled / PAID
+  channel: belum terbaca / -
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x278c9e319479396de821582c3551103a5ca9db81e082f19383cbf99f7d36e7dc
   tx     : 0xc993a63d7846740ac45af56e0af27676370c144176224ddc3c6166cd25796886
 
@@ -119,3 +119,4 @@ total selisih akun yang sudah selesai: +18.96 FLOP
   saldo  : 5.00 -> 2.17
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xca1b53d270bd5252a35ed4953fe1b720e7c4564487bfa7b2a71d7dc733bfa967
+ed4953fe1b720e7c4564487bfa7b2a71d7dc733bfa967
