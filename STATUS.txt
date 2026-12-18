@@ -1,19 +1,20 @@
-STATUS | update 2026-12-19 05:41:10 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 05:43:26 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
-SEDANG DIKERJAKAN: 2 akun
+SEDANG DIKERJAKAN: 3 akun
   folder    wallet                 aksi    menit  channel
-  belanja1  abimanyuberwibawa      spend      14  prepared
-  belanja1  abimanyubestari        spend       5  prepared
+  belanja1  abimanyuberwibawa      spend      16  prepared
+  belanja1  abimanyubestari        spend       7  prepared
+  belanja1  abimanyubuana          spend       1  -
 
-CHANNEL (diperiksa 05:41:06)
+CHANNEL (diperiksa 05:43:15)
   wallet: 25 | sukses: 9 | refund: 16 | menunggu: 0 | terkunci: 2
   terkunci: abimanyuberwibawa (1 channel)
   terkunci: abimanyubestari (1 channel)
 
 BOT HIDUP
   bot              jumlah  menit
-  BELANJA1.bat          3     20
+  BELANJA1.bat          3     16
 
 HASIL TERAKHIR
   05:41:02  abimanyubertuah        spend   GAGAL
