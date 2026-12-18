@@ -1,11 +1,12 @@
-BELANJA1 | update 2026-12-19 04:37:55
-hari ini: sukses 4 | gagal 6 | belum diverifikasi 0 | ke miner 3.22 | grant 40.00 | fee hangus ±12.72
+BELANJA1 | update 2026-12-19 04:39:11
+hari ini: sukses 5 | gagal 6 | belum diverifikasi 0 | ke miner 3.73 | grant 50.00 | fee hangus ±12.72
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
 === RAPOR PER AKUN (saldo awal vs saldo sekarang) ===
 wallet                   awal  claim   kini  selisih ok/gagal  hasil
 aaron90kingfisher        5.00     10  13.57    +8.57    1/0    PROFIT
+abigailbrooklyncd        5.00     10  13.56    +8.56    1/0    PROFIT
 abimanyuagung            5.00     10  13.56    +8.56    1/0    PROFIT
 aarontoyota32            5.00     10  13.55    +8.55    1/0    PROFIT
 adisumatra9              5.00      0  12.17    +7.17    1/0    PROFIT
@@ -15,9 +16,20 @@ anggreknagari            5.00      0   2.89    -2.11    0/1    BONCOS
 abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
 abigail24challenger      5.00      0   2.82    -2.18    0/1    BONCOS
 abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +27.52 FLOP
+total selisih akun yang sudah selesai: +36.08 FLOP
 
 --- 2026-12-19 ----------------------------------------
+
+#12  04:07  abigailbrooklyncd  [SUKSES]
+  wallet : 5Euh2XtkCw...9vs72S
+  miner  : granbluefantasy.eu:28645 (5GTANkJoWP...JBKSnC)
+  model  : qwen/qwen3-14b
+  spend  : bayar 0.60 | ke miner 0.51 | fee 0.84 | 1349s
+  claim  : +10.00 (faucet)
+  saldo  : 5.00 -> 13.56
+  channel: settled / PAID
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x9851ae69954296f27d64b8bb3cbf833025a3884945dbaf5bc823ce1d5d584cfe
+  tx     : 0xabe7a79aa9cad40589faaaabb3e7e0f8b3eb3ea2e998f183f3c728c12b620798
 
 #11  04:07  abimanyuagung  [SUKSES]
   wallet : 5D1pkq6pTo...wbRumi

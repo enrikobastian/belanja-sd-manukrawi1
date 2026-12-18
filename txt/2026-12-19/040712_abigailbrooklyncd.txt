@@ -1,0 +1,87 @@
+waktu: 2026-12-19 04:07:12 | hasil: ok | durasi: 1912s
+
+[G1:001/1] abigailbrooklyncd
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:001/1] abigailbrooklyncd  ST2 PUNYA tier=T0 saldo=5.0 | saldo 5.000 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:001/1] abigailbrooklyncd  SPEND budget=2.5 per=0.6 max=2.5 n=1
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+  S1 spend | 04:07:14 | menjalankan S1 spend | 0s
+  S1 spend \ 04:07:42 | channel kompute | 27s
+  S1 spend / 04:08:11 | channel kompute | 57s
+  S1 spend / 04:08:41 | channel kompute | 87s
+  S1 spend - 04:09:11 | channel kompute | 117s
+  S1 spend | 04:09:41 | channel kompute | 147s
+  S1 spend | 04:10:11 | channel kompute | 177s
+  S1 spend - 04:10:41 | channel kompute | 207s
+  S1 spend \ 04:11:11 | channel kompute | 237s
+  S1 spend - 04:11:41 | channel kompute | 267s
+  S1 spend / 04:12:11 | channel kompute | 297s
+  S1 spend - 04:12:40 | menunggu jeda | 326s
+  S1 spend - 04:13:10 | menunggu jeda | 356s
+  S1 spend | 04:13:40 | menunggu jeda | 386s
+  S1 spend - 04:13:40 | channel kompute | 386s
+  S1 spend \ 04:14:10 | channel kompute | 416s
+  S1 spend - 04:14:40 | channel kompute | 446s
+  S1 spend / 04:15:10 | channel kompute | 476s
+  S1 spend - 04:15:40 | channel kompute | 506s
+  S1 spend | 04:16:10 | channel kompute | 536s
+  S1 spend \ 04:16:40 | channel kompute | 566s
+  S1 spend / 04:17:10 | channel kompute | 596s
+  S1 spend \ 04:17:40 | channel kompute | 626s
+  S1 spend / 04:18:10 | channel kompute | 656s
+  S1 spend \ 04:18:40 | channel kompute | 686s
+  S1 spend / 04:19:10 | channel kompute | 716s
+  S1 spend | 04:19:40 | channel kompute | 746s
+  S1 spend \ 04:20:10 | channel kompute | 776s
+  S1 spend / 04:20:40 | channel kompute | 806s
+  S1 spend / 04:21:10 | channel kompute | 836s
+  S1 spend | 04:21:40 | channel kompute | 866s
+  S1 spend / 04:22:10 | channel kompute | 896s
+  S1 spend / 04:22:40 | channel kompute | 926s
+  S1 spend \ 04:23:10 | channel kompute | 956s
+  S1 spend \ 04:23:40 | channel kompute | 986s
+  S1 spend / 04:24:10 | channel kompute | 1016s
+  S1 spend - 04:24:40 | channel kompute | 1046s
+  S1 spend | 04:25:10 | channel kompute | 1076s
+  S1 spend - 04:25:40 | channel kompute | 1106s
+  S1 spend | 04:26:10 | channel kompute | 1136s
+  S1 spend / 04:26:40 | channel kompute | 1166s
+  S1 spend \ 04:27:10 | channel kompute | 1196s
+  S1 spend / 04:27:40 | channel kompute | 1226s
+  S1 spend \ 04:28:10 | channel kompute | 1256s
+  S1 spend / 04:28:40 | channel kompute | 1286s
+  S1 spend - 04:29:10 | channel kompute | 1316s
+  S1 spend / 04:29:40 | channel kompute | 1346s
+  S1 spend | 04:29:43 | settle | 1349s
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=1 dikembalikan=0 menunggu=0 terkunci=0
+  > SPEND OK 0.51 FLOP (1349s) | Network fees right now: ~0.8399 FLOP to open a channel (every session), ~1.3458 FLOP more for the refund if a session fails (on to
+    [S7] claim lagi (syarat: settle >= 0.425, kuota masih ada)
+      R04 kuota wallet: lolos sudah dapat 0.0/100 FLOP (sisa 100.0)
+      R05 kuota IP: lolos IP [ip] sudah 0/3 grant hari ini
+      R06 settle: lolos grant pertama - syarat settle belum berlaku
+  S1 claim | 04:29:43 | menjalankan S1 claim | 0s
+  S1 claim / 04:30:00 | meminta hibah | 16s
+  S1 claim - 04:30:30 | meminta hibah | 46s
+  S1 claim | 04:30:35 | antrian penuh | 51s
+  S1 claim | 04:31:04 | antrian penuh | 81s
+  S1 claim - 04:31:35 | antrian penuh | 111s
+  S1 claim / 04:32:04 | antrian penuh | 141s
+  S1 claim | 04:32:34 | antrian penuh | 171s
+  S1 claim | 04:33:04 | antrian penuh | 201s
+  S1 claim - 04:33:35 | antrian penuh | 231s
+  S1 claim | 04:34:04 | antrian penuh | 261s
+  S1 claim - 04:34:35 | antrian penuh | 291s
+  S1 claim / 04:35:04 | antrian penuh | 321s
+  S1 claim | 04:35:35 | antrian penuh | 351s
+  S1 claim - 04:36:04 | antrian penuh | 381s
+  S1 claim / 04:36:34 | antrian penuh | 411s
+  S1 claim \ 04:37:05 | antrian penuh | 441s
+  S1 claim - 04:37:35 | antrian penuh | 471s
+  S1 claim \ 04:38:05 | antrian penuh | 501s
+  S1 claim / 04:38:34 | antrian penuh | 531s
+  S1 claim / 04:39:04 | DITERIMA faucet | 560s
+  > CLAIM OK 10 FLOP
