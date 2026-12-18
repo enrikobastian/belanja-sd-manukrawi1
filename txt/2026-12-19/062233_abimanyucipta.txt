@@ -1,0 +1,89 @@
+waktu: 2026-12-19 06:22:33 | hasil: ok | durasi: 2123s
+
+[G1:001/1] abimanyucipta
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:001/1] abimanyucipta  ST2 PUNYA tier=T0 saldo=5.0 | saldo 5.000 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:001/1] abimanyucipta  SPEND budget=2.5 per=0.6 max=2.5 n=1
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+  S1 spend | 06:22:34 | menjalankan S1 spend | 0s
+  S1 spend / 06:22:51 | channel kompute | 17s
+  S1 spend - 06:23:21 | channel kompute | 47s
+  S1 spend / 06:23:51 | channel kompute | 77s
+  S1 spend \ 06:24:21 | channel kompute | 107s
+  S1 spend - 06:24:51 | channel kompute | 137s
+  S1 spend / 06:25:21 | channel kompute | 167s
+  S1 spend / 06:25:51 | channel kompute | 197s
+  S1 spend / 06:26:21 | channel kompute | 227s
+  S1 spend | 06:26:51 | channel kompute | 257s
+  S1 spend \ 06:27:21 | channel kompute | 287s
+  S1 spend - 06:27:51 | channel kompute | 317s
+  S1 spend - 06:28:21 | channel kompute | 347s
+  S1 spend / 06:28:51 | channel kompute | 377s
+  S1 spend | 06:29:21 | channel kompute | 407s
+  S1 spend \ 06:29:51 | channel kompute | 437s
+  S1 spend \ 06:30:21 | channel kompute | 467s
+  S1 spend - 06:30:51 | channel kompute | 497s
+  S1 spend | 06:31:21 | channel kompute | 527s
+  S1 spend | 06:31:51 | channel kompute | 557s
+  S1 spend \ 06:32:21 | channel kompute | 587s
+  S1 spend \ 06:32:51 | channel kompute | 617s
+  S1 spend - 06:33:21 | channel kompute | 647s
+  S1 spend / 06:33:51 | channel kompute | 677s
+  S1 spend / 06:34:21 | channel kompute | 707s
+  S1 spend | 06:34:51 | channel kompute | 737s
+  S1 spend \ 06:35:21 | channel kompute | 767s
+  S1 spend | 06:35:51 | channel kompute | 797s
+  S1 spend \ 06:36:21 | channel kompute | 827s
+  S1 spend - 06:36:51 | channel kompute | 857s
+  S1 spend / 06:37:21 | channel kompute | 887s
+  S1 spend / 06:37:51 | channel kompute | 917s
+  S1 spend \ 06:38:21 | channel kompute | 947s
+  S1 spend / 06:38:51 | channel kompute | 977s
+  S1 spend | 06:39:21 | channel kompute | 1007s
+  S1 spend \ 06:39:51 | channel kompute | 1037s
+  S1 spend - 06:40:21 | channel kompute | 1067s
+  S1 spend | 06:40:51 | channel kompute | 1097s
+  S1 spend | 06:41:21 | channel kompute | 1127s
+  S1 spend - 06:41:51 | channel kompute | 1157s
+  S1 spend / 06:42:21 | channel kompute | 1187s
+  S1 spend \ 06:42:51 | channel kompute | 1217s
+  S1 spend - 06:43:21 | channel kompute | 1247s
+  S1 spend / 06:43:51 | channel kompute | 1277s
+  S1 spend | 06:44:21 | channel kompute | 1307s
+  S1 spend \ 06:44:51 | channel kompute | 1337s
+  S1 spend - 06:45:21 | channel kompute | 1367s
+  S1 spend - 06:45:51 | channel kompute | 1397s
+  S1 spend / 06:46:21 | channel kompute | 1427s
+  S1 spend | 06:46:51 | channel kompute | 1457s
+  S1 spend \ 06:47:21 | channel kompute | 1487s
+  S1 spend - 06:47:51 | channel kompute | 1517s
+  S1 spend / 06:48:21 | channel kompute | 1547s
+  S1 spend / 06:48:51 | channel kompute | 1577s
+  S1 spend | 06:49:21 | channel kompute | 1607s
+  S1 spend / 06:49:48 | menunggu jeda | 1634s
+  S1 spend \ 06:50:18 | menunggu jeda | 1664s
+  S1 spend - 06:50:48 | menunggu jeda | 1694s
+  S1 spend - 06:51:18 | menunggu jeda | 1724s
+  S1 spend / 06:51:48 | menunggu jeda | 1754s
+  S1 spend / 06:52:18 | menunggu jeda | 1784s
+  S1 spend | 06:52:48 | menunggu jeda | 1814s
+  S1 spend | 06:53:18 | menunggu jeda | 1844s
+  S1 spend \ 06:53:48 | menunggu jeda | 1874s
+  S1 spend - 06:54:18 | menunggu jeda | 1904s
+  S1 spend - 06:54:48 | menunggu jeda | 1934s
+  S1 spend / 06:55:18 | menunggu jeda | 1964s
+  S1 spend / 06:55:48 | menunggu jeda | 1994s
+  S1 spend | 06:56:18 | menunggu jeda | 2024s
+  S1 spend \ 06:56:48 | menunggu jeda | 2054s
+  S1 spend \ 06:57:18 | menunggu jeda | 2084s
+  S1 spend - 06:57:48 | menunggu jeda | 2114s
+  S1 spend / 06:57:56 | settle | 2121s
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=1 dikembalikan=0 menunggu=0 terkunci=0
+  > SPEND OK 0.51 FLOP (2122s) | [1] Session failed: cooperative settlement outcome unknown; inspect finalized history before recovery (channel 0x67f9c5d4f9e361f9a
+    [S7] claim lagi (syarat: settle >= 0.425, kuota masih ada)
+      R04 kuota wallet: lolos sudah dapat 0.0/100 FLOP (sisa 100.0)
+      R05 kuota IP: TAHAN IP [ip] sudah 3 grant hari ini (batas 3) - pakai IP lain / tunggu 24 jam
