@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 02:42:40
-hari ini: sukses 3 | gagal 4 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±9.11
+BELANJA1 | update 2026-12-19 02:42:59
+hari ini: sukses 3 | gagal 5 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±11.28
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -11,12 +11,13 @@ adisumatra9              5.00      0  12.17    +7.17    1/0    PROFIT
 adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
 adipatimahkota           5.00      0   3.06    -1.94    0/1    BONCOS
 anggreknagari            5.00      0   2.89    -2.11    0/1    BONCOS
+abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
 abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +23.31 FLOP
+total selisih akun yang sudah selesai: +21.15 FLOP
 
 --- 2026-12-19 ----------------------------------------
 
-#8  02:00  abigail22dallas  [GAGAL]
+#9  02:00  abigail22dallas  [GAGAL]
   wallet : 5GK7Y5zFsq...FrEVpv
   miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
   model  : qwen/qwen3-14b
@@ -24,6 +25,16 @@ total selisih akun yang sudah selesai: +23.31 FLOP
   saldo  : 5.00 -> 2.80
   channel: timedout / REFUNDED
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xc8180d752d0f29960bb3f71d7eb929ef384347d24fa5e509ccec30ab10023d53
+  sebab  : SESI DI-REFUND - jaringan tidak bayar
+
+#8  01:59  abadieko  [GAGAL]
+  wallet : 5CuzmE5VK1...L3Vqf2
+  miner  : flop.leccaventures.com
+  model  : qwen/qwen3-14b
+  spend  : bayar 1.98 | fee hangus ±2.17 | 2627s
+  saldo  : 5.00 -> 2.83
+  channel: belum terbaca / -
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x55b1b024500d09908d40e418dea6a3b5aabac9cd52202cf97aca490927ee939f
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
 #7  01:43  aarontoyota32  [SUKSES]
