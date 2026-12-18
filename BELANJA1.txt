@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 02:56:08
-hari ini: sukses 3 | gagal 5 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±11.28
+BELANJA1 | update 2026-12-19 02:57:09
+hari ini: sukses 3 | gagal 6 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±12.72
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -9,6 +9,7 @@ aaron90kingfisher        5.00     10  13.57    +8.57    1/0    PROFIT
 aarontoyota32            5.00     10  13.55    +8.55    1/0    PROFIT
 adisumatra9              5.00      0  12.17    +7.17    1/0    PROFIT
 adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
+abigail24challenger      5.00      0   3.55    -1.45    0/1    BELUM SELESAI
 adipatimahkota           5.00      0   3.06    -1.94    0/1    BONCOS
 anggreknagari            5.00      0   2.89    -2.11    0/1    BONCOS
 abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
@@ -16,6 +17,14 @@ abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
 total selisih akun yang sudah selesai: +21.15 FLOP
 
 --- 2026-12-19 ----------------------------------------
+
+#10  02:06  abigail24challenger  [GAGAL]
+  wallet : 5GgQwLh7xe...ia4Dh7
+  miner  : edge-03.f.tensormesh.app
+  model  : qwen/qwen3-14b
+  spend  : bayar 0.60 | fee hangus ±1.45 | 3001s
+  saldo  : 5.00 -> 3.55
+  sebab  : BELUM CAIR - lihat respon
 
 #9  02:00  abigail22dallas  [GAGAL]
   wallet : 5GK7Y5zFsq...FrEVpv
@@ -61,11 +70,11 @@ total selisih akun yang sudah selesai: +21.15 FLOP
 
 #5  01:19  anggreknagari  [GAGAL]
   wallet : 5HTdC39XG4...bJ545q
-  miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
+  miner  : edge-13.f.tensormesh.app
   model  : qwen/qwen3-14b
   spend  : bayar 0.73 | fee hangus ±2.11 | 2781s
   saldo  : 5.00 -> 2.89
-  channel: timedout / REFUNDED
+  channel: belum terbaca / -
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x8ad9f61807cb01c752dee36554e19c0ad42c42ee71a8e82e75e22bb1244d3e9a
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
