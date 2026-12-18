@@ -1,5 +1,5 @@
-FAUCET1 | update 2026-12-19 04:42:33
-total wallet: 1000 | siap belanja (>=3 FLOP): 976 | total FLOP: 4933.20
+FAUCET1 | update 2026-12-19 04:44:23
+total wallet: 1000 | siap belanja (>=3 FLOP): 976 | total FLOP: 4931.17
 sumber: faucet resmi FLOP lewat @flop-labs/sdk
 
 === 30 CLAIM TERAKHIR ====
@@ -183,7 +183,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   wallet : 5GomijJHa2...rFApdd
   jenis  : claim
   hasil  : +5 FLOP | 267s
-  saldo  : 3.56 FLOP (sekarang, dari chain)
+  saldo  : 3.47 FLOP (sekarang, dari chain)
   tx     : 0x1a4c26e7289d9b4cee374e2eb9d5223a7262cc71e97e532d523cfcc614b3c4b1
 
 12-18 23:14  apexmorrison  [SUKSES]
@@ -231,7 +231,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
  960  23:15:42  angkasayudha                5.00  5EcViiuq7H...APHfeE
  959  23:15:27  adipatimahkota              3.06  5F7PgtydDR...ofHuBd
  958  23:15:22  agungbrio                   5.00  5DAmBSLWdU...qNawL5
- 957  23:15:19  abigail46viper              3.56  5GomijJHa2...rFApdd
+ 957  23:15:19  abigail46viper              3.47  5GomijJHa2...rFApdd
  956  23:14:31  apexmorrison                5.00  5Ginis7HtU...x3bP8V
  955  23:12:55  adlerherzog                 5.00  5EJHtW3kaf...iYY8pe
  954  23:11:44  arjunapraja                 5.00  5GF3jKgN3E...4Mk7Lt
@@ -286,7 +286,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
  905  04:43:57  alphacheng                  5.00  5E8Heyq2pT...mwzMR4
  904  04:31:39  adipatipengawal             5.00  5DVKEwDBxf...U725qe
  903  04:23:11  alexanderbayern34           5.00  5FuoG1b49u...c752ny
- 902  03:59:54  abimanyubenteng             5.00  5FPA1NnqL7...N7BMQm
+ 902  03:59:54  abimanyubenteng             3.05  5FPA1NnqL7...N7BMQm
  901  03:53:05  agungcelebesaa              5.00  5FjvEZby7L...Ma6RXD
  900  03:41:35  adlermeier                  5.00  5CUYpiEv3Z...G9Smjh
  899  03:18:40  adlerschroeder              5.00  5HqBX5KEuu...veWgma
