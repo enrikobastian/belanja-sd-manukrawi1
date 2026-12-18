@@ -1,0 +1,55 @@
+waktu: 2026-12-19 05:06:16 | hasil: gagal | durasi: 1191s
+
+[G1:001/1] abimanyuberjaya
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:001/1] abimanyuberjaya  ST2 PUNYA tier=T0 saldo=5.0 | saldo 5.000 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:001/1] abimanyuberjaya  SPEND budget=2.5 per=0.6 max=2.5 n=1
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+  S1 spend | 05:06:18 | menjalankan S1 spend | 0s
+  S1 spend | 05:06:29 | channel kompute | 11s
+  S1 spend \ 05:06:59 | channel kompute | 41s
+  S1 spend - 05:07:29 | channel kompute | 71s
+  S1 spend / 05:07:58 | channel kompute | 101s
+  S1 spend / 05:08:29 | channel kompute | 131s
+  S1 spend / 05:08:59 | channel kompute | 161s
+  S1 spend | 05:09:15 | menunggu jeda | 177s
+  S1 spend \ 05:09:45 | menunggu jeda | 207s
+  S1 spend \ 05:10:15 | menunggu jeda | 237s
+  S1 spend - 05:10:45 | menunggu jeda | 267s
+  S1 spend | 05:11:15 | menunggu jeda | 297s
+  S1 spend | 05:11:45 | menunggu jeda | 327s
+  S1 spend \ 05:12:15 | menunggu jeda | 357s
+  S1 spend \ 05:12:45 | menunggu jeda | 387s
+  S1 spend - 05:13:15 | menunggu jeda | 417s
+  S1 spend / 05:13:44 | menunggu jeda | 447s
+  S1 spend \ 05:14:14 | menunggu jeda | 477s
+  S1 spend - 05:14:45 | menunggu jeda | 507s
+  S1 spend / 05:15:14 | menunggu jeda | 537s
+  S1 spend | 05:15:44 | menunggu jeda | 567s
+  S1 spend \ 05:16:15 | menunggu jeda | 597s
+  S1 spend \ 05:16:45 | menunggu jeda | 627s
+  S1 spend - 05:17:15 | menunggu jeda | 657s
+  S1 spend - 05:17:45 | menunggu jeda | 687s
+  S1 spend / 05:18:15 | menunggu jeda | 717s
+  S1 spend | 05:18:44 | menunggu jeda | 747s
+  S1 spend \ 05:19:15 | menunggu jeda | 777s
+  S1 spend \ 05:19:45 | menunggu jeda | 807s
+  S1 spend - 05:20:15 | menunggu jeda | 837s
+  S1 spend / 05:20:45 | menunggu jeda | 867s
+  S1 spend | 05:21:15 | menunggu jeda | 897s
+  S1 spend \ 05:21:45 | menunggu jeda | 927s
+  S1 spend - 05:22:15 | menunggu jeda | 957s
+  S1 spend / 05:22:44 | menunggu jeda | 987s
+  S1 spend | 05:23:15 | menunggu jeda | 1017s
+  S1 spend \ 05:23:45 | menunggu jeda | 1047s
+  S1 spend - 05:24:14 | menunggu jeda | 1077s
+  S1 spend - 05:24:45 | menunggu jeda | 1107s
+  S1 spend | 05:25:14 | menunggu jeda | 1137s
+  S1 spend | 05:25:45 | menunggu jeda | 1167s
+  S1 spend - 05:26:07 | channel kompute | 1189s
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=0 dikembalikan=1 menunggu=0 terkunci=0
+  > SPEND REFUND (1190s) | SESI DI-REFUND - jaringan tidak bayar -> RETRY
