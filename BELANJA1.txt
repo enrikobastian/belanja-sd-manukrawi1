@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 03:52:53
-hari ini: sukses 2 | gagal 6 | belum diverifikasi 1 | ke miner 2.20 | grant 30.00 | fee hangus ±12.72
+BELANJA1 | update 2026-12-19 03:53:56
+hari ini: sukses 2 | gagal 6 | belum diverifikasi 1 | ke miner 1.02 | grant 30.00 | fee hangus ±12.72
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -38,22 +38,22 @@ total selisih akun yang sudah selesai: +18.96 FLOP
 
 #8  01:59  abadieko  [GAGAL]
   wallet : 5CuzmE5VK1...L3Vqf2
-  miner  : flop.leccaventures.com
+  miner  : flop.leccaventures.com (5FZAzdnV1u...tGbgHu)
   model  : qwen/qwen3-14b
   spend  : bayar 1.98 | fee hangus ±2.17 | 2627s
   saldo  : 5.00 -> 2.83
-  channel: belum terbaca / -
+  channel: timedout / REFUNDED
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x55b1b024500d09908d40e418dea6a3b5aabac9cd52202cf97aca490927ee939f
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#7  01:43  aarontoyota32  [BELUM DIVERIFIKASI]
+#7  01:43  aarontoyota32  [SUKSES]
   wallet : 5CcDdaytyt...GmrnTZ
-  miner  : edge-13.f.tensormesh.app
+  miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
   model  : qwen/qwen3-14b
-  spend  : bayar 0.60 | fee 0.85 | 845s
+  spend  : bayar 0.60 | ke miner 0.51 | fee 0.85 | 845s
   claim  : +10.00 (faucet)
   saldo  : 5.00 -> 13.55
-  channel: belum terbaca / -
+  channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xd75e39367bd392843b6eff8ff7d80ba3837836a4194c804ac49c3ca13af47746
   tx     : 0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
 
@@ -80,11 +80,11 @@ total selisih akun yang sudah selesai: +18.96 FLOP
 
 #4  01:03  adlerbecker  [GAGAL]
   wallet : 5DvPda2Qk5...ncL14J
-  miner  : m10.flopminer.org (5FsUpWCKQs...FLFFe1)
+  miner  : m10.flopminer.org
   model  : qwen/qwen3-8b
   spend  : bayar 10.00 | fee hangus ±2.01 | 2332s
   saldo  : 12.28 -> 10.27
-  channel: timedout / REFUNDED
+  channel: belum terbaca / -
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x38e3f059977c2363ef886a1e6a61a0cb38154d8c212565f301f22a8a1b8d635e
   sebab  : REFUND
 
@@ -98,14 +98,14 @@ total selisih akun yang sudah selesai: +18.96 FLOP
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x3d76af2993309550bee2efc55efadd93446524d2853c31bd431f716b8dc4ade9
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#2  00:19  adlerbecker  [SUKSES]
+#2  00:19  adlerbecker  [BELUM DIVERIFIKASI]
   wallet : 5DvPda2Qk5...ncL14J
-  miner  : flop.leccaventures.com (5FZAzdnV1u...tGbgHu)
+  miner  : flop.leccaventures.com
   model  : qwen/qwen3-14b
-  spend  : bayar 1.98 | ke miner 1.69 | fee 0.73 | 634s
+  spend  : bayar 1.98 | fee 0.73 | 634s
   claim  : +10.00 (faucet)
   saldo  : 5.00 -> 12.28
-  channel: settled / PAID
+  channel: belum terbaca / -
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x2199ed4e7715a49a1723a885e11ec5c4c0d0146c83bbe1bebe9382a3e79812cf
   tx     : 0xeed9bb08b57fbd73a4c2f7d3136de456fbebe749d4cdf992c9ac9f4fb9534e8c
 
