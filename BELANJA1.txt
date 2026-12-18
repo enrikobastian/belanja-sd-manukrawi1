@@ -1,9 +1,20 @@
-BELANJA1 | update 2026-12-19 01:58:53
-hari ini: sukses 2 | gagal 2 | belum diverifikasi 0 | ke miner 2.20 | grant 20.00 | fee hangus ±4.80
+BELANJA1 | update 2026-12-19 01:59:24
+hari ini: sukses 3 | gagal 2 | belum diverifikasi 0 | ke miner 2.71 | grant 30.00 | fee hangus ±4.80
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
 --- 2026-12-19 ----------------------------------------
+
+#6  01:43  aarontoyota32  [SUKSES]
+  wallet : 5CcDdaytyt...GmrnTZ
+  miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
+  model  : qwen/qwen3-14b
+  spend  : bayar 0.60 | ke miner 0.51 | fee 0.85 | 845s
+  claim  : +10.00 (faucet)
+  saldo  : 5.00 -> 13.55
+  channel: settled / PAID
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0xd75e39367bd392843b6eff8ff7d80ba3837836a4194c804ac49c3ca13af47746
+  tx     : 0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
 
 #5  01:42  aaron90kingfisher  [SUKSES]
   wallet : 5Ek3sveuda...RX1mrY

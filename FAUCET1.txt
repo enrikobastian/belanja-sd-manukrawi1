@@ -1,8 +1,15 @@
-FAUCET1 | update 2026-12-19 01:58:57
-total wallet: 1000 | siap belanja (>=3 FLOP): 935 | total FLOP: 4686.13
+FAUCET1 | update 2026-12-19 01:59:28
+total wallet: 1000 | siap belanja (>=3 FLOP): 935 | total FLOP: 4696.13
 sumber: faucet resmi FLOP lewat @flop-labs/sdk
 
 === 30 CLAIM TERAKHIR ====
+
+12-19 01:59  aarontoyota32  [SUKSES]
+  wallet : 5CcDdaytyt...GmrnTZ
+  jenis  : claim sesudah belanja
+  hasil  : +10 FLOP | 78s
+  saldo  : 13.55 FLOP (sekarang, dari chain)
+  tx     : 0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
 
 12-19 01:57  aaron90kingfisher  [SUKSES]
   wallet : 5Ek3sveuda...RX1mrY
@@ -197,73 +204,67 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : RATE LIMIT 429 | 404s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-18 23:12  antarejapermata  [GAGAL]
-  wallet : 5EPHz3g4HS...iJiJXY
-  jenis  : claim
-  hasil  : ANTRIAN PENUH (capacity full) | 425s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
 === STOK MODAL (saldo >= 3 FLOP) ====
 
 --- 2026-12-19 ------------------------------
   no  jam       wallet                     saldo  alamat
- 935  01:57:52  aaron90kingfisher          13.57  5Ek3sveuda...RX1mrY
- 934  01:23:21  abimanyucahaya              5.00  5HonKVYXNc...bQAHXJ
- 933  00:37:44  adlerbecker                10.27  5DvPda2Qk5...ncL14J
+ 935  01:59:21  aarontoyota32              13.55  5CcDdaytyt...GmrnTZ
+ 934  01:57:52  aaron90kingfisher          13.57  5Ek3sveuda...RX1mrY
+ 933  01:23:21  abimanyucahaya              5.00  5HonKVYXNc...bQAHXJ
+ 932  00:37:44  adlerbecker                10.27  5DvPda2Qk5...ncL14J
 
 --- 2026-12-18 ------------------------------
   no  jam       wallet                     saldo  alamat
- 932  23:24:53  arjunapertala               5.00  5FW6NVXR2T...CFduq4
- 931  23:23:00  anggrekpertala              5.00  5D4w8HLnhp...eDRRnw
- 930  23:22:45  akasiaberjaya               5.00  5EPd7mAhis...iQEo6K
- 929  23:21:26  antarejapersada             5.00  5DV3B5nAhu...8bhAmf
- 928  23:20:36  arjunamerdeka               5.00  5GizwLdDcS...ej6AzM
- 927  23:20:12  abimanyugemilang            5.00  5G5Xw3Dng1...s4W1FG
- 926  23:19:29  anggreknagari               3.51  5HTdC39XG4...bJ545q
- 925  23:19:20  akasiapermai                5.00  5HpTnRhTts...TPCRdV
- 924  23:18:06  anoadewatapembina           5.00  5GvcbwHtjD...b7W7uz
- 923  23:15:48  akasiacahaya                5.00  5Do7ABwmHp...3bALpU
- 922  23:15:42  angkasayudha                5.00  5EcViiuq7H...APHfeE
- 921  23:15:27  adipatimahkota              3.06  5F7PgtydDR...ofHuBd
- 920  23:15:22  agungbrio                   5.00  5DAmBSLWdU...qNawL5
- 919  23:15:19  abigail46viper              5.00  5GomijJHa2...rFApdd
- 918  23:14:31  apexmorrison                5.00  5Ginis7HtU...x3bP8V
- 917  23:12:55  adlerherzog                 5.00  5EJHtW3kaf...iYY8pe
- 916  23:11:44  arjunapraja                 5.00  5GF3jKgN3E...4Mk7Lt
- 915  23:10:50  antarejamahardika           5.00  5H5vvVzFNK...1x15AH
- 914  23:10:44  avanzakartika               5.00  5DsDPfduwq...L7jGMf
- 913  23:10:36  adipatiperkasa              5.00  5Ghu2To9Pn...HAbpBU
- 912  23:10:35  angkasapersada              5.00  5DaY8L7qB5...rwBX4m
- 911  23:10:09  anoawira                    5.00  5ChRqSvfaA...GQ23mn
- 910  23:09:11  auroragoh                   5.00  5CYWyAo99R...hE5fUY
- 909  23:08:59  antarejacahaya              5.00  5DMSTmKK2C...FWZLQJ
- 908  23:08:46  arjunabuana                 5.00  5Hj7odThyJ...BynAKN
- 907  23:08:39  anoaprima                   5.00  5F2TJZSjee...w6uChm
- 906  23:08:29  anggreksejati               5.00  5ESEFeSTBA...yyGa9a
- 905  23:07:57  admiralmerdeka              5.00  5DBybDCJPh...UbBQpv
- 904  23:07:50  admiralporter               5.00  5DGZdTygg5...nT8vcQ
- 903  23:07:45  adlerblickvogel             5.00  5FWXQa9P3M...jtVrNX
- 902  23:06:05  anggrekutama                5.00  5E1UEnqYy4...XVhy8N
- 901  23:05:12  abigail24challenger         5.00  5GgQwLh7xe...ia4Dh7
- 900  23:05:05  angkasazamrud               5.00  5C5QFS3mNV...JvjzdV
- 899  23:04:15  alexander37schwarz          5.00  5FN8vNVEH5...sb11ev
- 898  23:02:57  averycorvette13             5.00  5D8mc8Lzio...Kq1Dpu
- 897  23:02:45  agungkencana                5.00  5HZDVTQkUH...z2vKu9
- 896  23:02:36  agungpermata                5.00  5Df7H6GsKp...Sc3wCE
- 895  23:02:10  adipatimustika              5.00  5HZDBBfsZF...BEHHaP
- 894  21:54:06  abigail22dallas             5.00  5GK7Y5zFsq...FrEVpv
- 893  18:44:29  abadieko                    5.00  5CuzmE5VK1...L3Vqf2
- 892  15:02:11  anoanusa                    5.00  5CSTLztyoD...4dxbHp
- 891  15:02:01  antarejamulia               5.00  5DNWgpyJug...zaq7Co
- 890  15:01:27  agungnegara                 5.00  5EFVfNY6cr...3CUfQg
- 889  14:21:02  anggrekdelima               5.00  5DvMqng812...KJAvTF
- 888  14:17:25  anggrekberdikari            5.00  5H3fvH3jjv...F8V2mG
- 887  12:53:03  apexcahaya                  5.00  5CnzZ1tNcQ...RtYAvX
- 886  12:21:05  apexhuntington              5.00  5Gzjo9SLnb...ByZbDa
- 885  12:10:18  aremayusuf                  5.00  5CeXKqUuUu...xV9EkZ
- 884  12:07:11  apexfoster                  5.00  5DtwgefdYG...D41Kub
- 883  12:04:10  antarejabenteng             5.00  5CmYy1gRMK...QTfKkm
- 882  12:02:30  aarontoyota32               3.55  5CcDdaytyt...GmrnTZ
+ 931  23:24:53  arjunapertala               5.00  5FW6NVXR2T...CFduq4
+ 930  23:23:00  anggrekpertala              5.00  5D4w8HLnhp...eDRRnw
+ 929  23:22:45  akasiaberjaya               5.00  5EPd7mAhis...iQEo6K
+ 928  23:21:26  antarejapersada             5.00  5DV3B5nAhu...8bhAmf
+ 927  23:20:36  arjunamerdeka               5.00  5GizwLdDcS...ej6AzM
+ 926  23:20:12  abimanyugemilang            5.00  5G5Xw3Dng1...s4W1FG
+ 925  23:19:29  anggreknagari               3.51  5HTdC39XG4...bJ545q
+ 924  23:19:20  akasiapermai                5.00  5HpTnRhTts...TPCRdV
+ 923  23:18:06  anoadewatapembina           5.00  5GvcbwHtjD...b7W7uz
+ 922  23:15:48  akasiacahaya                5.00  5Do7ABwmHp...3bALpU
+ 921  23:15:42  angkasayudha                5.00  5EcViiuq7H...APHfeE
+ 920  23:15:27  adipatimahkota              3.06  5F7PgtydDR...ofHuBd
+ 919  23:15:22  agungbrio                   5.00  5DAmBSLWdU...qNawL5
+ 918  23:15:19  abigail46viper              5.00  5GomijJHa2...rFApdd
+ 917  23:14:31  apexmorrison                5.00  5Ginis7HtU...x3bP8V
+ 916  23:12:55  adlerherzog                 5.00  5EJHtW3kaf...iYY8pe
+ 915  23:11:44  arjunapraja                 5.00  5GF3jKgN3E...4Mk7Lt
+ 914  23:10:50  antarejamahardika           5.00  5H5vvVzFNK...1x15AH
+ 913  23:10:44  avanzakartika               5.00  5DsDPfduwq...L7jGMf
+ 912  23:10:36  adipatiperkasa              5.00  5Ghu2To9Pn...HAbpBU
+ 911  23:10:35  angkasapersada              5.00  5DaY8L7qB5...rwBX4m
+ 910  23:10:09  anoawira                    5.00  5ChRqSvfaA...GQ23mn
+ 909  23:09:11  auroragoh                   5.00  5CYWyAo99R...hE5fUY
+ 908  23:08:59  antarejacahaya              5.00  5DMSTmKK2C...FWZLQJ
+ 907  23:08:46  arjunabuana                 5.00  5Hj7odThyJ...BynAKN
+ 906  23:08:39  anoaprima                   5.00  5F2TJZSjee...w6uChm
+ 905  23:08:29  anggreksejati               5.00  5ESEFeSTBA...yyGa9a
+ 904  23:07:57  admiralmerdeka              5.00  5DBybDCJPh...UbBQpv
+ 903  23:07:50  admiralporter               5.00  5DGZdTygg5...nT8vcQ
+ 902  23:07:45  adlerblickvogel             5.00  5FWXQa9P3M...jtVrNX
+ 901  23:06:05  anggrekutama                5.00  5E1UEnqYy4...XVhy8N
+ 900  23:05:12  abigail24challenger         5.00  5GgQwLh7xe...ia4Dh7
+ 899  23:05:05  angkasazamrud               5.00  5C5QFS3mNV...JvjzdV
+ 898  23:04:15  alexander37schwarz          5.00  5FN8vNVEH5...sb11ev
+ 897  23:02:57  averycorvette13             5.00  5D8mc8Lzio...Kq1Dpu
+ 896  23:02:45  agungkencana                5.00  5HZDVTQkUH...z2vKu9
+ 895  23:02:36  agungpermata                5.00  5Df7H6GsKp...Sc3wCE
+ 894  23:02:10  adipatimustika              5.00  5HZDBBfsZF...BEHHaP
+ 893  21:54:06  abigail22dallas             5.00  5GK7Y5zFsq...FrEVpv
+ 892  18:44:29  abadieko                    5.00  5CuzmE5VK1...L3Vqf2
+ 891  15:02:11  anoanusa                    5.00  5CSTLztyoD...4dxbHp
+ 890  15:02:01  antarejamulia               5.00  5DNWgpyJug...zaq7Co
+ 889  15:01:27  agungnegara                 5.00  5EFVfNY6cr...3CUfQg
+ 888  14:21:02  anggrekdelima               5.00  5DvMqng812...KJAvTF
+ 887  14:17:25  anggrekberdikari            5.00  5H3fvH3jjv...F8V2mG
+ 886  12:53:03  apexcahaya                  5.00  5CnzZ1tNcQ...RtYAvX
+ 885  12:21:05  apexhuntington              5.00  5Gzjo9SLnb...ByZbDa
+ 884  12:10:18  aremayusuf                  5.00  5CeXKqUuUu...xV9EkZ
+ 883  12:07:11  apexfoster                  5.00  5DtwgefdYG...D41Kub
+ 882  12:04:10  antarejabenteng             5.00  5CmYy1gRMK...QTfKkm
  881  10:38:49  abimanyudigdaya             5.00  5C8wYeTnk1...3yzPbU
  880  07:35:35  alif71arema                 5.00  5HjSVDpRLa...zW65Pj
  879  07:30:26  abimanyumandraguna          5.00  5Gyq5UHeuA...ApLgeE
