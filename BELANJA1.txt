@@ -1,8 +1,9 @@
-BELANJA1 | update 2026-12-19 01:40:46
+BELANJA1 | update 2026-12-19 01:42:51
 dibayar ke miner: 3.37 FLOP | grant claim: 225.00 FLOP
 
 --- 2026-12-19 ------------------------------
   no  jam       wallet                  aksi    hasil    FLOP    saldo
+  65  01:42:49  adlerbecker             spend   GAGAL    0.00    10.27
   64  01:18:09  adipatimahkota          spend   GAGAL    0.00     2.22
   63  00:37:44  adlerbecker             claim   OK      10.00    12.28
   62  00:30:07  adlerbecker             spend   OK       1.69    12.28

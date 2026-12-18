@@ -1,0 +1,86 @@
+waktu: 2026-12-19 01:03:56 | hasil: gagal | durasi: 2334s
+
+adlerbecker saldo=12.28422046971004 | fee: fee 86x > 50x - tunda spend (fee kebakar, tanpa voucher) | kuota: IP [ip] sudah 1/3 grant hari ini
+    [S5] SPEND 10 FLOP
+  S1 spend | 01:03:57 | menjalankan S1 spend | 0s
+  S1 spend / 01:04:27 | menjalankan S1 spend | 30s
+  S1 spend \ 01:04:57 | menjalankan S1 spend | 60s
+  S1 spend \ 01:05:27 | menjalankan S1 spend | 90s
+  S1 spend - 01:05:57 | menjalankan S1 spend | 120s
+  S1 spend - 01:06:27 | menjalankan S1 spend | 150s
+  S1 spend / 01:06:57 | menjalankan S1 spend | 180s
+  S1 spend \ 01:07:27 | menjalankan S1 spend | 210s
+  S1 spend \ 01:07:57 | menjalankan S1 spend | 240s
+  S1 spend / 01:08:24 | menunggu jeda | 266s
+  S1 spend - 01:08:53 | menunggu jeda | 296s
+  S1 spend / 01:09:23 | menunggu jeda | 326s
+  S1 spend | 01:09:53 | menunggu jeda | 356s
+  S1 spend | 01:10:23 | menunggu jeda | 386s
+  S1 spend | 01:10:53 | menunggu jeda | 416s
+  S1 spend \ 01:11:23 | menunggu jeda | 446s
+  S1 spend - 01:11:53 | menunggu jeda | 476s
+  S1 spend - 01:12:01 | channel kompute | 484s
+  S1 spend - 01:12:31 | channel kompute | 514s
+  S1 spend / 01:13:01 | channel kompute | 544s
+  S1 spend - 01:13:31 | channel kompute | 574s
+  S1 spend | 01:14:01 | channel kompute | 604s
+  S1 spend \ 01:14:31 | channel kompute | 634s
+  S1 spend / 01:15:01 | channel kompute | 664s
+  S1 spend \ 01:15:31 | channel kompute | 694s
+  S1 spend - 01:16:01 | channel kompute | 724s
+  S1 spend / 01:16:31 | channel kompute | 754s
+  S1 spend - 01:17:01 | channel kompute | 784s
+  S1 spend - 01:17:31 | channel kompute | 814s
+  S1 spend \ 01:18:01 | channel kompute | 844s
+  S1 spend | 01:18:31 | channel kompute | 874s
+  S1 spend \ 01:18:53 | menunggu jeda | 895s
+  S1 spend \ 01:19:22 | menunggu jeda | 925s
+  S1 spend | 01:19:52 | menunggu jeda | 955s
+  S1 spend \ 01:20:22 | menunggu jeda | 985s
+  S1 spend - 01:20:52 | menunggu jeda | 1015s
+  S1 spend | 01:21:22 | menunggu jeda | 1045s
+  S1 spend - 01:21:52 | menunggu jeda | 1075s
+  S1 spend / 01:22:22 | menunggu jeda | 1105s
+  S1 spend \ 01:22:52 | menunggu jeda | 1135s
+  S1 spend | 01:23:22 | menunggu jeda | 1165s
+  S1 spend / 01:23:52 | menunggu jeda | 1195s
+  S1 spend / 01:24:22 | menunggu jeda | 1225s
+  S1 spend | 01:24:52 | menunggu jeda | 1255s
+  S1 spend \ 01:25:22 | menunggu jeda | 1285s
+  S1 spend / 01:25:52 | menunggu jeda | 1315s
+  S1 spend | 01:26:22 | menunggu jeda | 1345s
+  S1 spend - 01:26:52 | menunggu jeda | 1375s
+  S1 spend / 01:27:22 | menunggu jeda | 1405s
+  S1 spend / 01:27:52 | menunggu jeda | 1435s
+  S1 spend | 01:28:22 | menunggu jeda | 1465s
+  S1 spend \ 01:28:52 | menunggu jeda | 1495s
+  S1 spend - 01:29:22 | menunggu jeda | 1525s
+  S1 spend - 01:29:52 | menunggu jeda | 1555s
+  S1 spend | 01:30:22 | menunggu jeda | 1585s
+  S1 spend \ 01:30:52 | menunggu jeda | 1615s
+  S1 spend / 01:31:22 | menunggu jeda | 1645s
+  S1 spend | 01:31:52 | menunggu jeda | 1675s
+  S1 spend \ 01:32:22 | menunggu jeda | 1705s
+  S1 spend \ 01:32:52 | menunggu jeda | 1735s
+  S1 spend - 01:33:22 | menunggu jeda | 1765s
+  S1 spend - 01:33:52 | menunggu jeda | 1795s
+  S1 spend / 01:34:22 | menunggu jeda | 1825s
+  S1 spend / 01:34:52 | menunggu jeda | 1855s
+  S1 spend | 01:35:22 | menunggu jeda | 1885s
+  S1 spend - 01:35:52 | menunggu jeda | 1915s
+  S1 spend | 01:36:22 | menunggu jeda | 1945s
+  S1 spend \ 01:36:52 | menunggu jeda | 1975s
+  S1 spend - 01:37:22 | menunggu jeda | 2005s
+  S1 spend / 01:37:52 | menunggu jeda | 2035s
+  S1 spend | 01:38:22 | menunggu jeda | 2065s
+  S1 spend \ 01:38:52 | menunggu jeda | 2095s
+  S1 spend - 01:39:22 | menunggu jeda | 2125s
+  S1 spend / 01:39:52 | menunggu jeda | 2155s
+  S1 spend \ 01:40:22 | menunggu jeda | 2185s
+  S1 spend \ 01:40:52 | menunggu jeda | 2215s
+  S1 spend / 01:41:22 | menunggu jeda | 2245s
+  S1 spend | 01:41:52 | menunggu jeda | 2275s
+  S1 spend \ 01:42:22 | menunggu jeda | 2305s
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=0 dikembalikan=1 menunggu=0 terkunci=0
+HASIL: saldo 12.28422046971004 -> 10.269420355370801 FLOP | 2334s
