@@ -1,0 +1,67 @@
+BELANJA1 | update 2026-12-19 01:04:48
+aksi: 63 | dibayar ke miner: 3.37 FLOP | grant claim: 225.00 FLOP
+
+  no waktu               nama                     alamat               aksi   hasil     FLOP  saldo akun / ket
+  63 2026-12-19 00:37:44 adlerbecker              5DvPda2Qk5...ncL14J  claim  OK       10.00  5 -> 12.28
+  62 2026-12-19 00:30:07 adlerbecker              5DvPda2Qk5...ncL14J  spend  OK        1.69  5 -> 12.28
+  61 2026-12-18 23:40:33 adisumatra9              5Co8jHsefq...6GQ5kp  spend  OK        1.69  5 -> 2.17
+  60 2026-12-18 23:24:53 arjunapertala            5FW6NVXR2T...CFduq4  claim  OK        5.00  0 -> 5
+  59 2026-12-18 23:24:16 agung66makmur            5HAJrmvLUc...7qfJxd  claim  GAGAL     0.00  0 -> 0  ANTRIAN PENUH (capacity full)
+  58 2026-12-18 23:24:13 alphasejahtera           5EBohZ3WDY...ShSgJn  claim  GAGAL     0.00  0 -> 0  ANTRIAN PENUH (capacity full)
+  57 2026-12-18 23:23:03 alapberjaya              5D7F6akoje...cvB7UD  claim  GAGAL     0.00  0 -> 0  BELUM CAIR - lihat respon
+  56 2026-12-18 23:23:00 anggrekpertala           5D4w8HLnhp...eDRRnw  claim  OK        5.00  0 -> 5
+  55 2026-12-18 23:22:45 akasiaberjaya            5EPd7mAhis...iQEo6K  claim  OK        5.00  0 -> 5
+  54 2026-12-18 23:22:31 adisumatra9              5Co8jHsefq...6GQ5kp  claim  OK        5.00  0 -> 5
+  53 2026-12-18 23:22:14 admiralfletcher          5DRtyehvnb...LFZWCa  claim  GAGAL     0.00  0 -> 0  ANTRIAN PENUH (capacity full)
+  52 2026-12-18 23:21:26 antarejapersada          5DV3B5nAhu...8bhAmf  claim  OK        5.00  0 -> 5
+  51 2026-12-18 23:20:36 arjunamerdeka            5GizwLdDcS...ej6AzM  claim  OK        5.00  0 -> 5
+  50 2026-12-18 23:20:33 aidenwarriors            5DcbMX9Jsx...ZwTKge  claim  GAGAL     0.00  0 -> 0  ANTRIAN PENUH (capacity full)
+  49 2026-12-18 23:20:12 abimanyugemilang         5G5Xw3Dng1...s4W1FG  claim  OK        5.00  0 -> 5
+  48 2026-12-18 23:19:29 anggreknagari            5HTdC39XG4...bJ545q  claim  OK        5.00  0 -> 5
+  47 2026-12-18 23:19:20 akasiapermai             5HpTnRhTts...TPCRdV  claim  OK        5.00  0 -> 5
+  46 2026-12-18 23:18:06 anoadewatapembina        5GvcbwHtjD...b7W7uz  claim  OK        5.00  0 -> 5
+  45 2026-12-18 23:15:48 akasiacahaya             5Do7ABwmHp...3bALpU  claim  OK        5.00  0 -> 5
+  44 2026-12-18 23:15:42 angkasayudha             5EcViiuq7H...APHfeE  claim  OK        5.00  0 -> 5
+  43 2026-12-18 23:15:38 anoanagari               5F1rRJzwRj...aiLCRd  claim  GAGAL     0.00  0 -> 0  BELUM CAIR - lihat respon
+  42 2026-12-18 23:15:27 adipatimahkota           5F7PgtydDR...ofHuBd  claim  OK        5.00  0 -> 5
+  41 2026-12-18 23:15:22 agungbrio                5DAmBSLWdU...qNawL5  claim  OK        5.00  0 -> 5
+  40 2026-12-18 23:15:19 abigail46viper           5GomijJHa2...rFApdd  claim  OK        5.00  0 -> 5
+  39 2026-12-18 23:14:31 apexmorrison             5Ginis7HtU...x3bP8V  claim  OK        5.00  0 -> 5
+  38 2026-12-18 23:13:23 angkasaintan             5Dt3KHL8sZ...EdnPhA  claim  GAGAL     0.00  0 -> 0  BELUM CAIR - lihat respon
+  37 2026-12-18 23:13:08 anggatoba9               5CMMMGPQt1...ckUv8j  claim  GAGAL     0.00  0 -> 0  RATE LIMIT 429
+  36 2026-12-18 23:12:55 adlerherzog              5EJHtW3kaf...iYY8pe  claim  OK        5.00  0 -> 5
+  35 2026-12-18 23:12:53 adlerkoenig              5HnYBAvKge...4ziz9t  claim  GAGAL     0.00  0 -> 0  RATE LIMIT 429
+  34 2026-12-18 23:12:29 antarejapermata          5EPHz3g4HS...iJiJXY  claim  GAGAL     0.00  0 -> 0  ANTRIAN PENUH (capacity full)
+  33 2026-12-18 23:12:09 angkasasurya             5HVuSht1Jf...g2GPFZ  claim  GAGAL     0.00  0 -> 0  BELUM CAIR - lihat respon
+  32 2026-12-18 23:11:44 arjunapraja              5GF3jKgN3E...4Mk7Lt  claim  OK        5.00  0 -> 5
+  31 2026-12-18 23:10:50 antarejamahardika        5H5vvVzFNK...1x15AH  claim  OK        5.00  0 -> 5
+  30 2026-12-18 23:10:44 avanzakartika            5DsDPfduwq...L7jGMf  claim  OK        5.00  0 -> 5
+  29 2026-12-18 23:10:37 adlerbecker              5DvPda2Qk5...ncL14J  claim  OK        5.00  0 -> 5
+  28 2026-12-18 23:10:36 adipatiperkasa           5Ghu2To9Pn...HAbpBU  claim  OK        5.00  0 -> 5
+  27 2026-12-18 23:10:35 angkasapersada           5DaY8L7qB5...rwBX4m  claim  OK        5.00  0 -> 5
+  26 2026-12-18 23:10:09 anoawira                 5ChRqSvfaA...GQ23mn  claim  OK        5.00  0 -> 5
+  25 2026-12-18 23:09:11 auroragoh                5CYWyAo99R...hE5fUY  claim  OK        5.00  0 -> 5
+  24 2026-12-18 23:08:59 antarejacahaya           5DMSTmKK2C...FWZLQJ  claim  OK        5.00  0 -> 5
+  23 2026-12-18 23:08:46 arjunabuana              5Hj7odThyJ...BynAKN  claim  OK        5.00  0 -> 5
+  22 2026-12-18 23:08:39 anoaprima                5F2TJZSjee...w6uChm  claim  OK        5.00  0 -> 5
+  21 2026-12-18 23:08:29 anggreksejati            5ESEFeSTBA...yyGa9a  claim  OK        5.00  0 -> 0
+  20 2026-12-18 23:07:57 admiralmerdeka           5DBybDCJPh...UbBQpv  claim  OK        5.00  0 -> 5
+  19 2026-12-18 23:07:50 admiralporter            5DGZdTygg5...nT8vcQ  claim  OK        5.00  0 -> 5
+  18 2026-12-18 23:07:45 adlerblickvogel          5FWXQa9P3M...jtVrNX  claim  OK        5.00  0 -> 5
+  17 2026-12-18 23:07:32 anoapersada              5DLAMWz1y2...yH4HmM  claim  GAGAL     0.00  0 -> 0  ANTRIAN PENUH (capacity full)
+  16 2026-12-18 23:06:08 abimanyuteguh            5G1wF7ZAtC...3fpDZp  claim  GAGAL     0.00  0 -> 0  RATE LIMIT 429
+  15 2026-12-18 23:06:05 anggrekutama             5E1UEnqYy4...XVhy8N  claim  OK        5.00  0 -> 5
+  14 2026-12-18 23:05:12 anoadewataberdaulat      5HDrp7VwFQ...UnA5di  claim  GAGAL     0.00  0 -> 0  IP DIBLOKIR CLOUDFLARE
+  13 2026-12-18 23:05:12 abigail24challenger      5GgQwLh7xe...ia4Dh7  claim  OK        5.00  0 -> 5
+  12 2026-12-18 23:05:05 angkasazamrud            5C5QFS3mNV...JvjzdV  claim  OK        5.00  0 -> 5
+  11 2026-12-18 23:04:39 apexporter               5HY91RRgyG...Jq6wRp  claim  GAGAL     0.00  0 -> 0  RATE LIMIT 429
+  10 2026-12-18 23:04:15 alexander37schwarz       5FN8vNVEH5...sb11ev  claim  OK        5.00  0 -> 5
+   9 2026-12-18 23:03:28 admiralschmidt           5FeN4T4iN6...8wepSo  claim  GAGAL     0.00  0 -> 0  RATE LIMIT 429
+   8 2026-12-18 23:02:57 averycorvette13          5D8mc8Lzio...Kq1Dpu  claim  OK        5.00  0 -> 5
+   7 2026-12-18 23:02:45 agungkencana             5HZDVTQkUH...z2vKu9  claim  OK        5.00  0 -> 5
+   6 2026-12-18 23:02:36 agungpermata             5Df7H6GsKp...Sc3wCE  claim  OK        5.00  0 -> 5
+   5 2026-12-18 23:02:10 adipatimustika           5HZDBBfsZF...BEHHaP  claim  OK        5.00  0 -> 5
+   4 2026-12-18 21:54:06 abigail22dallas          5GK7Y5zFsq...FrEVpv  claim  OK        5.00  0 -> 5
+   3 2026-12-18 18:44:29 abadieko                 5CuzmE5VK1...L3Vqf2  claim  OK        5.00  0 -> -
+   2 2026-12-18 18:36:44 aaron90kingfisher        5Ek3sveuda...RX1mrY  claim  OK        5.00  - -> 5
+   1 2026-12-18 18:22:05 aaron90kingfisher        5Ek3sveuda...RX1mrY  claim  GAGAL     0.00  - -> -  DAILY CAP FAUCET PENUH
