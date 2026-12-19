@@ -1,16 +1,40 @@
-STATUS | update 2026-12-19 10:50:09 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 10:53:15 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
-SEDANG DIKERJAKAN: 0 akun
+SEDANG DIKERJAKAN: 24 akun
   folder    wallet                 aksi    menit  channel
-  (tidak ada)
+  faucet2   baharinegara           claim       1  -
+  faucet2   brandon10bronco        claim       1  -
+  faucet2   badakmakmur            claim       1  -
+  faucet2   badakmantap            claim       1  -
+  faucet2   beosentana             claim       1  -
+  faucet2   baharisejati           claim       1  -
+  faucet2   bimabertuah            claim       1  -
+  faucet2   bagas79avanza          claim       1  -
+  faucet2   biawaksurya            claim       1  -
+  faucet2   bussardrichter         claim       1  -
+  faucet2   blake50seattle         claim       1  -
+  faucet2   bharatanegara          claim       1  -
+  faucet2   bimasurya              claim       1  -
+  faucet2   bimadelima             claim       1  -
+  faucet2   bakausakti             claim       1  -
+  faucet2   badakkencanamustika    claim       1  -
+  faucet2   baharimulia            claim       1  -
+  faucet2   bimajaya               claim       0  -
+  faucet2   bimasentosa            claim       0  -
+  faucet2   baharisakti            claim       0  -
+  faucet1   anoaberdikari          claim       0  -
+  faucet1   abimanyukarya          claim       0  -
+  faucet1   abimanyucemerlang      claim       0  -
+  faucet1   anoanagari             claim       0  -
 
 CHANNEL (diperiksa 10:19:51)
   wallet: 40 | sukses: 16 | refund: 26 | menunggu: 0 | terkunci: 0
 
 BOT HIDUP
   bot              jumlah  menit
-  (tidak ada)
+  monitor               2      1
+  worker               40      1
 
 HASIL TERAKHIR
   08:42:49  abimanyukeris          spend   GAGAL
