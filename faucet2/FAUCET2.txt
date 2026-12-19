@@ -1,10 +1,19 @@
-FAUCET2 | update 2026-12-19 18:21:46
-total wallet: 1000 | klaim OK: 208 | gagal: 355 | FLOP masuk: 1040.00 | hari ini: 0 OK
+FAUCET2 | update 2026-12-19 18:25:07
+total wallet: 1000 | klaim OK: 208 | gagal: 364 | FLOP masuk: 1040.00 | hari ini: 0 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet2
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 18:24  biawakutama             [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 149s
+  12-19 18:24  blitzfischer            [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 138s
+  12-19 18:24  bentalapermai           [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 115s
+  12-19 18:24  baharimantap            [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 122s
+  12-19 18:23  bayukomodo              [GAGAL]  at process.processTicksAndRejections (node:internal/process/task_queue  | 1027s
+  12-19 18:22  biawakyudha             [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 268s
+  12-19 18:22  badakperdana            [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 218s
+  12-19 18:21  bromoberdikari          [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 181s
+  12-19 18:21  baermarlene             [GAGAL]  … try 10: the faucet is busy (capacity full); about 9 more minutes...  | 753s
   12-19 18:21  badakkencanasejahtera   [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 175s
   12-19 18:20  benjamin18tampines      [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 397s
   12-19 18:20  biawakgemilang          [GAGAL]  HTTP 403 / Cloudflare in front of the faucet blocked this connection (  | 1105s
