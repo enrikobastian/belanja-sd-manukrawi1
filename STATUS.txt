@@ -1,46 +1,51 @@
-STATUS | update 2026-12-19 17:37:36 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 17:40:53 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
-SEDANG DIKERJAKAN: 30 akun
+SEDANG DIKERJAKAN: 35 akun
   folder    wallet                 aksi    menit  channel
-  faucet2   badakkencanaperkasa    claim      18  -
-  faucet2   bromoabadi             claim      17  -
-  faucet2   badakkesuma            claim      14  -
-  faucet1   abimanyubertuah        claim      14  -
-  faucet2   beacongoh              claim      12  -
-  faucet2   biawakteguh            claim      11  -
-  faucet2   bharatautama           claim      11  -
-  faucet1   abimanyubuana          claim      10  -
-  faucet2   beaconbriggs           claim       9  -
-  faucet2   biawakindah            claim       8  -
-  faucet1   abimanyubestari        claim       8  -
-  faucet1   abimanyuberdaulat      claim       7  -
-  faucet2   bakauperkasa           claim       6  -
-  faucet2   bantengberdaya         claim       6  -
-  faucet2   bromoarif              claim       6  -
-  faucet2   beoratna               claim       6  -
-  faucet1   adipatimahkota         claim       6  -
-  faucet2   bentalaratna           claim       5  -
-  faucet2   beaconunggul           claim       5  -
-  faucet2   biawakampuh            claim       4  -
-  faucet1   abimanyuberwibawa      claim       4  -
-  faucet2   benaudi                claim       4  -
-  faucet2   buyapembina            claim       3  -
-  faucet2   biawakintan            claim       3  -
-  faucet1   adipatimahkota         claim       3  -
-  faucet2   bremenmaria            claim       2  -
-  faucet2   buayapraja             claim       1  -
-  faucet1   abimanyuberdaya        claim       1  -
-  faucet1   abimanyukeris          claim       0  -
-  faucet1   abimanyubermartabat    claim       0  -
+  faucet2   badakkesuma            claim      18  -
+  faucet2   biawakteguh            claim      15  -
+  faucet2   bharatautama           claim      15  -
+  faucet2   beaconbriggs           claim      13  -
+  faucet1   abimanyuberdaulat      claim      10  -
+  faucet2   bakauperkasa           claim       9  -
+  faucet2   bromoarif              claim       9  -
+  faucet2   beoratna               claim       9  -
+  faucet1   adipatimahkota         claim       9  -
+  faucet2   bentalaratna           claim       8  -
+  faucet1   abimanyuberwibawa      claim       7  -
+  faucet2   benaudi                claim       7  -
+  faucet2   buyapembina            claim       6  -
+  faucet2   biawakintan            claim       6  -
+  faucet2   bremenmaria            claim       5  -
+  faucet1   abimanyubermartabat    claim       3  -
+  faucet1   abimanyukarsa          claim       3  -
+  faucet1   abigail24challenger    claim       3  -
+  faucet2   bantengindah           claim       2  -
+  faucet2   cakrawalasentosa       claim       2  -
+  faucet2   bimakencana            claim       1  -
+  faucet1   abigail22dallas        claim       1  -
+  faucet1   abimanyugemilang       claim       1  -
+  faucet2   budisaputra            claim       1  -
+  faucet1   abimanyuberjaya        claim       1  -
+  faucet2   cakrawalasentana       claim       1  -
+  faucet1   akasiaberwibawa        claim       1  -
+  faucet2   cakrawalaperwira       claim       1  -
+  faucet2   buayacipta             claim       0  -
+  faucet1   adipatinegara          claim       0  -
+  faucet1   angkasaintan           claim       0  -
+  faucet1   abimanyuberdaya        claim       0  -
+  faucet2   biawakkencana          claim       0  -
+  faucet1   abadieko               claim       0  -
+  faucet1   arjunazamrud           claim       0  -
 
 CHANNEL (diperiksa 10:19:51)
   wallet: 40 | sukses: 16 | refund: 26 | menunggu: 0 | terkunci: 0
 
 BOT HIDUP
   bot              jumlah  menit
-  monitor               2    405
-  worker               40    405
+  monitor               2    409
+  worker               40    409
 
 HASIL TERAKHIR
   08:42:49  abimanyukeris          spend   GAGAL
