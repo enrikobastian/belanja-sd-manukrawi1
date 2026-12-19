@@ -1,11 +1,11 @@
-GUDANG FAUCET | update 2026-12-19 18:39:32
-11 folder | 11000 wallet | klaim OK: 1019 | gagal: 1099 | FLOP masuk: 5120
+GUDANG FAUCET | update 2026-12-19 18:42:53
+11 folder | 11000 wallet | klaim OK: 1019 | gagal: 1117 | FLOP masuk: 5120
 satu tautan untuk semua folder; rincian ada di file masing-masing folder
 
 === RINGKAS PER FOLDER ===
 folder      wallet      OK   gagal    FLOP  tautan
-faucet1       1000     245     455    1250  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet1/FAUCET1.txt
-faucet2       1000     220     385    1100  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet2/FAUCET2.txt
+faucet1       1000     245     467    1250  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet1/FAUCET1.txt
+faucet2       1000     220     391    1100  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet2/FAUCET2.txt
 faucet3       1000      90      44     450  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet3/FAUCET3.txt
 faucet4       1000     101      58     505  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet4/FAUCET4.txt
 faucet5       1000      69      43     345  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet5/FAUCET5.txt
@@ -17,6 +17,24 @@ faucet10      1000       0       0       0  https://github.com/enrikobastian/bel
 faucet11      1000     243      69    1215  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet11/FAUCET11.txt
 
 === KLAIM TERAKHIR (40 terbaru, semua folder) ===
+  12-19 18:42  sikiricvicente          [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 18:42  pamonasubrmnnym         [GAGAL]  maks percobaan  | sumber: faucet1
+  12-19 18:42  thimphuhukumdar         [GAGAL]  … try 5: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 18:42  barkahsalumets          [GAGAL]  … try 3: the faucet is busy (capacity full); a  | sumber: faucet1
+  12-19 18:42  avilamallorie           [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet2
+  12-19 18:42  kurdishborahan          [GAGAL]  … try 4: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 18:41  mhmdmynnodanga          [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet1
+  12-19 18:41  ahaljovanovic           [GAGAL]  maks percobaan  | sumber: faucet1
+  12-19 18:41  wynantsmunsee           [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet1
+  12-19 18:41  zecchinimakolkol        [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 18:41  federacijaorlena        [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet1
+  12-19 18:41  anubhbnarkis            [GAGAL]  maks percobaan  | sumber: faucet1
+  12-19 18:41  shrqybrantley           [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet1
+  12-19 18:41  fgnycetnaa              [GAGAL]  maks percobaan  | sumber: faucet1
+  12-19 18:40  ansermaindrjit          [GAGAL]  … try 3: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 18:40  kaidenubaghara          [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet1
+  12-19 18:40  bhainingivalds          [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet1
+  12-19 18:40  fuzaylovmubarak         [GAGAL]  maks percobaan  | sumber: faucet1
   12-19 18:39  subaahubumbita          [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet2
   12-19 18:38  fraccipalu              [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet2
   12-19 18:38  ahaljovanovic           [GAGAL]  maks percobaan  | sumber: faucet1
@@ -39,21 +57,3 @@ faucet11      1000     243      69    1215  https://github.com/enrikobastian/bel
   12-19 18:29  bhainingivalds          [GAGAL]  … try 14: the faucet is busy (capacity full);   | sumber: faucet1
   12-19 18:29  herrmannergonul         [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet1
   12-19 18:29  nachqebialajcak         [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet2
-  12-19 18:29  kaidenubaghara          [GAGAL]  tidak ada jawaban (akan retry)  | sumber: faucet1
-  12-19 18:28  nigmetpsikye            [GAGAL]  HTTP 503 | The faucet's answer is unclear (ind  | sumber: faucet2
-  12-19 18:28  fgnycetnaa              [GAGAL]  maks percobaan  | sumber: faucet1
-  12-19 18:28  wynantsmunsee           [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet1
-  12-19 18:28  guntaivrhovec           [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet1
-  12-19 18:28  veyslliiliyah           [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet1
-  12-19 18:28  anubhbnarkis            [GAGAL]  maks percobaan  | sumber: faucet1
-  12-19 18:27  darmantoculachain       [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet2
-  12-19 18:27  natsoulekarolidou       [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet2
-  12-19 18:27  alajajyanurban          [GAGAL]  … try 12: the faucet is busy (capacity full);   | sumber: faucet1
-  12-19 18:27  fuzaylovmubarak         [GAGAL]  maks percobaan  | sumber: faucet1
-  12-19 18:27  pesnicamikkola          [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet2
-  12-19 18:27  zenagrizzo              [GAGAL]  The faucet's answer is unclear (Faucet request  | sumber: faucet1
-  12-19 18:26  mphembasibongile        [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet2
-  12-19 18:26  natsoulekarolidou       [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet2
-  12-19 18:26  verhaarsikwayo          [GAGAL]  … try 8: the faucet is busy (capacity full); a  | sumber: faucet2
-  12-19 18:26  wellensboikin           [GAGAL]  maks percobaan  | sumber: faucet1
-  12-19 18:26  ahaljovanovic           [GAGAL]  maks percobaan  | sumber: faucet1
