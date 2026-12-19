@@ -1,4 +1,4 @@
-BELANJA1 | update 2026-12-19 16:10:20
+BELANJA1 | update 2026-12-19 16:21:51
 hari ini: sukses 15 | gagal 24 | belum diverifikasi 0 | ke miner 9.35 | grant 60.00 | fee hangus ±40.45
 claim tanpa spend hari ini: 0
 satu kartu = satu akun | urut aktivitas terbaru | SUKSES = FLOPScan menyatakan PAID
@@ -10,6 +10,7 @@ abimanyuberdikari        5.00      0  13.56    +8.56    1/0    PROFIT
 abimanyuampuh            5.00      0  13.56    +8.56    1/0    PROFIT
 abigailbrooklyncd        5.00     10  13.56    +8.56    1/0    PROFIT
 abimanyuagung            5.00     10  13.56    +8.56    1/0    PROFIT
+abimanyucipta            5.00      0  13.55    +8.55    1/0    PROFIT
 aarontoyota32            5.00     10  13.55    +8.55    1/0    PROFIT
 abimanyucahaya           5.00      0  13.55    +8.55    1/0    PROFIT
 abimanyucemerlang        5.00      0  13.55    +8.55    1/0    PROFIT
@@ -21,7 +22,6 @@ adisumatra9              5.00      0  12.17    +7.17    1/0    PROFIT
 adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
 abimanyukesuma           5.00      0   5.00    +0.00    0/2    BONCOS
 abimanyuintan            5.00      0   3.56    -1.44    1/0    BONCOS
-abimanyucipta            5.00      0   3.55    -1.45    1/0    BONCOS
 abimanyubuana            5.00      0   3.48    -1.52    0/1    BONCOS
 abimanyujaya             5.00      0   3.48    -1.52    0/1    BONCOS
 abigail46viper           5.00      0   3.47    -1.53    0/1    BONCOS
@@ -43,7 +43,7 @@ abimanyukeris            5.00      0   2.81    -2.19    0/1    BONCOS
 abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
 abimanyukarya            5.00      0   2.80    -2.20    0/1    BONCOS
 abimanyudigdaya          5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +73.30 FLOP
+total selisih akun yang sudah selesai: +83.30 FLOP
 
 --- 2026-12-19 ----------------------------------------
 

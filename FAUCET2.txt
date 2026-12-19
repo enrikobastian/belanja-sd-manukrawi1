@@ -1,10 +1,16 @@
-FAUCET2 | update 2026-12-19 16:19:53
-total wallet: 1000 | klaim OK: 208 | gagal: 113 | FLOP masuk: 1040.00 | hari ini: 0 OK
+FAUCET2 | update 2026-12-19 16:21:59
+total wallet: 1000 | klaim OK: 208 | gagal: 119 | FLOP masuk: 1040.00 | hari ini: 0 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet2
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 16:21  bharataratna            [GAGAL]  … try 9: the faucet is busy (capacity full); about 9 more minutes...  | 903s
+  12-19 16:21  botschafterkoch         [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 415s
+  12-19 16:21  bimapermai              [GAGAL]  … try 9: the faucet is busy (capacity full); about 9 more minutes...  | 870s
+  12-19 16:20  brodyapple              [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 259s
+  12-19 16:20  bangauperwira           [GAGAL]  … try 9: the faucet is busy (capacity full); about 9 more minutes...  | 831s
+  12-19 16:20  beaconpalmer            [GAGAL]  … try 8: the faucet is busy (capacity full); about 10 more minutes...  | 825s
   12-19 16:19  beomustika              [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 293s
   12-19 16:18  badakkencanacemerlang   [GAGAL]  … try 6: the faucet is busy (capacity full); about 13 more minutes...  | 717s
   12-19 16:18  blitzschmidt            [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 404s
