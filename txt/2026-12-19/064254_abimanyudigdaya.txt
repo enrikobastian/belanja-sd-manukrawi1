@@ -1,0 +1,90 @@
+waktu: 2026-12-19 06:42:54 | hasil: gagal | durasi: 2285s
+
+[G1:001/1] abimanyudigdaya
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:001/1] abimanyudigdaya  ST2 PUNYA tier=T0 saldo=5.0 | saldo 5.000 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:001/1] abimanyudigdaya  SPEND budget=2.5 per=0.6 max=2.5 n=1
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+  S1 spend | 06:42:56 | menjalankan S1 spend | 0s
+  S1 spend | 06:43:07 | channel kompute | 11s
+  S1 spend \ 06:43:37 | channel kompute | 41s
+  S1 spend - 06:44:07 | channel kompute | 71s
+  S1 spend / 06:44:37 | channel kompute | 101s
+  S1 spend / 06:45:07 | channel kompute | 131s
+  S1 spend | 06:45:37 | channel kompute | 161s
+  S1 spend \ 06:46:07 | channel kompute | 191s
+  S1 spend \ 06:46:37 | channel kompute | 221s
+  S1 spend - 06:47:07 | channel kompute | 251s
+  S1 spend / 06:47:36 | channel kompute | 281s
+  S1 spend / 06:48:07 | channel kompute | 311s
+  S1 spend | 06:48:37 | channel kompute | 341s
+  S1 spend | 06:49:07 | channel kompute | 371s
+  S1 spend \ 06:49:37 | channel kompute | 401s
+  S1 spend - 06:50:06 | channel kompute | 431s
+  S1 spend - 06:50:37 | channel kompute | 461s
+  S1 spend / 06:51:07 | channel kompute | 491s
+  S1 spend / 06:51:37 | channel kompute | 521s
+  S1 spend / 06:52:07 | channel kompute | 551s
+  S1 spend | 06:52:37 | channel kompute | 581s
+  S1 spend | 06:53:07 | channel kompute | 611s
+  S1 spend | 06:53:37 | channel kompute | 641s
+  S1 spend \ 06:54:07 | channel kompute | 671s
+  S1 spend - 06:54:37 | channel kompute | 701s
+  S1 spend - 06:55:07 | channel kompute | 731s
+  S1 spend - 06:55:37 | channel kompute | 761s
+  S1 spend / 06:56:07 | channel kompute | 791s
+  S1 spend | 06:56:37 | channel kompute | 821s
+  S1 spend | 06:57:07 | channel kompute | 851s
+  S1 spend | 06:57:37 | channel kompute | 881s
+  S1 spend \ 06:58:07 | channel kompute | 911s
+  S1 spend - 06:58:36 | channel kompute | 941s
+  S1 spend - 06:59:07 | channel kompute | 971s
+  S1 spend / 06:59:37 | channel kompute | 1001s
+  S1 spend | 07:00:07 | channel kompute | 1031s
+  S1 spend \ 07:00:37 | channel kompute | 1061s
+  S1 spend \ 07:01:07 | channel kompute | 1091s
+  S1 spend - 07:01:37 | channel kompute | 1121s
+  S1 spend / 07:02:07 | channel kompute | 1151s
+  S1 spend / 07:02:37 | channel kompute | 1181s
+  S1 spend | 07:03:07 | channel kompute | 1211s
+  S1 spend \ 07:03:37 | channel kompute | 1241s
+  S1 spend \ 07:04:07 | channel kompute | 1271s
+  S1 spend - 07:04:37 | channel kompute | 1301s
+  S1 spend - 07:05:07 | channel kompute | 1331s
+  S1 spend - 07:05:37 | channel kompute | 1361s
+  S1 spend / 07:06:07 | channel kompute | 1391s
+  S1 spend / 07:06:37 | channel kompute | 1421s
+  S1 spend | 07:07:07 | channel kompute | 1451s
+  S1 spend | 07:07:37 | channel kompute | 1481s
+  S1 spend \ 07:08:07 | channel kompute | 1511s
+  S1 spend - 07:08:37 | channel kompute | 1541s
+  S1 spend - 07:09:07 | channel kompute | 1571s
+  S1 spend - 07:09:37 | channel kompute | 1601s
+  S1 spend / 07:10:07 | channel kompute | 1631s
+  S1 spend | 07:10:37 | channel kompute | 1661s
+  S1 spend | 07:11:07 | channel kompute | 1691s
+  S1 spend \ 07:11:37 | channel kompute | 1721s
+  S1 spend \ 07:12:07 | channel kompute | 1751s
+  S1 spend - 07:12:37 | channel kompute | 1781s
+  S1 spend / 07:13:07 | channel kompute | 1811s
+  S1 spend / 07:13:37 | channel kompute | 1841s
+  S1 spend / 07:14:07 | channel kompute | 1871s
+  S1 spend | 07:14:37 | channel kompute | 1901s
+  S1 spend | 07:15:07 | channel kompute | 1931s
+  S1 spend \ 07:15:36 | channel kompute | 1961s
+  S1 spend \ 07:16:07 | channel kompute | 1991s
+  S1 spend - 07:16:37 | channel kompute | 2021s
+  S1 spend / 07:17:07 | channel kompute | 2051s
+  S1 spend | 07:17:36 | channel kompute | 2081s
+  S1 spend | 07:18:07 | channel kompute | 2111s
+  S1 spend | 07:18:37 | channel kompute | 2141s
+  S1 spend \ 07:19:07 | channel kompute | 2171s
+  S1 spend \ 07:19:37 | channel kompute | 2201s
+  S1 spend - 07:20:07 | channel kompute | 2231s
+  S1 spend - 07:20:37 | channel kompute | 2261s
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=0 dikembalikan=1 menunggu=0 terkunci=0
+  > SPEND REFUND (2284s) | SESI DI-REFUND - jaringan tidak bayar -> RETRY
