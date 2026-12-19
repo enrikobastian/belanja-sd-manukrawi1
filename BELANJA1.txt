@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 07:24:19
-hari ini: sukses 13 | gagal 17 | belum diverifikasi 0 | ke miner 8.33 | grant 60.00 | fee hangus ±30.83
+BELANJA1 | update 2026-12-19 07:24:35
+hari ini: sukses 13 | gagal 17 | belum diverifikasi 1 | ke miner 8.33 | grant 60.00 | fee hangus ±30.83
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -18,6 +18,7 @@ abimanyuampuh            5.00      0   3.56    -1.44    1/0    BONCOS
 abimanyucipta            5.00      0   3.55    -1.45    1/0    BONCOS
 abimanyucemerlang        5.00      0   3.55    -1.45    1/0    BONCOS
 abimanyudelima           5.00      0   3.55    -1.45    1/0    BONCOS
+abimanyudharma           5.00      0   3.55    -1.45    1/0    BONCOS
 abimanyubuana            5.00      0   3.48    -1.52    0/1    BONCOS
 abigail46viper           5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyuberwibawa        5.00      0   3.47    -1.53    0/1    BONCOS
@@ -35,11 +36,11 @@ abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
 abigail24challenger      5.00      0   2.82    -2.18    0/1    BONCOS
 abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
 abimanyudigdaya          5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +35.81 FLOP
+total selisih akun yang sudah selesai: +34.36 FLOP
 
 --- 2026-12-19 ----------------------------------------
 
-#31  06:58  abimanyugemilang  [GAGAL]
+#32  06:58  abimanyugemilang  [GAGAL]
   wallet : 5G5Xw3Dng1...s4W1FG
   miner  : miner07.95-216-35-23.sslip.io
   model  : qwen/qwen3-14b
@@ -49,7 +50,7 @@ total selisih akun yang sudah selesai: +35.81 FLOP
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x4a353bb4e2e7e0944dc3801338ad0bb79e92af0487e4833666a6046e70923faa
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#30  06:42  abimanyudigdaya  [GAGAL]
+#31  06:42  abimanyudigdaya  [GAGAL]
   wallet : 5C8wYeTnk1...3yzPbU
   miner  : granbluefantasy.eu:28647 (5FxhTrkHWm...dWbtBG)
   model  : qwen/qwen3-14b
@@ -58,6 +59,15 @@ total selisih akun yang sudah selesai: +35.81 FLOP
   channel: timedout / REFUNDED
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xc2f9f6802ca6199fdac8e5e0b3b3af25adf78bf57e5f64a3f961390ba4e4feae
   sebab  : SESI DI-REFUND - jaringan tidak bayar
+
+#30  06:41  abimanyudharma  [BELUM DIVERIFIKASI]
+  wallet : 5EbfGBGzwU...aBnaxz
+  miner  : granbluefantasy.eu:28645
+  model  : qwen/qwen3-14b
+  spend  : bayar 0.60 | fee 0.85 | 2560s
+  saldo  : 5.00 -> 3.55
+  channel: belum terbaca / -
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x529a1a7cb7d79203a1899f62d3c298b40f06b12269aea9bfc0c5cfad22aaef8c
 
 #29  06:22  abimanyudelima  [SUKSES]
   wallet : 5DSKhXkF4T...wgw8JJ
