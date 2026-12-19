@@ -1,44 +1,49 @@
-STATUS | update 2026-12-19 18:35:36 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 18:39:43 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
-SEDANG DIKERJAKAN: 28 akun
+SEDANG DIKERJAKAN: 33 akun
   folder    wallet                 aksi    menit  channel
-  faucet2   fraccipalu             claim       2  -
-  faucet2   degenanzamudio         claim       2  -
-  faucet2   thimphuhukumdar        claim       2  -
-  faucet2   rnyjitlikum            claim       2  -
-  faucet2   udmurttsiakos          claim       2  -
-  faucet2   kupkovasenkova         claim       2  -
-  faucet2   nyokongudvards         claim       2  -
-  faucet2   subaahubumbita         claim       2  -
-  faucet2   jeanniebenedita        claim       2  -
-  faucet2   magutshwatosoune       claim       2  -
-  faucet2   gianglittleton         claim       2  -
-  faucet2   nixontudor             claim       2  -
-  faucet2   tugimancassiano        claim       2  -
-  faucet2   ansermaindrjit         claim       2  -
-  faucet2   fiannaigharnthor       claim       2  -
-  faucet2   ebughudhrmdaas         claim       2  -
-  faucet2   kurdishborahan         claim       2  -
-  faucet2   margaryanpatuakhali    claim       2  -
-  faucet2   pausinisekani          claim       2  -
-  faucet2   dimashqsaelaugs        claim       1  -
-  faucet1   daniquewaritai         claim       1  -
-  faucet1   fgnycetnaa             claim       1  -
-  faucet1   nphntanguita           claim       1  -
-  faucet1   deividassankuru        claim       1  -
-  faucet1   wellensboikin          claim       1  -
-  faucet1   shrqybrantley          claim       0  -
-  faucet1   pamonasubrmnnym        claim       0  -
-  faucet1   bhainingivalds         claim       0  -
+  faucet2   degenanzamudio         claim       6  -
+  faucet2   thimphuhukumdar        claim       6  -
+  faucet2   rnyjitlikum            claim       6  -
+  faucet2   kupkovasenkova         claim       6  -
+  faucet2   nyokongudvards         claim       6  -
+  faucet2   jeanniebenedita        claim       6  -
+  faucet2   gianglittleton         claim       6  -
+  faucet2   ansermaindrjit         claim       6  -
+  faucet2   fiannaigharnthor       claim       6  -
+  faucet2   kurdishborahan         claim       6  -
+  faucet2   margaryanpatuakhali    claim       6  -
+  faucet1   daniquewaritai         claim       5  -
+  faucet1   deividassankuru        claim       5  -
+  faucet1   shrqybrantley          claim       4  -
+  faucet1   bhainingivalds         claim       4  -
+  faucet1   kaidenubaghara         claim       4  -
+  faucet1   nyankoleheryanto       claim       3  -
+  faucet1   gilbertmahdiev         claim       3  -
+  faucet1   zenagrizzo             claim       3  -
+  faucet1   wynantsmunsee          claim       3  -
+  faucet1   barkahsalumets         claim       2  -
+  faucet2   zecchinimakolkol       claim       2  -
+  faucet2   cakrajiyacallao        claim       2  -
+  faucet2   granadamarley          claim       2  -
+  faucet2   guarneritonsea         claim       1  -
+  faucet2   pirotskimalave         claim       1  -
+  faucet2   gladysmatumbi          claim       1  -
+  faucet2   sikiricvicente         claim       1  -
+  faucet1   fuzaylovmubarak        claim       1  -
+  faucet1   guntaivrhovec          claim       1  -
+  faucet2   shaarminbrannelly      claim       1  -
+  faucet2   galeanokuchuxize       claim       0  -
+  faucet1   ioneliasouthland       claim       0  -
 
 CHANNEL (diperiksa 10:19:51)
   wallet: 40 | sukses: 16 | refund: 26 | menunggu: 0 | terkunci: 0
 
 BOT HIDUP
   bot              jumlah  menit
-  monitor               2      2
-  worker               40      2
+  monitor               2      6
+  worker               40      6
 
 HASIL TERAKHIR
   08:42:49  guntaivrhovec          spend   GAGAL
