@@ -1,10 +1,18 @@
-FAUCET1 | update 2026-12-19 18:14:25
-total wallet: 1000 | klaim OK: 226 | gagal: 406 | FLOP masuk: 1155.00 | hari ini: 6 OK
+FAUCET1 | update 2026-12-19 18:18:10
+total wallet: 1000 | klaim OK: 226 | gagal: 414 | FLOP masuk: 1155.00 | hari ini: 6 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet1
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 18:18  akasiaberwibawa         [GAGAL]  maks percobaan  | 64s
+  12-19 18:17  abimanyubermartabat     [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 128s
+  12-19 18:16  adipatimahkota          [GAGAL]  tidak ada jawaban (akan retry)  | 1142s
+  12-19 18:16  angkasasurya            [GAGAL]  maks percobaan  | 95s
+  12-19 18:16  abigail46viper          [GAGAL]  … try 6: the faucet is busy (capacity full); about 13 more minutes...  | 636s
+  12-19 18:15  angkasaintan            [GAGAL]  maks percobaan  | 98s
+  12-19 18:15  adipatinegara           [GAGAL]  maks percobaan  | 110s
+  12-19 18:14  abimanyubuana           [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 447s
   12-19 18:14  alapberjaya             [GAGAL]  maks percobaan  | 89s
   12-19 18:13  abimanyukarya           [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 114s
   12-19 18:13  abimanyugemilang        [GAGAL]  HTTP 503 / The faucet's answer is unclear (indexer_unavailable, Faucet  | 641s
