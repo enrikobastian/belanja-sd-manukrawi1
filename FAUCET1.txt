@@ -1,5 +1,5 @@
-FAUCET1 | update 2026-12-19 07:24:38
-total wallet: 1000 | siap belanja (>=3 FLOP): 983 | total FLOP: 4979.36
+FAUCET1 | update 2026-12-19 07:26:08
+total wallet: 1000 | siap belanja (>=3 FLOP): 983 | total FLOP: 4977.92
 sumber: faucet resmi FLOP lewat @flop-labs/sdk
 
 === 30 CLAIM TERAKHIR ====
@@ -335,7 +335,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
  870  -         abimanyucipta               3.55  5Fjt5RW3bt...Lq7M6E
  869  -         abimanyudelima              3.55  5DSKhXkF4T...wgw8JJ
  868  -         abimanyudharma              3.55  5EbfGBGzwU...aBnaxz
- 867  -         abimanyuintan               5.00  5G7L9Uwv6n...j1JDtd
+ 867  -         abimanyuintan               3.56  5G7L9Uwv6n...j1JDtd
  866  -         abimanyujaya                5.00  5Gm17dNUNv...34fkiL
  865  -         abimanyukarsa               5.00  5E2kZnLX35...VBXjSM
  864  -         abimanyukarya               5.00  5EyMAM4Fik...tARDUF

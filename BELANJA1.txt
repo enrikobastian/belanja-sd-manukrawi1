@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 07:24:35
-hari ini: sukses 13 | gagal 17 | belum diverifikasi 1 | ke miner 8.33 | grant 60.00 | fee hangus ±30.83
+BELANJA1 | update 2026-12-19 07:26:04
+hari ini: sukses 14 | gagal 17 | belum diverifikasi 0 | ke miner 8.84 | grant 60.00 | fee hangus ±30.83
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -60,13 +60,13 @@ total selisih akun yang sudah selesai: +34.36 FLOP
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xc2f9f6802ca6199fdac8e5e0b3b3af25adf78bf57e5f64a3f961390ba4e4feae
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#30  06:41  abimanyudharma  [BELUM DIVERIFIKASI]
+#30  06:41  abimanyudharma  [SUKSES]
   wallet : 5EbfGBGzwU...aBnaxz
-  miner  : granbluefantasy.eu:28645
+  miner  : granbluefantasy.eu:28645 (5GTANkJoWP...JBKSnC)
   model  : qwen/qwen3-14b
-  spend  : bayar 0.60 | fee 0.85 | 2560s
+  spend  : bayar 0.60 | ke miner 0.51 | fee 0.85 | 2560s
   saldo  : 5.00 -> 3.55
-  channel: belum terbaca / -
+  channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x529a1a7cb7d79203a1899f62d3c298b40f06b12269aea9bfc0c5cfad22aaef8c
 
 #29  06:22  abimanyudelima  [SUKSES]
