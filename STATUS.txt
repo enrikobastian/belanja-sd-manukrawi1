@@ -1,51 +1,47 @@
-STATUS | update 2026-12-19 11:09:13 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 11:12:31 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
-SEDANG DIKERJAKAN: 35 akun
+SEDANG DIKERJAKAN: 31 akun
   folder    wallet                 aksi    menit  channel
-  faucet2   baharisejati           claim      17  -
-  faucet2   bussardrichter         claim      17  -
-  faucet2   bharatanegara          claim      17  -
-  faucet2   bakausakti             claim      17  -
-  faucet2   budi76santoso          claim      12  -
-  faucet1   abimanyubermartabat    claim      12  -
-  faucet2   baharidelima           claim      11  -
-  faucet1   abimanyubertuah        claim      11  -
-  faucet2   bentalabermartabat     claim      10  -
-  faucet2   buayacahaya            claim      10  -
-  faucet1   abimanyubestari        claim       9  -
-  faucet2   bakaucemerlang         claim       9  -
-  faucet2   baerkatharina          claim       8  -
-  faucet2   bantengabadi           claim       8  -
-  faucet1   abimanyukeris          claim       8  -
-  faucet2   beschuetzerlang        claim       7  -
-  faucet2   buayaindah             claim       7  -
-  faucet2   bonjolmandraguna       claim       6  -
-  faucet2   bangaunusa             claim       6  -
-  faucet2   bharatabestari         claim       6  -
-  faucet1   abimanyuampuh          claim       6  -
-  faucet1   abimanyukencana        claim       5  -
-  faucet2   bantengsejati          claim       5  -
-  faucet1   abimanyuberdaulat      claim       5  -
-  faucet2   bengteckorchard91      claim       4  -
-  faucet1   adipatimahkota         claim       4  -
-  faucet2   bussardschroeder       claim       4  -
-  faucet2   buayamulia             claim       4  -
-  faucet1   abimanyuberdaulat      claim       4  -
-  faucet1   abimanyuberdaya        claim       3  -
-  faucet1   abimanyuintan          claim       3  -
-  faucet1   abimanyukarya          claim       1  -
-  faucet1   abigail46viper         claim       0  -
-  faucet1   adipatinegara          claim       0  -
-  faucet1   anggrekmerdeka         claim       0  -
+  faucet2   budi76santoso          claim      16  -
+  faucet1   abimanyubermartabat    claim      15  -
+  faucet2   baharidelima           claim      14  -
+  faucet1   abimanyubertuah        claim      14  -
+  faucet1   abimanyubestari        claim      13  -
+  faucet2   bakaucemerlang         claim      12  -
+  faucet2   baerkatharina          claim      12  -
+  faucet2   bantengabadi           claim      11  -
+  faucet1   abimanyukeris          claim      11  -
+  faucet2   beschuetzerlang        claim      11  -
+  faucet2   buayaindah             claim      10  -
+  faucet2   bonjolmandraguna       claim      10  -
+  faucet2   bangaunusa             claim       9  -
+  faucet1   abimanyuampuh          claim       9  -
+  faucet2   bantengsejati          claim       8  -
+  faucet2   bussardschroeder       claim       8  -
+  faucet2   buayamulia             claim       7  -
+  faucet1   abimanyuberdaulat      claim       7  -
+  faucet1   abimanyuintan          claim       6  -
+  faucet1   abigail46viper         claim       4  -
+  faucet2   bentalazamrud          claim       2  -
+  faucet1   abimanyuberjaya        claim       1  -
+  faucet2   bangauperkasa          claim       1  -
+  faucet2   bentleyblueberrydd     claim       1  -
+  faucet2   bantengmustika         claim       1  -
+  faucet2   baharipermata          claim       1  -
+  faucet2   buayawijaya            claim       1  -
+  faucet1   abimanyuberdaya        claim       1  -
+  faucet2   bangauberwibawa        claim       0  -
+  faucet1   abimanyujaya           claim       0  -
+  faucet1   anoanagari             claim       0  -
 
 CHANNEL (diperiksa 10:19:51)
   wallet: 40 | sukses: 16 | refund: 26 | menunggu: 0 | terkunci: 0
 
 BOT HIDUP
   bot              jumlah  menit
-  monitor               2     17
-  worker               40     17
+  monitor               2     20
+  worker               40     20
 
 HASIL TERAKHIR
   08:42:49  abimanyukeris          spend   GAGAL
