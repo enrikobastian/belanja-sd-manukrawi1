@@ -1,10 +1,45 @@
-FAUCET2 | update 2026-12-19 16:34:01
-total wallet: 1000 | klaim OK: 208 | gagal: 138 | FLOP masuk: 1040.00 | hari ini: 0 OK
+FAUCET2 | update 2026-12-19 16:59:01
+total wallet: 1000 | klaim OK: 208 | gagal: 173 | FLOP masuk: 1040.00 | hari ini: 0 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet2
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 16:58  bromointan              [GAGAL]  tidak ada jawaban (akan retry)  | 1203s
+  12-19 16:58  bayupcx9f               [GAGAL]  tidak ada jawaban (akan retry)  | 1243s
+  12-19 16:58  bantengmulia            [GAGAL]  tidak ada jawaban (akan retry)  | 1234s
+  12-19 16:58  badakpermai             [GAGAL]  tidak ada jawaban (akan retry)  | 1202s
+  12-19 16:58  biawakmantap            [GAGAL]  tidak ada jawaban (akan retry)  | 1291s
+  12-19 16:58  beschuetzerbaron        [GAGAL]  tidak ada jawaban (akan retry)  | 1571s
+  12-19 16:58  bangauluhur             [GAGAL]  tidak ada jawaban (akan retry)  | 1462s
+  12-19 16:58  beschuetzerbecker       [GAGAL]  tidak ada jawaban (akan retry)  | 1243s
+  12-19 16:58  bantengpermai           [GAGAL]  tidak ada jawaban (akan retry)  | 1625s
+  12-19 16:58  beoberwibawa            [GAGAL]  tidak ada jawaban (akan retry)  | 2043s
+  12-19 16:58  badakkencanasentosa     [GAGAL]  tidak ada jawaban (akan retry)  | 1732s
+  12-19 16:58  baermarlene             [GAGAL]  tidak ada jawaban (akan retry)  | 1428s
+  12-19 16:58  bangausakti             [GAGAL]  tidak ada jawaban (akan retry)  | 2039s
+  12-19 16:58  buayanusa               [GAGAL]  tidak ada jawaban (akan retry)  | 1270s
+  12-19 16:58  bahariabadi             [GAGAL]  tidak ada jawaban (akan retry)  | 1294s
+  12-19 16:58  beocipta                [GAGAL]  tidak ada jawaban (akan retry)  | 1295s
+  12-19 16:58  beosakti                [GAGAL]  tidak ada jawaban (akan retry)  | 1207s
+  12-19 16:58  buyadigdaya             [GAGAL]  tidak ada jawaban (akan retry)  | 1213s
+  12-19 16:58  blitzkoch               [GAGAL]  tidak ada jawaban (akan retry)  | 1189s
+  12-19 16:39  bakauberwibawa          [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 249s
+  12-19 16:38  bangaucipta             [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-19 16:38  bantengbudiman          [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 526s
+  12-19 16:38  buayadelima             [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 340s
+  12-19 16:38  cakrawalakarya          [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 518s
+  12-19 16:38  bakauintan              [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 378s
+  12-19 16:38  bromoberdaya            [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 815s
+  12-19 16:38  bonjolpengawal          [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 664s
+  12-19 16:37  beoperkasa              [GAGAL]  … try 1: the faucet is busy (capacity full); about 18 more minutes...  | 320s
+  12-19 16:37  bimaluhur               [GAGAL]  … try 5: the faucet is busy (capacity full); about 12 more minutes...  | 762s
+  12-19 16:37  bahariberdikari         [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 744s
+  12-19 16:37  bangaubuana             [GAGAL]  … try 6: the faucet is busy (capacity full); about 13 more minutes...  | 642s
+  12-19 16:37  bakaujaya               [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 667s
+  12-19 16:34  bimabenteng             [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 863s
+  12-19 16:34  biawakbertuah           [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 588s
+  12-19 16:34  cakrawalanegara         [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 569s
   12-19 16:32  bromokusuma             [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 484s
   12-19 16:32  buayabuana              [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 459s
   12-19 16:32  bharataabadi            [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 384s
