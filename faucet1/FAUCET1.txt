@@ -1,10 +1,21 @@
-FAUCET1 | update 2026-12-19 18:10:43
-total wallet: 1000 | klaim OK: 226 | gagal: 395 | FLOP masuk: 1155.00 | hari ini: 6 OK
+FAUCET1 | update 2026-12-19 18:14:25
+total wallet: 1000 | klaim OK: 226 | gagal: 406 | FLOP masuk: 1155.00 | hari ini: 6 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet1
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 18:14  alapberjaya             [GAGAL]  maks percobaan  | 89s
+  12-19 18:13  abimanyukarya           [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 114s
+  12-19 18:13  abimanyugemilang        [GAGAL]  HTTP 503 / The faucet's answer is unclear (indexer_unavailable, Faucet  | 641s
+  12-19 18:12  abigail24challenger     [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 539s
+  12-19 18:12  akasiaberwibawa         [GAGAL]  maks percobaan  | 74s
+  12-19 18:12  anoanagari              [GAGAL]  maks percobaan  | 77s
+  12-19 18:12  abimanyubermartabat     [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 584s
+  12-19 18:11  angkasaintan            [GAGAL]  maks percobaan  | 91s
+  12-19 18:11  abimanyuberjaya         [GAGAL]  … try 9: the faucet is busy (capacity full); about 9 more minutes...  | 868s
+  12-19 18:11  arjunazamrud            [GAGAL]  maks percobaan  | 101s
+  12-19 18:11  abimanyubertuah         [GAGAL]  … try 6: the faucet is busy (capacity full); about 12 more minutes...  | 767s
   12-19 18:10  abimanyukencana         [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 975s
   12-19 18:10  adipatinegara           [GAGAL]  maks percobaan  | 111s
   12-19 18:10  angkasasurya            [GAGAL]  maks percobaan  | 120s
@@ -80,7 +91,6 @@ terbaru di atas | bukti = tautan FLOPScan
   12-19 17:36  arjunazamrud            [GAGAL]  maks percobaan  | 59s
   12-19 17:36  angkasaintan            [GAGAL]  maks percobaan  | 94s
   12-19 17:36  angkasasurya            [GAGAL]  maks percobaan  | 96s
-  12-19 17:36  angkasaintan            [GAGAL]  maks percobaan  | 106s
   12-19 17:35  abigail24challenger     [GAGAL]  … try 10: the faucet is busy (capacity full); about 8 more minutes...  | 680s
   12-19 17:35  adipatinegara           [GAGAL]  maks percobaan  | 138s
   12-19 17:35  alapberjaya             [GAGAL]  maks percobaan  | 188s

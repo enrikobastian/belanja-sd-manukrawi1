@@ -1,10 +1,20 @@
-FAUCET2 | update 2026-12-19 18:10:43
-total wallet: 1000 | klaim OK: 208 | gagal: 324 | FLOP masuk: 1040.00 | hari ini: 0 OK
+FAUCET2 | update 2026-12-19 18:14:25
+total wallet: 1000 | klaim OK: 208 | gagal: 334 | FLOP masuk: 1040.00 | hari ini: 0 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet2
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 18:14  baharipermai            [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 268s
+  12-19 18:14  bahariindah             [GAGAL]  … try 7: the faucet is busy (capacity full); about 11 more minutes...  | 653s
+  12-19 18:13  badakdharma             [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-19 18:13  bangauberdikari         [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 313s
+  12-19 18:13  bharatamerdeka          [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 75s
+  12-19 18:12  bentalateguh            [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 1114s
+  12-19 18:12  bimasurya               [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 181s
+  12-19 18:12  bangaunirwana           [GAGAL]  … try 7: the faucet is busy (capacity full); about 11 more minutes...  | 812s
+  12-19 18:11  bromobestari            [GAGAL]  … try 8: the faucet is busy (capacity full); about 10 more minutes...  | 830s
+  12-19 18:11  bimasinggasana          [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 195s
   12-19 18:10  cakrawalaperkasa        [GAGAL]  … try 6: the faucet is busy (capacity full); about 12 more minutes...  | 703s
   12-19 18:10  bantengwirajaya         [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 218s
   12-19 18:10  cakrawalaperkasa        [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 353s
