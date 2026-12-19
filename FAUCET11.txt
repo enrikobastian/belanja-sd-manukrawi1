@@ -1,0 +1,131 @@
+FAUCET11 | update 2026-12-19 16:19:53
+total wallet: 1000 | klaim OK: 243 | gagal: 69 | FLOP masuk: 1215.00 | hari ini: 0 OK
+sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet11
+terbaru di atas | bukti = tautan FLOPScan
+
+
+--- 2026-12-18 ----------------------------------------------
+  12-18 17:03  tumenggungkokoh         [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 335s
+  12-18 17:02  waletintan              [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-18 17:02  yudistiracemerlang      [GAGAL]  maks percobaan  | 331s
+  12-18 17:02  tulipnusa               [GAGAL]  … try 7: the faucet is busy (capacity full); about 12 more minutes...  | 562s
+  12-18 17:00  rimbaperkasa            [GAGAL]  maks percobaan  | 658s
+  12-18 17:00  deltacahaya             [SUKSES]  +5 FLOP  | 147s
+      bukti: https://testnet.flopscan.io/transactions/0xe5bdc5dcaf8be1223bf327551b2e06869899539cab8ce33860be87eecfec1395
+  12-18 17:00  timhimbeereee           [SUKSES]  +5 FLOP  | 982s
+      bukti: https://testnet.flopscan.io/transactions/0x242e3f77977aa51812b45e7118a8bb85f622f50d7e4159b52829f26f935d2f8a
+  12-18 16:59  wisanggenigemilang      [SUKSES]  +5 FLOP  | 523s
+      bukti: https://testnet.flopscan.io/transactions/0xb646c5e93521e618a7678be351885fdbb3ce83045732d69c3b34b40d56079d9d
+  12-18 16:59  wyatthawaii86           [GAGAL]  maks percobaan  | 945s
+  12-18 16:58  vanguardpierce          [SUKSES]  +5 FLOP  | 248s
+      bukti: https://testnet.flopscan.io/transactions/0xefd17819db81fd2e918a6f8ef564e48c9e8a529b83ad97cd189deb781fb9421b
+  12-18 16:57  rimbaunggul             [GAGAL]  maks percobaan  | 502s
+  12-18 16:57  waletmakmur             [SUKSES]  +5 FLOP  | 366s
+      bukti: https://testnet.flopscan.io/transactions/0xa59c0167812f7ca218168e3bfa6789cbf6e4df37d757db309775fd6694472a93
+  12-18 16:57  titansterling           [SUKSES]  +5 FLOP  | 824s
+      bukti: https://testnet.flopscan.io/transactions/0x5e71c242eab5ebd02b256325fbec9dedf24f4db9351badfd27726c167e37db22
+  12-18 16:57  voyagerporter           [GAGAL]  … try 1: the faucet is busy (capacity full); about 18 more minutes...  | 155s
+  12-18 16:56  wahidperkasa            [SUKSES]  +5 FLOP  | 451s
+      bukti: https://testnet.flopscan.io/transactions/0xc11608f6484841f36b667eab077576f6b1ee9e66a5a78b4e6ef85f514e3b6e8c
+  12-18 16:55  yudistirasurya          [GAGAL]  … try 8: the faucet is busy (capacity full); about 10 more minutes...  | 741s
+  12-18 16:55  tundrasurya             [SUKSES]  +5 FLOP  | 240s
+      bukti: https://testnet.flopscan.io/transactions/0x1ec1a40b8a2a1eef918906eacc662bd9b8293d602540ef16ea26278c6ffa2b3d
+  12-18 16:54  wawanvario49            [GAGAL]  maks percobaan  | 360s
+  12-18 16:54  viperlayla              [SUKSES]  +5 FLOP  | 658s
+      bukti: https://testnet.flopscan.io/transactions/0x2c31bdf5b7fbfb50382e1b53d7eba7dd48a0917d103d063c01f911cd538c6e89
+  12-18 16:54  titanhayward            [SUKSES]  +5 FLOP  | 452s
+      bukti: https://testnet.flopscan.io/transactions/0xdb0c5e3a3798e4b5b4aa62a0a6471e00756da236e697e147db376835938ec55b
+  12-18 16:53  webermaria              [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 376s
+  12-18 16:53  vanguardmerdeka         [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 591s
+  12-18 16:53  waletjaya               [SUKSES]  +5 FLOP  | 602s
+      bukti: https://testnet.flopscan.io/transactions/0x7d375fb30802d0e7e05502048fca5a2e61301aec36aca1f3177c2a8bc1918751
+  12-18 16:53  savanagemilang          [SUKSES]  +5 FLOP  | 559s
+      bukti: https://testnet.flopscan.io/transactions/0x13b3e07a2d4da8cf9e91c031721884470a22d0ec1c730bdcb322859f52563a45
+  12-18 16:52  deltaperdana            [SUKSES]  +5 FLOP  | 519s
+      bukti: https://testnet.flopscan.io/transactions/0xdb194b075f63a807fd559c417109d4ba97e7797b4b3743836201cb05c63d27cb
+  12-18 16:51  titanlee                [SUKSES]  +5 FLOP  | 436s
+      bukti: https://testnet.flopscan.io/transactions/0x1445b5d813c835add062948146b3102d17c111a9cbeae74914e5f1ada88e681b
+  12-18 16:51  tumenggungtangguh       [SUKSES]  +5 FLOP  | 77s
+      bukti: https://testnet.flopscan.io/transactions/0x5cf663a5d4ebcaf36e859f1fc4fc02aa796281e61f302548ae833fe2265fb832
+  12-18 16:51  deltakarya              [SUKSES]  +5 FLOP  | 68s
+      bukti: https://testnet.flopscan.io/transactions/0x5cf663a5d4ebcaf36e859f1fc4fc02aa796281e61f302548ae833fe2265fb832
+  12-18 16:49  titanmorrison           [SUKSES]  +5 FLOP  | 148s
+      bukti: https://testnet.flopscan.io/transactions/0xffd3a717563802c58ac37929cf0fbd2d7cb7c8537861c29bc5bcbfa9d76cc409
+  12-18 16:49  zenithlee               [SUKSES]  +5 FLOP  | 337s
+      bukti: https://testnet.flopscan.io/transactions/0x950d411e70c0782ef490dd4655e021b7a528270104be24794c4c5a2983857493
+  12-18 16:49  wahidutama              [SUKSES]  +5 FLOP  | 350s
+      bukti: https://testnet.flopscan.io/transactions/0x950d411e70c0782ef490dd4655e021b7a528270104be24794c4c5a2983857493
+  12-18 16:49  terataimakmur           [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 143s
+  12-18 16:49  tundramakmur            [SUKSES]  +5 FLOP  | 321s
+      bukti: https://testnet.flopscan.io/transactions/0x012e8e8b490b0ddf049eb30aba7d49214a59d4a566a767d4bfd3e286d8e653e4
+  12-18 16:48  yudistiraintan          [SUKSES]  +5 FLOP  | 303s
+      bukti: https://testnet.flopscan.io/transactions/0x9243015a23921028889061e1960c6e487e450701fb97cad6cdf030ad28bd9bb5
+  12-18 16:48  tulipratna              [SUKSES]  +5 FLOP  | 261s
+      bukti: https://testnet.flopscan.io/transactions/0x574ae14dce921bf8c437251a995e6b1d89e2a17f4b346e488bce5e878ebbe59c
+  12-18 16:47  waletkarya              [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 229s
+  12-18 16:47  tuliputama              [SUKSES]  +5 FLOP  | 225s
+      bukti: https://testnet.flopscan.io/transactions/0xcf77138f18125074c86e76e9c529ea9c9efc4a02204cb16493bad338646f2293
+  12-18 16:46  tumenggungcipta         [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 199s
+  12-18 16:46  waletsentana            [GAGAL]  maks percobaan  | 186s
+  12-18 16:42  waletbudiman            [SUKSES]  +5 FLOP  | 800s
+      bukti: https://testnet.flopscan.io/transactions/0x69b08b62dc961f3b07d2952702055f999b6b4d559b96f1005df7d7089361b7a6
+  12-18 16:42  deltautama              [SUKSES]  +5 FLOP  | 406s
+      bukti: https://testnet.flopscan.io/transactions/0x9b5f76b2ef7f0fa141947720bf7b2db31f35fdb058d5dc745cefc660e8f8fa1b
+  12-18 16:42  yudistirakusuma         [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-18 16:42  weijianwong0f           [GAGAL]  tidak ada jawaban (akan retry)  | 1143s
+  12-18 16:42  wisanggenidelima        [GAGAL]  tidak ada jawaban (akan retry)  | 1142s
+  12-18 16:41  wisanggenibuana         [GAGAL]  tidak ada jawaban (akan retry)  | 1143s
+  12-18 16:41  yulia38mahakam          [GAGAL]  tidak ada jawaban (akan retry)  | 1142s
+  12-18 16:41  wicaksonowulan          [GAGAL]  tidak ada jawaban (akan retry)  | 1142s
+  12-18 16:41  temasekng               [GAGAL]  maks percobaan  | 561s
+  12-18 16:40  tiarapratama52          [GAGAL]  maks percobaan  | 1000s
+  12-18 16:39  terataicipta            [GAGAL]  maks percobaan  | 76s
+  12-18 16:37  rimbamerdeka            [SUKSES]  +5 FLOP  | 144s
+      bukti: https://testnet.flopscan.io/transactions/0x803a1adfba0e7ee6ad5c7c74ddefb61ca0292f74a806ec2be3cbbfeeaca3efb4
+  12-18 16:37  victoriaseattle75       [GAGAL]  maks percobaan  | 490s
+  12-18 16:36  wijayabayu              [SUKSES]  +5 FLOP  | 423s
+      bukti: https://testnet.flopscan.io/transactions/0x603b17cf2db67bf5ce2cbd00413189993b399737fdb7fcb43b61c2c70a53a653
+  12-18 16:35  wisanggenicahaya        [SUKSES]  +5 FLOP  | 760s
+      bukti: https://testnet.flopscan.io/transactions/0xedfd6649af899dfa63beb18878dc340be0375b85dcd9eb52f0ae8c9498801f42
+  12-18 16:35  wisanggeniberdaulat     [SUKSES]  +5 FLOP  | 766s
+      bukti: https://testnet.flopscan.io/transactions/0xf6b965076e3800e549981c12540b22d04acced0bee9ec206b0c7a931d8490896
+  12-18 16:35  vanguardfoster          [SUKSES]  +5 FLOP  | 51s
+      bukti: https://testnet.flopscan.io/transactions/0x993483ff54e08289d6d2955c502170662af2e4f78b1a182f0f1497984a91cd66
+  12-18 16:35  tylerwarriors           [SUKSES]  +5 FLOP  | 129s
+      bukti: https://testnet.flopscan.io/transactions/0x993483ff54e08289d6d2955c502170662af2e4f78b1a182f0f1497984a91cd66
+  12-18 16:35  timhimbeereee           [GAGAL]  maks percobaan  | 733s
+  12-18 16:35  waletkesuma             [SUKSES]  +5 FLOP  | 46s
+      bukti: https://testnet.flopscan.io/transactions/0x49d3e85c9ff83bac924ff632514ceb1ac6c4483edd04a50581651fcedc833f82
+  12-18 16:34  wisanggenisatria        [SUKSES]  +5 FLOP  | 291s
+      bukti: https://testnet.flopscan.io/transactions/0x5bf445d9da565c39d60040e8f8c4e09b4c7f09145cd687c3d58e59d673c4b728
+  12-18 16:34  voyagerfletcher         [SUKSES]  +5 FLOP  | 703s
+      bukti: https://testnet.flopscan.io/transactions/0x5bf445d9da565c39d60040e8f8c4e09b4c7f09145cd687c3d58e59d673c4b728
+  12-18 16:34  vincent12berlin         [SUKSES]  +5 FLOP  | 675s
+      bukti: https://testnet.flopscan.io/transactions/0x81fed315ff9d71702acb3ba86dece8c2fa918325500b18b91e170f8d3851e95a
+  12-18 16:33  zhi79hougang            [GAGAL]  HTTP 503 / The faucet's answer is unclear (indexer_unavailable, Faucet  | 358s
+  12-18 16:32  terataikarya            [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 143s
+  12-18 16:30  tulipberjaya            [SUKSES]  +5 FLOP  | 133s
+      bukti: https://testnet.flopscan.io/transactions/0x7b89e6dc5c0769793d1e97baf333b9e2a12416e642825b62c3b5ea698377df14
+  12-18 16:29  warriorsnora            [SUKSES]  +5 FLOP  | 411s
+      bukti: https://testnet.flopscan.io/transactions/0x44b305601cf4f135c20ef7e2cbf22afc287271b343528813e3800bebabb0a1b5
+  12-18 16:29  yudistiraagung          [SUKSES]  +5 FLOP  | 386s
+      bukti: https://testnet.flopscan.io/transactions/0x1f51d0f7a32f9936b74dd799143eaeb24995ab639b4da6849ca01542a7589328
+  12-18 16:29  tim18apfel              [SUKSES]  +5 FLOP  | 361s
+      bukti: https://testnet.flopscan.io/transactions/0x1f51d0f7a32f9936b74dd799143eaeb24995ab639b4da6849ca01542a7589328
+  12-18 16:29  yoga82baliunited        [SUKSES]  +5 FLOP  | 347s
+      bukti: https://testnet.flopscan.io/transactions/0xdfb745cea73ab7f38e2058f4670f868d70aaa4e1b7e5892f1c657d8f4b332945
+  12-18 16:28  savanaperwira           [SUKSES]  +5 FLOP  | 348s
+      bukti: https://testnet.flopscan.io/transactions/0x6e401c51e07653c8d44e18c7a27d44549c1b2cbfacf36e31d57c5901af024133
+  12-18 16:28  tumenggungmustika       [GAGAL]  maks percobaan  | 47s
+  12-18 16:28  waechterbaron           [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 292s
+  12-18 16:27  wisanggenisakti         [SUKSES]  +5 FLOP  | 273s
+      bukti: https://testnet.flopscan.io/transactions/0xa55c892315cbef3a5e95e538e6099546a5476c3c8c844aaf9fccd0afc2a8c410
+  12-18 16:27  wisanggeniberjaya       [SUKSES]  +5 FLOP  | 260s
+      bukti: https://testnet.flopscan.io/transactions/0xa55c892315cbef3a5e95e538e6099546a5476c3c8c844aaf9fccd0afc2a8c410
+  12-18 16:21  yuorchard45             [SUKSES]  +5 FLOP  | 743s
+      bukti: https://testnet.flopscan.io/transactions/0x65157af7741eed77662cbc94a7bad1da51472ace4a79151cc31afd7f1d61ab7e
+  12-18 16:21  wisanggenisatria        [GAGAL]  maks percobaan  | 441s
+  12-18 16:21  tulipwijaya             [GAGAL]  maks percobaan  | 553s
+  12-18 16:20  wahidmulia              [GAGAL]  maks percobaan  | 512s
+  12-18 16:19  tumenggungberdaya       [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 286s
+  12-18 16:16  waletmakmur             [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 94s

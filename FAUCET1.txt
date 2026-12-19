@@ -1,217 +1,217 @@
-FAUCET1 | update 2026-12-19 11:19:18
-total wallet: 1000 | siap belanja (>=3 FLOP): 980 | total FLOP: 5008.30
+FAUCET1 | update 2026-12-19 16:10:38
+total wallet: 1000 | siap belanja (>=3 FLOP): 980 | total FLOP: 5018.30
 sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
 
 === CLAIM TERAKHIR (30 terbaru + 3 terbaru tiap folder) ====
 
-12-19 11:19  beaconchapman  [GAGAL]
-  wallet : 5CtTb5mqFi...T4D7Y2
+12-19 16:06  bromocemerlang  [GAGAL]
+  wallet : 5Egw5HeDy5...pXRYuX
   folder : faucet2
   jenis  : grant faucet
-  hasil  : Asking the faucet for the agent grant; while it is busy, try | 154s
+  hasil  : tidak ada jawaban (akan retry) | 17240s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 11:19  bentalawira  [GAGAL]
-  wallet : 5DSAyr8mrz...1jnZum
+12-19 16:06  badakcipta  [GAGAL]
+  wallet : 5GUP9ADvhX...1K8TVT
   folder : faucet2
   jenis  : grant faucet
-  hasil  : … try 3: the faucet is busy (capacity full); about 15 more m | 378s
+  hasil  : tidak ada jawaban (akan retry) | 17187s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 11:19  bakaucemerlang  [GAGAL]
-  wallet : 5EHmTx8rMX...SrC6oA
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : tidak ada jawaban (akan retry) | 1142s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:18  abimanyubestari  [GAGAL]
-  wallet : 5CmM3n5Mip...BypdaU
+12-19 16:06  angkasaintan  [GAGAL]
+  wallet : 5Dt3KHL8sZ...EdnPhA
   folder : faucet1
   jenis  : grant faucet
-  hasil  : tidak ada jawaban (akan retry) | 1142s
-  saldo  : 2.85 FLOP (sekarang, dari chain)
+  hasil  : tidak ada jawaban (akan retry) | 17100s
+  saldo  : 0 FLOP (sekarang, dari chain)
 
-12-19 11:18  alapberjaya  [GAGAL]
+12-19 16:06  abigail22dallas  [GAGAL]
+  wallet : 5GK7Y5zFsq...FrEVpv
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17176s
+  saldo  : 2.8 FLOP (sekarang, dari chain)
+
+12-19 16:06  bromozamrud  [GAGAL]
+  wallet : 5ERkBzsYXt...bjRtN6
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17260s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  bromoperkasa  [GAGAL]
+  wallet : 5CnhhnhzgD...RS1G38
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17160s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  blitzhartmann  [GAGAL]
+  wallet : 5Hi9RcqSuc...nzspCg
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17211s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  bharatakesuma  [GAGAL]
+  wallet : 5GzYmxuXcP...StnfEJ
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17220s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  beschuetzerbauer  [GAGAL]
+  wallet : 5FvH43HASF...mWU1t4
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17131s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  bentalasentana  [GAGAL]
+  wallet : 5CvdtjyvS2...53r4kj
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17062s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 16:06  bangauberwibawa  [GAGAL]
+  wallet : 5Gc4b69LZg...fNkRS6
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17668s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  alapberjaya  [GAGAL]
   wallet : 5D7F6akoje...cvB7UD
   folder : faucet1
   jenis  : grant faucet
-  hasil  : maks percobaan | 112s
+  hasil  : tidak ada jawaban (akan retry) | 17116s
   saldo  : 0 FLOP (sekarang, dari chain)
 
-12-19 11:18  bussardritter  [GAGAL]
-  wallet : 5H9xwdSLEy...qSZL1q
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 3: the faucet is busy (capacity full); about 15 more m | 325s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:18  bantengmustika  [GAGAL]
-  wallet : 5EhoZ6cb2x...3QF8af
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : The faucet's answer is unclear (Faucet request outcome unkno | 390s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:18  cakrawalapraja  [GAGAL]
-  wallet : 5HE5SYaXUN...AHLeqS
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : maks percobaan | 117s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 11:17  abimanyubertuah  [GAGAL]
-  wallet : 5GYUpMBPSs...M8sVAp
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : tidak ada jawaban (akan retry) | 1142s
-  saldo  : 3.47 FLOP (sekarang, dari chain)
-
-12-19 11:17  antarejaratna  [GAGAL]
-  wallet : 5Gx8Sydnko...X5ofv5
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 121s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 11:17  baharidelima  [GAGAL]
-  wallet : 5DwWpBJcPM...sHrg8M
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : tidak ada jawaban (akan retry) | 1141s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:17  bedokjoanne  [GAGAL]
-  wallet : 5HeTDFjuHV...2LxxK2
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : Asking the faucet for the agent grant; while it is busy, try | 166s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:17  adipatinegara  [GAGAL]
+12-19 16:06  adipatinegara  [GAGAL]
   wallet : 5CaX9jHxCS...3Fwm1w
   folder : faucet1
   jenis  : grant faucet
-  hasil  : maks percobaan | 129s
+  hasil  : tidak ada jawaban (akan retry) | 17153s
   saldo  : 0 FLOP (sekarang, dari chain)
 
-12-19 11:16  beounggul  [GAGAL]
-  wallet : 5GgN1xATNb...erGEoh
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : Asking the faucet for the agent grant; while it is busy, try | 184s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:16  buayamulia  [GAGAL]
-  wallet : 5CM1vRYL84...GLAdbz
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 8: the faucet is busy (capacity full); about 10 more m | 685s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:16  abimanyubermartabat  [GAGAL]
-  wallet : 5GNkgXqB9e...Hha5Tv
+12-19 16:06  abimanyukeris  [GAGAL]
+  wallet : 5FhzG7aJtA...CZbNni
   folder : faucet1
   jenis  : grant faucet
-  hasil  : tidak ada jawaban (akan retry) | 1141s
+  hasil  : tidak ada jawaban (akan retry) | 17478s
+  saldo  : 2.81 FLOP (sekarang, dari chain)
+
+12-19 16:06  abimanyukarya  [GAGAL]
+  wallet : 5EyMAM4Fik...tARDUF
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17117s
+  saldo  : 2.8 FLOP (sekarang, dari chain)
+
+12-19 16:06  abimanyuintan  [GAGAL]
+  wallet : 5G7L9Uwv6n...j1JDtd
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17997s
+  saldo  : 3.56 FLOP (sekarang, dari chain)
+
+12-19 16:06  abimanyugemilang  [GAGAL]
+  wallet : 5G5Xw3Dng1...s4W1FG
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17307s
   saldo  : 3.47 FLOP (sekarang, dari chain)
 
-12-19 11:16  akasiaberwibawa  [GAGAL]
-  wallet : 5DRix1dTyM...ngQeBV
+12-19 16:06  abimanyubertuah  [GAGAL]
+  wallet : 5GYUpMBPSs...M8sVAp
   folder : faucet1
   jenis  : grant faucet
-  hasil  : maks percobaan | 121s
-  saldo  : 0 FLOP (sekarang, dari chain)
+  hasil  : tidak ada jawaban (akan retry) | 17072s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
 
-12-19 11:16  buayaindah  [GAGAL]
-  wallet : 5DHrzeSrQh...trEJui
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 11: the faucet is busy (capacity full); about 8 more m | 828s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:16  abimanyujaya  [GAGAL]
-  wallet : 5Gm17dNUNv...34fkiL
+12-19 16:06  abigail24challenger  [GAGAL]
+  wallet : 5GgQwLh7xe...ia4Dh7
   folder : faucet1
   jenis  : grant faucet
-  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 237s
-  saldo  : 3.48 FLOP (sekarang, dari chain)
+  hasil  : tidak ada jawaban (akan retry) | 17215s
+  saldo  : 2.82 FLOP (sekarang, dari chain)
 
-12-19 11:15  budi76santoso  [GAGAL]
-  wallet : 5FinnnMBfh...XbJLnV
+12-19 16:06  bussardschroeder  [GAGAL]
+  wallet : 5E5sq6hQY7...5vuZVy
   folder : faucet2
   jenis  : grant faucet
-  hasil  : tidak ada jawaban (akan retry) | 1143s
+  hasil  : tidak ada jawaban (akan retry) | 18091s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 11:15  bentleyblueberrydd  [GAGAL]
-  wallet : 5GvwvwHQXw...117xch
+12-19 16:06  blitzbaron  [GAGAL]
+  wallet : 5G82TS2hsC...G6H9JW
   folder : faucet2
   jenis  : grant faucet
-  hasil  : … try 2: the faucet is busy (capacity full); about 16 more m | 243s
+  hasil  : tidak ada jawaban (akan retry) | 17635s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 11:15  bangaunusa  [GAGAL]
-  wallet : 5EyFHPmq9J...JnbQ4z
+12-19 16:06  bharatakarya  [GAGAL]
+  wallet : 5FJBU9FfiX...Nj3Cfv
   folder : faucet2
   jenis  : grant faucet
-  hasil  : … try 10: the faucet is busy (capacity full); about 8 more m | 752s
+  hasil  : tidak ada jawaban (akan retry) | 17373s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 11:15  anoaberdikari  [GAGAL]
-  wallet : 5EpsmXXXPa...tcidDm
+12-19 16:06  bentalazamrud  [GAGAL]
+  wallet : 5DvdpMVGpi...C5xWcZ
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17764s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  bentalabestari  [GAGAL]
+  wallet : 5FZZtzg3Uw...BSRm3a
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17281s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  bantengwirasejahtera  [GAGAL]
+  wallet : 5Gjc5mb4Jy...2sq69L
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17235s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  bangaupertala  [GAGAL]
+  wallet : 5EcPQdo7r6...goxdQG
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17432s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  baharipraja  [GAGAL]
+  wallet : 5E7jxGbXsU...2UkYuk
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 17344s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:06  anggreknagari  [GAGAL]
+  wallet : 5HTdC39XG4...bJ545q
   folder : faucet1
   jenis  : grant faucet
-  hasil  : maks percobaan | 132s
-  saldo  : 0 FLOP (sekarang, dari chain)
+  hasil  : tidak ada jawaban (akan retry) | 17127s
+  saldo  : 2.89 FLOP (sekarang, dari chain)
 
-12-19 11:15  arjunazamrud  [GAGAL]
-  wallet : 5GsLV5F6up...DCVSNg
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 147s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 11:15  anggrekmerdeka  [GAGAL]
-  wallet : 5E58RHFsUF...CV752D
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 148s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 11:14  anoanagari  [GAGAL]
-  wallet : 5F1rRJzwRj...aiLCRd
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 153s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 11:14  bantengabadi  [GAGAL]
-  wallet : 5G71z2L7Lp...cpkUJ3
+12-19 11:22  bakaumegah  [GAGAL]
+  wallet : 5GHo6aTTs5...z5gN1C
   folder : faucet2
   jenis  : grant faucet
-  hasil  : HTTP 503 / The faucet's answer is unclear (indexer_unavailab | 792s
+  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 241s
   saldo  : 5 FLOP (sekarang, dari chain)
 
-12-19 11:13  buayawijaya  [GAGAL]
-  wallet : 5EPSy6KwMV...1JtB6Z
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : Asking the faucet for the agent grant; while it is busy, try | 111s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:13  beschuetzerlang  [GAGAL]
-  wallet : 5GroQSMUjV...fhYHYa
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 9: the faucet is busy (capacity full); about 9 more mi | 675s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 11:13  abimanyuberdaulat  [GAGAL]
-  wallet : 5FjtH33uQd...MhBLbi
+12-19 11:22  abimanyuberdaya  [GAGAL]
+  wallet : 5CSL5zLw7n...bcaX88
   folder : faucet1
   jenis  : grant faucet
-  hasil  : … try 4: the faucet is busy (capacity full); about 14 more m | 452s
+  hasil  : The faucet's answer is unclear (Faucet request outcome unkno | 630s
   saldo  : 3.47 FLOP (sekarang, dari chain)
 
 12-18 12:54  gretamunchen  [SUKSES]
@@ -264,121 +264,121 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
 
 --- 2026-12-19 ------------------------------
   no  jam       wallet                     saldo  alamat
- 980  11:05:14  abimanyucemerlang          13.55  5HVqfUZd8t...eqXNzD
- 979  11:02:48  abimanyubudiman            13.44  5F93iKQGmJ...exDNpd
- 978  04:49:53  abimanyubenteng            13.05  5FPA1NnqL7...N7BMQm
- 977  04:39:05  abigailbrooklyncd          13.56  5Euh2XtkCw...9vs72S
- 976  04:32:57  abimanyuagung              13.56  5D1pkq6pTo...wbRumi
- 975  01:59:21  aarontoyota32              13.55  5CcDdaytyt...GmrnTZ
- 974  01:57:52  aaron90kingfisher          13.57  5Ek3sveuda...RX1mrY
- 973  01:23:21  abimanyucahaya             13.55  5HonKVYXNc...bQAHXJ
- 972  00:37:44  adlerbecker                10.27  5DvPda2Qk5...ncL14J
+ 980  11:19:23  abimanyuampuh              13.56  5Fjf3NqFrR...GC3i6e
+ 979  11:05:14  abimanyucemerlang          13.55  5HVqfUZd8t...eqXNzD
+ 978  11:02:48  abimanyubudiman            13.44  5F93iKQGmJ...exDNpd
+ 977  04:49:53  abimanyubenteng            13.05  5FPA1NnqL7...N7BMQm
+ 976  04:39:05  abigailbrooklyncd          13.56  5Euh2XtkCw...9vs72S
+ 975  04:32:57  abimanyuagung              13.56  5D1pkq6pTo...wbRumi
+ 974  01:59:21  aarontoyota32              13.55  5CcDdaytyt...GmrnTZ
+ 973  01:57:52  aaron90kingfisher          13.57  5Ek3sveuda...RX1mrY
+ 972  01:23:21  abimanyucahaya             13.55  5HonKVYXNc...bQAHXJ
+ 971  00:37:44  adlerbecker                10.27  5DvPda2Qk5...ncL14J
 
 --- 2026-12-18 ------------------------------
   no  jam       wallet                     saldo  alamat
- 971  23:24:53  arjunapertala               5.00  5FW6NVXR2T...CFduq4
- 970  23:23:00  anggrekpertala              5.00  5D4w8HLnhp...eDRRnw
- 969  23:22:45  akasiaberjaya               5.00  5EPd7mAhis...iQEo6K
- 968  23:22:31  adisumatra9                12.17  5Co8jHsefq...6GQ5kp
- 967  23:21:26  antarejapersada             5.00  5DV3B5nAhu...8bhAmf
- 966  23:20:36  arjunamerdeka               5.00  5GizwLdDcS...ej6AzM
- 965  23:20:12  abimanyugemilang            3.47  5G5Xw3Dng1...s4W1FG
- 964  23:19:20  akasiapermai                5.00  5HpTnRhTts...TPCRdV
- 963  23:18:06  anoadewatapembina           5.00  5GvcbwHtjD...b7W7uz
- 962  23:15:48  akasiacahaya                5.00  5Do7ABwmHp...3bALpU
- 961  23:15:42  angkasayudha                5.00  5EcViiuq7H...APHfeE
- 960  23:15:27  adipatimahkota              3.06  5F7PgtydDR...ofHuBd
- 959  23:15:22  agungbrio                   5.00  5DAmBSLWdU...qNawL5
- 958  23:15:19  abigail46viper              3.47  5GomijJHa2...rFApdd
- 957  23:14:31  apexmorrison                5.00  5Ginis7HtU...x3bP8V
- 956  23:12:55  adlerherzog                 5.00  5EJHtW3kaf...iYY8pe
- 955  23:11:44  arjunapraja                 5.00  5GF3jKgN3E...4Mk7Lt
- 954  23:10:50  antarejamahardika           5.00  5H5vvVzFNK...1x15AH
- 953  23:10:44  avanzakartika               5.00  5DsDPfduwq...L7jGMf
- 952  23:10:36  adipatiperkasa              5.00  5Ghu2To9Pn...HAbpBU
- 951  23:10:35  angkasapersada              5.00  5DaY8L7qB5...rwBX4m
- 950  23:10:09  anoawira                    5.00  5ChRqSvfaA...GQ23mn
- 949  23:09:11  auroragoh                   5.00  5CYWyAo99R...hE5fUY
- 948  23:08:59  antarejacahaya              5.00  5DMSTmKK2C...FWZLQJ
- 947  23:08:46  arjunabuana                 5.00  5Hj7odThyJ...BynAKN
- 946  23:08:39  anoaprima                   5.00  5F2TJZSjee...w6uChm
- 945  23:08:29  anggreksejati               5.00  5ESEFeSTBA...yyGa9a
- 944  23:07:57  admiralmerdeka              5.00  5DBybDCJPh...UbBQpv
- 943  23:07:50  admiralporter               5.00  5DGZdTygg5...nT8vcQ
- 942  23:07:45  adlerblickvogel             5.00  5FWXQa9P3M...jtVrNX
- 941  23:06:05  anggrekutama                5.00  5E1UEnqYy4...XVhy8N
- 940  23:05:05  angkasazamrud               5.00  5C5QFS3mNV...JvjzdV
- 939  23:04:15  alexander37schwarz          5.00  5FN8vNVEH5...sb11ev
- 938  23:02:57  averycorvette13             5.00  5D8mc8Lzio...Kq1Dpu
- 937  23:02:45  agungkencana                5.00  5HZDVTQkUH...z2vKu9
- 936  23:02:36  agungpermata                5.00  5Df7H6GsKp...Sc3wCE
- 935  23:02:10  adipatimustika              5.00  5HZDBBfsZF...BEHHaP
- 934  15:02:11  anoanusa                    5.00  5CSTLztyoD...4dxbHp
- 933  15:02:01  antarejamulia               5.00  5DNWgpyJug...zaq7Co
- 932  15:01:27  agungnegara                 5.00  5EFVfNY6cr...3CUfQg
- 931  14:21:02  anggrekdelima               5.00  5DvMqng812...KJAvTF
- 930  14:17:25  anggrekberdikari            5.00  5H3fvH3jjv...F8V2mG
- 929  12:53:03  apexcahaya                  5.00  5CnzZ1tNcQ...RtYAvX
- 928  12:21:05  apexhuntington              5.00  5Gzjo9SLnb...ByZbDa
- 927  12:10:18  aremayusuf                  5.00  5CeXKqUuUu...xV9EkZ
- 926  12:07:11  apexfoster                  5.00  5DtwgefdYG...D41Kub
- 925  12:04:10  antarejabenteng             5.00  5CmYy1gRMK...QTfKkm
- 924  07:35:35  alif71arema                 5.00  5HjSVDpRLa...zW65Pj
- 923  07:30:26  abimanyumandraguna          5.00  5Gyq5UHeuA...ApLgeE
- 922  07:19:17  antarejaluhur               5.00  5Gir88SncM...kLgHQD
- 921  07:17:34  adlerschulz                 5.00  5GrJ8r5K2e...TjYKZz
- 920  07:14:56  apexabadi                   5.00  5HdcfL2XWo...UFKjJD
- 919  06:43:17  abimanyuberdaulat           3.47  5FjtH33uQd...MhBLbi
- 918  06:22:35  aremaseptian                5.00  5FTmoqfzxj...1hRtHN
- 917  06:09:49  apexsuria                   5.00  5FRTRcjJoE...PvgVRe
- 916  06:02:17  arifbrio16                  5.00  5H5QXhDthH...r5GmAy
- 915  06:01:59  adlerhoffmann               5.00  5CGqwLrQ9u...Li4DUf
- 914  06:01:03  angga46mangga               5.00  5H2L4yBZPy...HwcL7h
- 913  05:58:14  adlerblickkoch              5.00  5FKXQJ6pMh...zNGjuC
- 912  05:43:33  ameliaviper                 5.00  5HaM8KMgwC...cM6vke
- 911  05:31:29  anggapersija                5.00  5E3jcLTDXz...8VSCXW
- 910  05:13:23  alphaharmoni                5.00  5FsnJcJTxx...7ZnjJz
- 909  05:10:30  alphamegah                  5.00  5H6Bk9fS7v...MRzgKH
- 908  04:44:24  anoadewataabadi             5.00  5DR3G7FeBZ...XdwmTD
- 907  04:43:57  alphacheng                  5.00  5E8Heyq2pT...mwzMR4
- 906  04:31:39  adipatipengawal             5.00  5DVKEwDBxf...U725qe
- 905  04:23:11  alexanderbayern34           5.00  5FuoG1b49u...c752ny
- 904  03:53:05  agungcelebesaa              5.00  5FjvEZby7L...Ma6RXD
- 903  03:41:35  adlermeier                  5.00  5CUYpiEv3Z...G9Smjh
- 902  03:18:40  adlerschroeder              5.00  5HqBX5KEuu...veWgma
- 901  03:18:14  apfelmathilda               5.00  5CLd1VSgYT...N8jHYH
- 900  03:16:59  adlerblickwolf              5.00  5DnbMFsXD8...mHegbU
- 899  03:13:25  anoadewatakeris             5.00  5Caokys1w3...jfk2aC
- 898  03:13:08  apexunggul                  5.00  5DxrpehZK6...8NEiFH
- 897  03:10:55  adlerzimmermann             5.00  5ChNCBYc9s...sgPr7w
- 896  02:54:24  ariefnmax51                 5.00  5HWQVuPjZ7...dNfNr1
- 895  02:53:22  antarejasinggasana          5.00  5GDu9vgQ1N...ZDtpnq
- 894  02:51:24  adlerblickkaiser            5.00  5FRkr26evt...PPghLh
+ 970  23:24:53  arjunapertala               5.00  5FW6NVXR2T...CFduq4
+ 969  23:23:00  anggrekpertala              5.00  5D4w8HLnhp...eDRRnw
+ 968  23:22:45  akasiaberjaya               5.00  5EPd7mAhis...iQEo6K
+ 967  23:22:31  adisumatra9                12.17  5Co8jHsefq...6GQ5kp
+ 966  23:21:26  antarejapersada             5.00  5DV3B5nAhu...8bhAmf
+ 965  23:20:36  arjunamerdeka               5.00  5GizwLdDcS...ej6AzM
+ 964  23:20:12  abimanyugemilang            3.47  5G5Xw3Dng1...s4W1FG
+ 963  23:19:20  akasiapermai                5.00  5HpTnRhTts...TPCRdV
+ 962  23:18:06  anoadewatapembina           5.00  5GvcbwHtjD...b7W7uz
+ 961  23:15:48  akasiacahaya                5.00  5Do7ABwmHp...3bALpU
+ 960  23:15:42  angkasayudha                5.00  5EcViiuq7H...APHfeE
+ 959  23:15:27  adipatimahkota              3.06  5F7PgtydDR...ofHuBd
+ 958  23:15:22  agungbrio                   5.00  5DAmBSLWdU...qNawL5
+ 957  23:15:19  abigail46viper              3.47  5GomijJHa2...rFApdd
+ 956  23:14:31  apexmorrison                5.00  5Ginis7HtU...x3bP8V
+ 955  23:12:55  adlerherzog                 5.00  5EJHtW3kaf...iYY8pe
+ 954  23:11:44  arjunapraja                 5.00  5GF3jKgN3E...4Mk7Lt
+ 953  23:10:50  antarejamahardika           5.00  5H5vvVzFNK...1x15AH
+ 952  23:10:44  avanzakartika               5.00  5DsDPfduwq...L7jGMf
+ 951  23:10:36  adipatiperkasa              5.00  5Ghu2To9Pn...HAbpBU
+ 950  23:10:35  angkasapersada              5.00  5DaY8L7qB5...rwBX4m
+ 949  23:10:09  anoawira                    5.00  5ChRqSvfaA...GQ23mn
+ 948  23:09:11  auroragoh                   5.00  5CYWyAo99R...hE5fUY
+ 947  23:08:59  antarejacahaya              5.00  5DMSTmKK2C...FWZLQJ
+ 946  23:08:46  arjunabuana                 5.00  5Hj7odThyJ...BynAKN
+ 945  23:08:39  anoaprima                   5.00  5F2TJZSjee...w6uChm
+ 944  23:08:29  anggreksejati               5.00  5ESEFeSTBA...yyGa9a
+ 943  23:07:57  admiralmerdeka              5.00  5DBybDCJPh...UbBQpv
+ 942  23:07:50  admiralporter               5.00  5DGZdTygg5...nT8vcQ
+ 941  23:07:45  adlerblickvogel             5.00  5FWXQa9P3M...jtVrNX
+ 940  23:06:05  anggrekutama                5.00  5E1UEnqYy4...XVhy8N
+ 939  23:05:05  angkasazamrud               5.00  5C5QFS3mNV...JvjzdV
+ 938  23:04:15  alexander37schwarz          5.00  5FN8vNVEH5...sb11ev
+ 937  23:02:57  averycorvette13             5.00  5D8mc8Lzio...Kq1Dpu
+ 936  23:02:45  agungkencana                5.00  5HZDVTQkUH...z2vKu9
+ 935  23:02:36  agungpermata                5.00  5Df7H6GsKp...Sc3wCE
+ 934  23:02:10  adipatimustika              5.00  5HZDBBfsZF...BEHHaP
+ 933  15:02:11  anoanusa                    5.00  5CSTLztyoD...4dxbHp
+ 932  15:02:01  antarejamulia               5.00  5DNWgpyJug...zaq7Co
+ 931  15:01:27  agungnegara                 5.00  5EFVfNY6cr...3CUfQg
+ 930  14:21:02  anggrekdelima               5.00  5DvMqng812...KJAvTF
+ 929  14:17:25  anggrekberdikari            5.00  5H3fvH3jjv...F8V2mG
+ 928  12:53:03  apexcahaya                  5.00  5CnzZ1tNcQ...RtYAvX
+ 927  12:21:05  apexhuntington              5.00  5Gzjo9SLnb...ByZbDa
+ 926  12:10:18  aremayusuf                  5.00  5CeXKqUuUu...xV9EkZ
+ 925  12:07:11  apexfoster                  5.00  5DtwgefdYG...D41Kub
+ 924  12:04:10  antarejabenteng             5.00  5CmYy1gRMK...QTfKkm
+ 923  07:35:35  alif71arema                 5.00  5HjSVDpRLa...zW65Pj
+ 922  07:30:26  abimanyumandraguna          5.00  5Gyq5UHeuA...ApLgeE
+ 921  07:19:17  antarejaluhur               5.00  5Gir88SncM...kLgHQD
+ 920  07:17:34  adlerschulz                 5.00  5GrJ8r5K2e...TjYKZz
+ 919  07:14:56  apexabadi                   5.00  5HdcfL2XWo...UFKjJD
+ 918  06:43:17  abimanyuberdaulat           3.47  5FjtH33uQd...MhBLbi
+ 917  06:22:35  aremaseptian                5.00  5FTmoqfzxj...1hRtHN
+ 916  06:09:49  apexsuria                   5.00  5FRTRcjJoE...PvgVRe
+ 915  06:02:17  arifbrio16                  5.00  5H5QXhDthH...r5GmAy
+ 914  06:01:59  adlerhoffmann               5.00  5CGqwLrQ9u...Li4DUf
+ 913  06:01:03  angga46mangga               5.00  5H2L4yBZPy...HwcL7h
+ 912  05:58:14  adlerblickkoch              5.00  5FKXQJ6pMh...zNGjuC
+ 911  05:43:33  ameliaviper                 5.00  5HaM8KMgwC...cM6vke
+ 910  05:31:29  anggapersija                5.00  5E3jcLTDXz...8VSCXW
+ 909  05:13:23  alphaharmoni                5.00  5FsnJcJTxx...7ZnjJz
+ 908  05:10:30  alphamegah                  5.00  5H6Bk9fS7v...MRzgKH
+ 907  04:44:24  anoadewataabadi             5.00  5DR3G7FeBZ...XdwmTD
+ 906  04:43:57  alphacheng                  5.00  5E8Heyq2pT...mwzMR4
+ 905  04:31:39  adipatipengawal             5.00  5DVKEwDBxf...U725qe
+ 904  04:23:11  alexanderbayern34           5.00  5FuoG1b49u...c752ny
+ 903  03:53:05  agungcelebesaa              5.00  5FjvEZby7L...Ma6RXD
+ 902  03:41:35  adlermeier                  5.00  5CUYpiEv3Z...G9Smjh
+ 901  03:18:40  adlerschroeder              5.00  5HqBX5KEuu...veWgma
+ 900  03:18:14  apfelmathilda               5.00  5CLd1VSgYT...N8jHYH
+ 899  03:16:59  adlerblickwolf              5.00  5DnbMFsXD8...mHegbU
+ 898  03:13:25  anoadewatakeris             5.00  5Caokys1w3...jfk2aC
+ 897  03:13:08  apexunggul                  5.00  5DxrpehZK6...8NEiFH
+ 896  03:10:55  adlerzimmermann             5.00  5ChNCBYc9s...sgPr7w
+ 895  02:54:24  ariefnmax51                 5.00  5HWQVuPjZ7...dNfNr1
+ 894  02:53:22  antarejasinggasana          5.00  5GDu9vgQ1N...ZDtpnq
+ 893  02:51:24  adlerblickkaiser            5.00  5FRkr26evt...PPghLh
 
 --- 2026-12-17 ------------------------------
   no  jam       wallet                     saldo  alamat
- 893  21:17:01  apexporter                  5.00  5HY91RRgyG...Jq6wRp
- 892  21:16:17  anoadewatapengawal          5.00  5G9GVRw1wH...xCNqJr
- 891  20:57:00  apexyeoh                    5.00  5DCEQs8vHk...H9TwEx
- 890  20:43:49  ayusaputra                  5.00  5HkLApB1KC...F8SnFC
- 889  20:26:34  ayu13santoso                5.00  5DWJ5pgbbp...4ohRKT
- 888  20:17:31  ariefhidayatdb              5.00  5GCLnUM6NT...pLZ1jd
- 887  20:00:43  antarejapengawal            5.00  5G16gC6Bjf...xbgUs9
- 886  19:49:36  adlerblickbrand             5.00  5ChRY473ze...691rUJ
- 885  19:36:58  arjunapersada               5.00  5EUihUpos2...maw9b5
- 884  19:36:17  adipatiluhur                5.00  5FJuQ4DMPJ...beQooi
- 883  19:35:58  aubreypanther               5.00  5DReg1yjkq...rcLzXp
- 882  19:20:45  anita19xenia                5.00  5CgDvkkbyk...zvfwKX
- 881  19:18:57  aurorasejahtera             5.00  5G5GVMoMrd...3s4J1c
- 880  19:17:20  adityakomodo                5.00  5Gzj1RKmFi...E2ts34
- 879  19:11:20  adipatimulia                5.00  5ChRWZdpgk...EF8Zay
- 878  18:56:00  arifsaputra61               5.00  5FL26m63ST...4kENZz
- 877  18:52:31  aidenchiefs40               5.00  5CawwXi5px...C9wLMv
- 876  18:39:54  adlerblickzimmermann        5.00  5CXHq8MKwV...PkQLJf
+ 892  21:17:01  apexporter                  5.00  5HY91RRgyG...Jq6wRp
+ 891  21:16:17  anoadewatapengawal          5.00  5G9GVRw1wH...xCNqJr
+ 890  20:57:00  apexyeoh                    5.00  5DCEQs8vHk...H9TwEx
+ 889  20:43:49  ayusaputra                  5.00  5HkLApB1KC...F8SnFC
+ 888  20:26:34  ayu13santoso                5.00  5DWJ5pgbbp...4ohRKT
+ 887  20:17:31  ariefhidayatdb              5.00  5GCLnUM6NT...pLZ1jd
+ 886  20:00:43  antarejapengawal            5.00  5G16gC6Bjf...xbgUs9
+ 885  19:49:36  adlerblickbrand             5.00  5ChRY473ze...691rUJ
+ 884  19:36:58  arjunapersada               5.00  5EUihUpos2...maw9b5
+ 883  19:36:17  adipatiluhur                5.00  5FJuQ4DMPJ...beQooi
+ 882  19:35:58  aubreypanther               5.00  5DReg1yjkq...rcLzXp
+ 881  19:20:45  anita19xenia                5.00  5CgDvkkbyk...zvfwKX
+ 880  19:18:57  aurorasejahtera             5.00  5G5GVMoMrd...3s4J1c
+ 879  19:17:20  adityakomodo                5.00  5Gzj1RKmFi...E2ts34
+ 878  19:11:20  adipatimulia                5.00  5ChRWZdpgk...EF8Zay
+ 877  18:56:00  arifsaputra61               5.00  5FL26m63ST...4kENZz
+ 876  18:52:31  aidenchiefs40               5.00  5CawwXi5px...C9wLMv
+ 875  18:39:54  adlerblickzimmermann        5.00  5CXHq8MKwV...PkQLJf
 
 --- belum ada jam claim di log ------------------------------
   no  jam       wallet                     saldo  alamat
- 875  -         abimanyuampuh               3.56  5Fjf3NqFrR...GC3i6e
  874  -         abimanyuberdaya             3.47  5CSL5zLw7n...bcaX88
  873  -         abimanyuberdikari          13.56  5Hir6HeUYs...NdvnmL
  872  -         abimanyuberjaya             3.47  5ERAjzBu1M...P848uW
