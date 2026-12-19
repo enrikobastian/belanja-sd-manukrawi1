@@ -1,46 +1,45 @@
-STATUS | update 2026-12-19 11:16:16 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 11:19:29 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
-SEDANG DIKERJAKAN: 30 akun
+SEDANG DIKERJAKAN: 29 akun
   folder    wallet                 aksi    menit  channel
-  faucet1   abimanyubermartabat    claim      19  -
-  faucet2   baharidelima           claim      18  -
-  faucet1   abimanyubertuah        claim      18  -
-  faucet1   abimanyubestari        claim      16  -
-  faucet2   bakaucemerlang         claim      16  -
-  faucet2   baerkatharina          claim      15  -
-  faucet2   bonjolmandraguna       claim      13  -
-  faucet1   abimanyuampuh          claim      13  -
-  faucet2   bantengsejati          claim      12  -
-  faucet2   bussardschroeder       claim      11  -
-  faucet2   buayamulia             claim      11  -
-  faucet1   abimanyuintan          claim      10  -
-  faucet1   abigail46viper         claim       7  -
-  faucet2   bentalazamrud          claim       6  -
-  faucet1   abimanyuberjaya        claim       5  -
-  faucet2   bantengmustika         claim       5  -
-  faucet2   baharipermata          claim       5  -
-  faucet1   abimanyuberdaya        claim       4  -
-  faucet2   bangauberwibawa        claim       4  -
-  faucet2   blitzbaron             claim       4  -
-  faucet2   bentalawira            claim       3  -
-  faucet2   bussardritter          claim       3  -
-  faucet2   beounggul              claim       3  -
-  faucet2   bedokjoanne            claim       2  -
-  faucet1   adipatinegara          claim       1  -
-  faucet1   abimanyukeris          claim       1  -
-  faucet1   antarejaratna          claim       1  -
-  faucet2   bentalasatria          claim       0  -
-  faucet2   bangaupertala          claim       0  -
-  faucet2   cakrawalapertala       claim       0  -
+  faucet2   baerkatharina          claim      19  -
+  faucet2   bonjolmandraguna       claim      17  -
+  faucet2   bantengsejati          claim      15  -
+  faucet2   bussardschroeder       claim      15  -
+  faucet1   abimanyuintan          claim      13  -
+  faucet1   abigail46viper         claim      11  -
+  faucet2   bentalazamrud          claim       9  -
+  faucet1   abimanyuberjaya        claim       8  -
+  faucet2   baharipermata          claim       8  -
+  faucet1   abimanyuberdaya        claim       8  -
+  faucet2   bangauberwibawa        claim       7  -
+  faucet2   blitzbaron             claim       7  -
+  faucet1   abimanyukeris          claim       4  -
+  faucet2   bentalasatria          claim       4  -
+  faucet2   bangaupertala          claim       4  -
+  faucet2   cakrawalapertala       claim       4  -
+  faucet2   bharatakarya           claim       3  -
+  faucet2   bakaukusuma            claim       2  -
+  faucet2   baharipraja            claim       2  -
+  faucet1   angkasaintan           claim       2  -
+  faucet1   abimanyugemilang       claim       2  -
+  faucet1   abimanyugemilang       claim       1  -
+  faucet2   bakaumegah             claim       1  -
+  faucet2   bentalabestari         claim       1  -
+  faucet1   anoaberdikari          claim       1  -
+  faucet2   bromozamrud            claim       1  -
+  faucet1   arjunazamrud           claim       1  -
+  faucet2   bromocemerlang         claim       0  -
+  faucet2   bantengwirasejahtera   claim       0  -
 
 CHANNEL (diperiksa 10:19:51)
   wallet: 40 | sukses: 16 | refund: 26 | menunggu: 0 | terkunci: 0
 
 BOT HIDUP
   bot              jumlah  menit
-  monitor               2     24
-  worker               40     24
+  monitor               2     27
+  worker               40     27
 
 HASIL TERAKHIR
   08:42:49  abimanyukeris          spend   GAGAL
