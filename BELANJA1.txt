@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 08:26:45
-hari ini: sukses 15 | gagal 20 | belum diverifikasi 0 | ke miner 9.35 | grant 60.00 | fee hangus ±36.08
+BELANJA1 | update 2026-12-19 08:27:44
+hari ini: sukses 15 | gagal 21 | belum diverifikasi 0 | ke miner 9.35 | grant 60.00 | fee hangus ±36.08
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -15,6 +15,7 @@ abimanyudelima           5.00      0  13.55    +8.55    1/0    PROFIT
 abimanyubenteng          5.00     10  13.05    +8.05    1/0    PROFIT
 adisumatra9              5.00      0  12.17    +7.17    1/0    PROFIT
 adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
+abimanyukesuma           5.00      0   5.00    +0.00    0/1    BONCOS
 abimanyuintan            5.00      0   3.56    -1.44    1/0    BONCOS
 abimanyuampuh            5.00      0   3.56    -1.44    1/0    BONCOS
 abimanyucipta            5.00      0   3.55    -1.45    1/0    BONCOS
@@ -43,6 +44,12 @@ abimanyudigdaya          5.00      0   2.80    -2.20    0/1    BONCOS
 total selisih akun yang sudah selesai: +37.67 FLOP
 
 --- 2026-12-19 ----------------------------------------
+
+#37  08:27  abimanyukesuma  [GAGAL]
+  wallet : 5DF6ryNY1D...NLX84H
+  spend  : bayar 0.60 | fee hangus ±0.00 | 8s
+  saldo  : 5.00 -> 5.00
+  sebab  : BELUM CAIR - lihat respon
 
 #36  07:45  abimanyukarya  [GAGAL]
   wallet : 5EyMAM4Fik...tARDUF
@@ -256,6 +263,7 @@ total selisih akun yang sudah selesai: +37.67 FLOP
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x949e707a9b583b700477505384aa7be51ae87eb01fbcb497ece61f0bf9ade9bc
   tx     : 0xa467c7c28483b567be55c3e834d0e82bfb0fc63533415d4415731220a3d87f37
+  bukti  : https://testnet.flopscan.io/transactions/0xa467c7c28483b567be55c3e834d0e82bfb0fc63533415d4415731220a3d87f37
 
 #14  04:37  abimanyuampuh  [SUKSES]
   wallet : 5Fjf3NqFrR...GC3i6e
@@ -286,6 +294,7 @@ total selisih akun yang sudah selesai: +37.67 FLOP
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x9851ae69954296f27d64b8bb3cbf833025a3884945dbaf5bc823ce1d5d584cfe
   tx     : 0xabe7a79aa9cad40589faaaabb3e7e0f8b3eb3ea2e998f183f3c728c12b620798
+  bukti  : https://testnet.flopscan.io/transactions/0xabe7a79aa9cad40589faaaabb3e7e0f8b3eb3ea2e998f183f3c728c12b620798
 
 #11  04:07  abimanyuagung  [SUKSES]
   wallet : 5D1pkq6pTo...wbRumi
@@ -297,6 +306,7 @@ total selisih akun yang sudah selesai: +37.67 FLOP
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x6bd805cb68ac96a0681f29a28d46edd2f63270775290cbcd40fd87b94189085f
   tx     : 0x11efd8b1c398e6fe9e8d35328be447b82d32d21996b414fc89cfd8484db86157
+  bukti  : https://testnet.flopscan.io/transactions/0x11efd8b1c398e6fe9e8d35328be447b82d32d21996b414fc89cfd8484db86157
 
 #10  02:06  abigail24challenger  [GAGAL]
   wallet : 5GgQwLh7xe...ia4Dh7
@@ -336,6 +346,7 @@ total selisih akun yang sudah selesai: +37.67 FLOP
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0xd75e39367bd392843b6eff8ff7d80ba3837836a4194c804ac49c3ca13af47746
   tx     : 0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
+  bukti  : https://testnet.flopscan.io/transactions/0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
 
 #6  01:42  aaron90kingfisher  [SUKSES]
   wallet : 5Ek3sveuda...RX1mrY
@@ -347,6 +358,7 @@ total selisih akun yang sudah selesai: +37.67 FLOP
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x278c9e319479396de821582c3551103a5ca9db81e082f19383cbf99f7d36e7dc
   tx     : 0xc993a63d7846740ac45af56e0af27676370c144176224ddc3c6166cd25796886
+  bukti  : https://testnet.flopscan.io/transactions/0xc993a63d7846740ac45af56e0af27676370c144176224ddc3c6166cd25796886
 
 #5  01:19  anggreknagari  [GAGAL]
   wallet : 5HTdC39XG4...bJ545q
@@ -388,6 +400,7 @@ total selisih akun yang sudah selesai: +37.67 FLOP
   channel: settled / PAID
   bukti  : https://testnet.flopscan.io/api/compute-channels/0x2199ed4e7715a49a1723a885e11ec5c4c0d0146c83bbe1bebe9382a3e79812cf
   tx     : 0xeed9bb08b57fbd73a4c2f7d3136de456fbebe749d4cdf992c9ac9f4fb9534e8c
+  bukti  : https://testnet.flopscan.io/transactions/0xeed9bb08b57fbd73a4c2f7d3136de456fbebe749d4cdf992c9ac9f4fb9534e8c
 
 --- 2026-12-18 ----------------------------------------
 

@@ -1,0 +1,14 @@
+waktu: 2026-12-19 08:27:20 | hasil: gagal | durasi: 9s
+
+[G1:001/1] abimanyukesuma
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:001/1] abimanyukesuma  ST2 PUNYA tier=T0 saldo=5.0 | saldo 5.000 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:001/1] abimanyukesuma  SPEND budget=2.5 per=0.6 max=2.5 n=1
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+  S1 spend | 08:27:21 | menjalankan S1 spend | 0s
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=0 dikembalikan=0 menunggu=0 terkunci=0
+  > SPEND GAGAL (8s) | BELUM CAIR - lihat respon -> RETRY
