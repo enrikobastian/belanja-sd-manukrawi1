@@ -1,10 +1,22 @@
-FAUCET1 | update 2026-12-19 17:44:05
-total wallet: 1000 | klaim OK: 226 | gagal: 349 | FLOP masuk: 1155.00 | hari ini: 6 OK
+FAUCET1 | update 2026-12-19 17:48:02
+total wallet: 1000 | klaim OK: 226 | gagal: 361 | FLOP masuk: 1155.00 | hari ini: 6 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet1
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 17:47  abimanyuberdaya         [GAGAL]  … try 6: the faucet is busy (capacity full); about 13 more minutes...  | 414s
+  12-19 17:46  akasiaberwibawa         [GAGAL]  maks percobaan  | 135s
+  12-19 17:46  alapberjaya             [GAGAL]  maks percobaan  | 124s
+  12-19 17:46  adipatinegara           [GAGAL]  maks percobaan  | 137s
+  12-19 17:46  abimanyubestari         [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 131s
+  12-19 17:46  abimanyukeris           [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 204s
+  12-19 17:46  abimanyugemilang        [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 416s
+  12-19 17:46  abimanyukarsa           [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 187s
+  12-19 17:45  angkasaintan            [GAGAL]  maks percobaan  | 83s
+  12-19 17:44  adipatimahkota          [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 192s
+  12-19 17:44  anggrekindah            [GAGAL]  maks percobaan  | 102s
+  12-19 17:44  angkasasurya            [GAGAL]  maks percobaan  | 102s
   12-19 17:42  adipatimahkota          [GAGAL]  … try 6: the faucet is busy (capacity full); about 12 more minutes...  | 650s
   12-19 17:42  abigail24challenger     [GAGAL]  … try 4: the faucet is busy (capacity full); about 15 more minutes...  | 250s
   12-19 17:42  abadieko                [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 86s
