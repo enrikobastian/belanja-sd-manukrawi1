@@ -1,5 +1,5 @@
-FAUCET1 | update 2026-12-19 08:24:32
-total wallet: 1000 | siap belanja (>=3 FLOP): 981 | total FLOP: 4978.99
+FAUCET1 | update 2026-12-19 08:26:10
+total wallet: 1000 | siap belanja (>=3 FLOP): 981 | total FLOP: 4979.02
 sumber: faucet resmi FLOP lewat @flop-labs/sdk
 
 === 30 CLAIM TERAKHIR ====
@@ -10,6 +10,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +10 FLOP | 41s
   saldo  : 13.05 FLOP (sekarang, dari chain)
   tx     : 0xa467c7c28483b567be55c3e834d0e82bfb0fc63533415d4415731220a3d87f37
+  bukti  : https://testnet.flopscan.io/transactions/0xa467c7c28483b567be55c3e834d0e82bfb0fc63533415d4415731220a3d87f37
 
 12-19 04:39  abigailbrooklyncd  [SUKSES]
   wallet : 5Euh2XtkCw...9vs72S
@@ -17,6 +18,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +10 FLOP | 561s
   saldo  : 13.56 FLOP (sekarang, dari chain)
   tx     : 0xabe7a79aa9cad40589faaaabb3e7e0f8b3eb3ea2e998f183f3c728c12b620798
+  bukti  : https://testnet.flopscan.io/transactions/0xabe7a79aa9cad40589faaaabb3e7e0f8b3eb3ea2e998f183f3c728c12b620798
 
 12-19 04:32  abimanyuagung  [SUKSES]
   wallet : 5D1pkq6pTo...wbRumi
@@ -24,6 +26,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +10 FLOP | 116s
   saldo  : 13.56 FLOP (sekarang, dari chain)
   tx     : 0x11efd8b1c398e6fe9e8d35328be447b82d32d21996b414fc89cfd8484db86157
+  bukti  : https://testnet.flopscan.io/transactions/0x11efd8b1c398e6fe9e8d35328be447b82d32d21996b414fc89cfd8484db86157
 
 12-19 01:59  aarontoyota32  [SUKSES]
   wallet : 5CcDdaytyt...GmrnTZ
@@ -31,6 +34,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +10 FLOP | 78s
   saldo  : 13.55 FLOP (sekarang, dari chain)
   tx     : 0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
+  bukti  : https://testnet.flopscan.io/transactions/0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
 
 12-19 01:57  aaron90kingfisher  [SUKSES]
   wallet : 5Ek3sveuda...RX1mrY
@@ -38,6 +42,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +10 FLOP | 173s
   saldo  : 13.57 FLOP (sekarang, dari chain)
   tx     : 0xc993a63d7846740ac45af56e0af27676370c144176224ddc3c6166cd25796886
+  bukti  : https://testnet.flopscan.io/transactions/0xc993a63d7846740ac45af56e0af27676370c144176224ddc3c6166cd25796886
 
 12-19 01:23  abimanyucahaya  [SUKSES]
   wallet : 5HonKVYXNc...bQAHXJ
@@ -51,6 +56,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +10 FLOP | 456s
   saldo  : 10.27 FLOP (sekarang, dari chain)
   tx     : 0xeed9bb08b57fbd73a4c2f7d3136de456fbebe749d4cdf992c9ac9f4fb9534e8c
+  bukti  : https://testnet.flopscan.io/transactions/0xeed9bb08b57fbd73a4c2f7d3136de456fbebe749d4cdf992c9ac9f4fb9534e8c
 
 12-18 23:24  arjunapertala  [SUKSES]
   wallet : 5FW6NVXR2T...CFduq4
@@ -58,6 +64,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 540s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x2f816acd0b3fc39ac25a961639a0b5217164a2aaa091d89481267eb42104b2a5
+  bukti  : https://testnet.flopscan.io/transactions/0x2f816acd0b3fc39ac25a961639a0b5217164a2aaa091d89481267eb42104b2a5
 
 12-18 23:24  agung66makmur  [GAGAL]
   wallet : 5HAJrmvLUc...7qfJxd
@@ -83,6 +90,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 124s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0xb81dfe9d3c100fa5888fe26ff0545a81ba04273a35e6935ebd3c429f9cd29d70
+  bukti  : https://testnet.flopscan.io/transactions/0xb81dfe9d3c100fa5888fe26ff0545a81ba04273a35e6935ebd3c429f9cd29d70
 
 12-18 23:22  akasiaberjaya  [SUKSES]
   wallet : 5EPd7mAhis...iQEo6K
@@ -90,6 +98,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 225s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x514362265cefcfb4e160443bc36314bbd90e39a17fdce38cb4da6e0548141bcf
+  bukti  : https://testnet.flopscan.io/transactions/0x514362265cefcfb4e160443bc36314bbd90e39a17fdce38cb4da6e0548141bcf
 
 12-18 23:22  adisumatra9  [SUKSES]
   wallet : 5Co8jHsefq...6GQ5kp
@@ -97,6 +106,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 57s
   saldo  : 12.17 FLOP (sekarang, dari chain)
   tx     : 0x8054dfc663c185e1e165170e35e9091fd72fe403b679010f34a47332b6861542
+  bukti  : https://testnet.flopscan.io/transactions/0x8054dfc663c185e1e165170e35e9091fd72fe403b679010f34a47332b6861542
 
 12-18 23:22  admiralfletcher  [GAGAL]
   wallet : 5DRtyehvnb...LFZWCa
@@ -110,6 +120,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 313s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x9b31a89ae7059f0be1c8dac781e8614cec763e64a9925635dfea703b6597662d
+  bukti  : https://testnet.flopscan.io/transactions/0x9b31a89ae7059f0be1c8dac781e8614cec763e64a9925635dfea703b6597662d
 
 12-18 23:20  arjunamerdeka  [SUKSES]
   wallet : 5GizwLdDcS...ej6AzM
@@ -117,6 +128,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 20s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x3fda5bb018ceda64a77c545021dd268ae69b0f15f9eb63d82511df142102079b
+  bukti  : https://testnet.flopscan.io/transactions/0x3fda5bb018ceda64a77c545021dd268ae69b0f15f9eb63d82511df142102079b
 
 12-18 23:20  aidenwarriors  [GAGAL]
   wallet : 5DcbMX9Jsx...ZwTKge
@@ -130,6 +142,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 448s
   saldo  : 3.47 FLOP (sekarang, dari chain)
   tx     : 0x684360fc32cde4a745d88c3d4a6d0899b5329786439846f50eb3d4ea1d2e659c
+  bukti  : https://testnet.flopscan.io/transactions/0x684360fc32cde4a745d88c3d4a6d0899b5329786439846f50eb3d4ea1d2e659c
 
 12-18 23:19  anggreknagari  [SUKSES]
   wallet : 5HTdC39XG4...bJ545q
@@ -137,6 +150,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 483s
   saldo  : 2.89 FLOP (sekarang, dari chain)
   tx     : 0x5cc5815f1b1815f55c3af1b36847530b9981956662c984c4089d0ddd92023006
+  bukti  : https://testnet.flopscan.io/transactions/0x5cc5815f1b1815f55c3af1b36847530b9981956662c984c4089d0ddd92023006
 
 12-18 23:19  akasiapermai  [SUKSES]
   wallet : 5HpTnRhTts...TPCRdV
@@ -144,6 +158,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 647s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x1c1b2a5bedac6d9a759d63ef51e63e3842a28d397636463ba1107d40b9746515
+  bukti  : https://testnet.flopscan.io/transactions/0x1c1b2a5bedac6d9a759d63ef51e63e3842a28d397636463ba1107d40b9746515
 
 12-18 23:18  anoadewatapembina  [SUKSES]
   wallet : 5GvcbwHtjD...b7W7uz
@@ -151,6 +166,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 887s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x2a1888c0ea7b890490e57fe86bcfceb401c41b775f724739f0a9d1bcffae5396
+  bukti  : https://testnet.flopscan.io/transactions/0x2a1888c0ea7b890490e57fe86bcfceb401c41b775f724739f0a9d1bcffae5396
 
 12-18 23:15  akasiacahaya  [SUKSES]
   wallet : 5Do7ABwmHp...3bALpU
@@ -158,6 +174,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 64s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x4f35e23d0c4b185ea94a32b4360524387bd6526c055e60e562472da0431c4f71
+  bukti  : https://testnet.flopscan.io/transactions/0x4f35e23d0c4b185ea94a32b4360524387bd6526c055e60e562472da0431c4f71
 
 12-18 23:15  angkasayudha  [SUKSES]
   wallet : 5EcViiuq7H...APHfeE
@@ -165,6 +182,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 419s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x4f35e23d0c4b185ea94a32b4360524387bd6526c055e60e562472da0431c4f71
+  bukti  : https://testnet.flopscan.io/transactions/0x4f35e23d0c4b185ea94a32b4360524387bd6526c055e60e562472da0431c4f71
 
 12-18 23:15  anoanagari  [GAGAL]
   wallet : 5F1rRJzwRj...aiLCRd
@@ -178,6 +196,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 881s
   saldo  : 3.06 FLOP (sekarang, dari chain)
   tx     : 0x95a3c7e5119b49c6ac4b702df189652a13ec9c9d656504f76e904059c357fa9d
+  bukti  : https://testnet.flopscan.io/transactions/0x95a3c7e5119b49c6ac4b702df189652a13ec9c9d656504f76e904059c357fa9d
 
 12-18 23:15  agungbrio  [SUKSES]
   wallet : 5DAmBSLWdU...qNawL5
@@ -185,6 +204,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 338s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x1a4c26e7289d9b4cee374e2eb9d5223a7262cc71e97e532d523cfcc614b3c4b1
+  bukti  : https://testnet.flopscan.io/transactions/0x1a4c26e7289d9b4cee374e2eb9d5223a7262cc71e97e532d523cfcc614b3c4b1
 
 12-18 23:15  abigail46viper  [SUKSES]
   wallet : 5GomijJHa2...rFApdd
@@ -192,6 +212,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 267s
   saldo  : 3.47 FLOP (sekarang, dari chain)
   tx     : 0x1a4c26e7289d9b4cee374e2eb9d5223a7262cc71e97e532d523cfcc614b3c4b1
+  bukti  : https://testnet.flopscan.io/transactions/0x1a4c26e7289d9b4cee374e2eb9d5223a7262cc71e97e532d523cfcc614b3c4b1
 
 12-18 23:14  apexmorrison  [SUKSES]
   wallet : 5Ginis7HtU...x3bP8V
@@ -199,6 +220,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   hasil  : +5 FLOP | 216s
   saldo  : 5 FLOP (sekarang, dari chain)
   tx     : 0x67fe6efb859b625b95b0d81f68945762a07ecffe86afd68d004dea1a5259d4c0
+  bukti  : https://testnet.flopscan.io/transactions/0x67fe6efb859b625b95b0d81f68945762a07ecffe86afd68d004dea1a5259d4c0
 
 12-18 23:13  angkasaintan  [GAGAL]
   wallet : 5Dt3KHL8sZ...EdnPhA
