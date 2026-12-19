@@ -1,11 +1,11 @@
-GUDANG FAUCET | update 2026-12-19 17:11:42
-11 folder | 11000 wallet | klaim OK: 987 | gagal: 707 | FLOP masuk: 4955
+GUDANG FAUCET | update 2026-12-19 17:12:40
+11 folder | 11000 wallet | klaim OK: 987 | gagal: 710 | FLOP masuk: 4955
 satu tautan untuk semua folder; rincian ada di file masing-masing folder
 
 === RINGKAS PER FOLDER ===
 folder      wallet      OK   gagal    FLOP  tautan
-faucet1       1000     225     263    1145  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet1/FAUCET1.txt
-faucet2       1000     208     185    1040  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet2/FAUCET2.txt
+faucet1       1000     225     265    1145  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet1/FAUCET1.txt
+faucet2       1000     208     186    1040  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet2/FAUCET2.txt
 faucet3       1000      90      44     450  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet3/FAUCET3.txt
 faucet4       1000     101      58     505  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet4/FAUCET4.txt
 faucet5       1000      69      43     345  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet5/FAUCET5.txt
@@ -17,6 +17,9 @@ faucet10      1000       0       0       0  https://github.com/enrikobastian/bel
 faucet11      1000     243      69    1215  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet11/FAUCET11.txt
 
 === KLAIM TERAKHIR (40 terbaru, semua folder) ===
+  12-19 17:12  abimanyuberdaya         [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet1
+  12-19 17:12  abimanyubermartabat     [GAGAL]  … try 3: the faucet is busy (capacity full); a  | sumber: faucet1
+  12-19 17:12  bahariperkasa           [GAGAL]  … try 10: the faucet is busy (capacity full);   | sumber: faucet2
   12-19 17:11  beschuetzerritter       [GAGAL]  … try 9: the faucet is busy (capacity full); a  | sumber: faucet2
   12-19 17:11  antarejaratna           [GAGAL]  maks percobaan  | sumber: faucet1
   12-19 17:11  bentalabuana            [GAGAL]  The faucet's answer is unclear (Faucet request  | sumber: faucet2
@@ -54,6 +57,3 @@ faucet11      1000     243      69    1215  https://github.com/enrikobastian/bel
   12-19 16:58  abimanyukeris           [GAGAL]  tidak ada jawaban (akan retry)  | sumber: faucet1
   12-19 16:58  abimanyuberdaya         [GAGAL]  tidak ada jawaban (akan retry)  | sumber: faucet1
   12-19 16:58  bayupcx9f               [GAGAL]  tidak ada jawaban (akan retry)  | sumber: faucet2
-  12-19 16:58  bantengmulia            [GAGAL]  tidak ada jawaban (akan retry)  | sumber: faucet2
-  12-19 16:58  badakpermai             [GAGAL]  tidak ada jawaban (akan retry)  | sumber: faucet2
-  12-19 16:58  abimanyugemilang        [GAGAL]  tidak ada jawaban (akan retry)  | sumber: faucet1
