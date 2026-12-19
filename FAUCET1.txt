@@ -1,5 +1,5 @@
-FAUCET1 | update 2026-12-19 07:01:04
-total wallet: 1000 | siap belanja (>=3 FLOP): 984 | total FLOP: 4971.64
+FAUCET1 | update 2026-12-19 07:03:24
+total wallet: 1000 | siap belanja (>=3 FLOP): 984 | total FLOP: 4969.80
 sumber: faucet resmi FLOP lewat @flop-labs/sdk
 
 === 30 CLAIM TERAKHIR ====
@@ -128,7 +128,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
   wallet : 5G5Xw3Dng1...s4W1FG
   jenis  : claim
   hasil  : +5 FLOP | 448s
-  saldo  : 5 FLOP (sekarang, dari chain)
+  saldo  : 3.15 FLOP (sekarang, dari chain)
   tx     : 0x684360fc32cde4a745d88c3d4a6d0899b5329786439846f50eb3d4ea1d2e659c
 
 12-18 23:19  anggreknagari  [SUKSES]
@@ -226,7 +226,7 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk
  974  23:22:31  adisumatra9                12.17  5Co8jHsefq...6GQ5kp
  973  23:21:26  antarejapersada             5.00  5DV3B5nAhu...8bhAmf
  972  23:20:36  arjunamerdeka               5.00  5GizwLdDcS...ej6AzM
- 971  23:20:12  abimanyugemilang            5.00  5G5Xw3Dng1...s4W1FG
+ 971  23:20:12  abimanyugemilang            3.15  5G5Xw3Dng1...s4W1FG
  970  23:19:20  akasiapermai                5.00  5HpTnRhTts...TPCRdV
  969  23:18:06  anoadewatapembina           5.00  5GvcbwHtjD...b7W7uz
  968  23:15:48  akasiacahaya                5.00  5Do7ABwmHp...3bALpU
