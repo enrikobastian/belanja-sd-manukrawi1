@@ -1,10 +1,26 @@
-# Log Belanja FLOP (testnet)
+# Log Belanja FLOP (testnet) — repo lama (arsip)
 
-- [STATUS](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/STATUS.txt): sekarang bagaimana
-- [GUDANG FAUCET](https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/GUDANG%20FAUCET.txt): semua folder faucet dalam 1 tautan
-- [GUDANG BELANJA](https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/GUDANG%20BELANJA.txt): semua folder belanja dalam 1 tautan
-- [BELANJA1](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/BELANJA1.txt) · [FAUCET1](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/FAUCET1.txt): salinan di root (link lama)
-- [FAUCET1](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet1/FAUCET1.txt) [FAUCET2](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet2/FAUCET2.txt) [FAUCET3](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet3/FAUCET3.txt) [FAUCET4](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet4/FAUCET4.txt) [FAUCET5](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet5/FAUCET5.txt) [FAUCET6](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet6/FAUCET6.txt) [FAUCET7](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet7/FAUCET7.txt) [FAUCET8](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet8/FAUCET8.txt) [FAUCET9](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet9/FAUCET9.txt) [FAUCET10](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet10/FAUCET10.txt) [FAUCET11](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/faucet11/FAUCET11.txt): saldo + klaim per folder faucet
-- [BELANJA1](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja1/BELANJA1.txt) [BELANJA2](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja2/BELANJA2.txt) [BELANJA3](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja3/BELANJA3.txt) [BELANJA4](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja4/BELANJA4.txt) [BELANJA5](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja5/BELANJA5.txt) [BELANJA6](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja6/BELANJA6.txt) [BELANJA7](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja7/BELANJA7.txt) [BELANJA8](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja8/BELANJA8.txt) [BELANJA9](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja9/BELANJA9.txt) [BELANJA10](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja10/BELANJA10.txt) [BELANJA11](https://raw.githubusercontent.com/enrikobastian/belanja-sd-manukrawi1/main/belanja11/BELANJA11.txt): riwayat spend/claim per folder belanja
-- [txt/](belanja1/txt): rekaman lengkap per akun
-- [CARA-KERJA](CARA-KERJA.md): endpoint, alur, payload, aturan
+Repo ini **sudah dipindah** jadi 3 repo. Isinya tetap di sini supaya tautan lama
+tidak ada yang mati (404), tapi **tidak diperbarui lagi**.
+
+## Repo baru
+
+| Isi | Repo |
+|---|---|
+| Log klaim faucet 11 folder (FAUCET1–11 + GUDANG FAUCET) | **[faucet-sd](https://github.com/enrikobastian/faucet-sd)** |
+| Log belanja 11 folder (BELANJA1–11 + GUDANG BELANJA + CARA-KERJA) | **[belanja-sd](https://github.com/enrikobastian/belanja-sd)** |
+| Rapot harian: poin, mining, detail per akun, endpoint | **[rapot-sd](https://github.com/enrikobastian/rapot-sd)** |
+
+## Tautan lama yang masih hidup
+
+- [GUDANG FAUCET.txt](GUDANG%20FAUCET.txt) · [GUDANG BELANJA.txt](GUDANG%20BELANJA.txt)
+- [FAUCET1.txt](FAUCET1.txt) · [BELANJA1.txt](BELANJA1.txt)
+- [STATUS.txt](STATUS.txt) · [README.md](README.md) · [CARA-KERJA.md](CARA-KERJA.md)
+- folder `faucet1/` … `faucet11/` dan `belanja1/` … `belanja11/`
+
+## Catatan
+
+- `STATUS.txt` di repo ini **beku** pada2026-12-19; status terbaru ada di
+  [belanja-sd/STATUS.txt](https://github.com/enrikobastian/belanja-sd/blob/main/STATUS.txt).
+- Log harian sekarang terbagi: faucet di `faucet-sd`, belanja di `belanja-sd`.
+- Rapot (poin + check-in + endpoint) di `rapot-sd`.
