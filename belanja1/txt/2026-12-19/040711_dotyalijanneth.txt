@@ -1,0 +1,74 @@
+waktu: 2026-12-19 04:07:11 | hasil: ok | durasi: 1546s
+
+[G1:001/1] abimanyuagung
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:001/1] abimanyuagung  ST2 PUNYA tier=T0 saldo=5.0 | saldo 5.000 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:001/1] abimanyuagung  SPEND budget=2.5 per=0.6 max=2.5 n=1
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+  S1 spend | 04:07:14 | menjalankan S1 spend | 2s
+  S1 spend | 04:07:42 | channel kompute | 30s
+  S1 spend / 04:08:12 | channel kompute | 60s
+  S1 spend / 04:08:42 | channel kompute | 90s
+  S1 spend | 04:09:12 | channel kompute | 120s
+  S1 spend - 04:09:42 | channel kompute | 150s
+  S1 spend / 04:10:12 | channel kompute | 180s
+  S1 spend | 04:10:42 | channel kompute | 210s
+  S1 spend - 04:11:12 | channel kompute | 240s
+  S1 spend / 04:11:42 | channel kompute | 270s
+  S1 spend \ 04:12:12 | channel kompute | 300s
+  S1 spend \ 04:12:42 | channel kompute | 330s
+  S1 spend | 04:13:12 | channel kompute | 360s
+  S1 spend - 04:13:42 | channel kompute | 390s
+  S1 spend - 04:14:12 | channel kompute | 420s
+  S1 spend / 04:14:42 | channel kompute | 450s
+  S1 spend \ 04:15:12 | channel kompute | 480s
+  S1 spend / 04:15:42 | channel kompute | 510s
+  S1 spend | 04:16:12 | channel kompute | 540s
+  S1 spend \ 04:16:42 | channel kompute | 570s
+  S1 spend / 04:17:12 | channel kompute | 600s
+  S1 spend \ 04:17:42 | channel kompute | 630s
+  S1 spend / 04:18:12 | channel kompute | 660s
+  S1 spend \ 04:18:42 | channel kompute | 690s
+  S1 spend / 04:19:12 | channel kompute | 720s
+  S1 spend | 04:19:42 | channel kompute | 750s
+  S1 spend \ 04:20:12 | channel kompute | 780s
+  S1 spend - 04:20:42 | channel kompute | 810s
+  S1 spend \ 04:21:12 | channel kompute | 840s
+  S1 spend / 04:21:42 | channel kompute | 870s
+  S1 spend - 04:22:12 | channel kompute | 900s
+  S1 spend \ 04:22:42 | channel kompute | 930s
+  S1 spend / 04:23:12 | channel kompute | 960s
+  S1 spend - 04:23:42 | channel kompute | 990s
+  S1 spend / 04:24:12 | channel kompute | 1020s
+  S1 spend / 04:24:42 | channel kompute | 1050s
+  S1 spend | 04:25:12 | channel kompute | 1080s
+  S1 spend - 04:25:42 | channel kompute | 1110s
+  S1 spend / 04:26:12 | channel kompute | 1140s
+  S1 spend \ 04:26:42 | channel kompute | 1170s
+  S1 spend | 04:27:12 | channel kompute | 1200s
+  S1 spend - 04:27:42 | channel kompute | 1230s
+  S1 spend | 04:28:12 | channel kompute | 1260s
+  S1 spend - 04:28:42 | channel kompute | 1290s
+  S1 spend | 04:29:12 | channel kompute | 1320s
+  S1 spend - 04:29:42 | channel kompute | 1350s
+  S1 spend \ 04:30:12 | channel kompute | 1380s
+  S1 spend \ 04:30:42 | channel kompute | 1410s
+  S1 spend / 04:30:59 | settle | 1426s
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=1 dikembalikan=0 menunggu=0 terkunci=0
+  > SPEND OK 0.51 FLOP (1427s) | Network fees right now: ~0.8399 FLOP to open a channel (every session), ~1.3458 FLOP more for the refund if a session fails (on to
+    [S7] claim lagi (syarat: settle >= 0.425, kuota masih ada)
+      R04 kuota wallet: lolos sudah dapat 0.0/100 FLOP (sisa 100.0)
+      R05 kuota IP: lolos IP [ip] sudah 0/3 grant hari ini
+      R06 settle: lolos grant pertama - syarat settle belum berlaku
+  S1 claim | 04:31:01 | menjalankan S1 claim | 0s
+  S1 claim - 04:31:15 | meminta hibah | 14s
+  S1 claim - 04:31:45 | meminta hibah | 44s
+  S1 claim | 04:31:48 | antrian penuh | 47s
+  S1 claim / 04:32:18 | antrian penuh | 77s
+  S1 claim | 04:32:48 | antrian penuh | 107s
+  S1 claim | 04:32:56 | DITERIMA faucet | 115s
+  > CLAIM OK 10 FLOP

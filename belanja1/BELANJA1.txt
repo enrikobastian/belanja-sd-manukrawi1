@@ -1,53 +1,53 @@
-BELANJA1 | update 2026-12-19 18:28:46
+BELANJA1 | update 2026-12-19 18:31:43
 hari ini: sukses 15 | gagal 24 | belum diverifikasi 0 | ke miner 9.35 | grant 60.00 | fee hangus ±40.45
 claim tanpa spend hari ini: 0
 satu kartu = satu akun | urut aktivitas terbaru | SUKSES = FLOPScan menyatakan PAID
 
 === RAPOR PER AKUN (saldo awal vs saldo sekarang) ===
 wallet                   awal  claim   kini  selisih ok/gagal  hasil
-aaron90kingfisher        5.00     10  13.57    +8.57    1/0    PROFIT
-abimanyuintan            5.00      0  13.56    +8.56    1/0    PROFIT
-abimanyuberdikari        5.00      0  13.56    +8.56    1/0    PROFIT
-abimanyuampuh            5.00      0  13.56    +8.56    1/0    PROFIT
-abigailbrooklyncd        5.00     10  13.56    +8.56    1/0    PROFIT
-abimanyuagung            5.00     10  13.56    +8.56    1/0    PROFIT
-abimanyucipta            5.00      0  13.55    +8.55    1/0    PROFIT
-aarontoyota32            5.00     10  13.55    +8.55    1/0    PROFIT
-abimanyucahaya           5.00      0  13.55    +8.55    1/0    PROFIT
-abimanyucemerlang        5.00      0  13.55    +8.55    1/0    PROFIT
-abimanyudelima           5.00      0  13.55    +8.55    1/0    PROFIT
-abimanyudharma           5.00      0  13.55    +8.55    1/0    PROFIT
-abimanyubudiman          5.00      0  13.44    +8.44    1/0    PROFIT
-abimanyubenteng          5.00     10  13.05    +8.05    1/0    PROFIT
-adisumatra9              5.00      0  12.17    +7.17    1/0    PROFIT
-adlerbecker              5.00     10  10.27    +5.27    1/1    PROFIT
-abimanyukesuma           5.00      0   5.00    +0.00    0/2    BONCOS
-abimanyubuana            5.00      0   3.48    -1.52    0/1    BONCOS
-abimanyujaya             5.00      0   3.48    -1.52    0/1    BONCOS
-abigail46viper           5.00      0   3.47    -1.53    0/1    BONCOS
-abimanyukarsa            5.00      0   3.47    -1.53    0/1    BONCOS
-abimanyuberwibawa        5.00      0   3.47    -1.53    0/1    BONCOS
-abimanyubermartabat      5.00      0   3.47    -1.53    0/1    BONCOS
-abimanyuberdaulat        5.00      0   3.47    -1.53    0/1    BONCOS
-abimanyugemilang         5.00      0   3.47    -1.53    0/1    BONCOS
-abimanyubertuah          5.00      0   3.47    -1.53    0/1    BONCOS
-abimanyuberjaya          5.00      0   3.47    -1.53    0/1    BONCOS
-abimanyuberdaya          5.00      0   3.47    -1.53    0/1    BONCOS
-adipatimahkota           5.00      0   3.06    -1.94    0/1    BONCOS
-anggreknagari            5.00      0   2.89    -2.11    0/1    BONCOS
-abimanyubestari          5.00      0   2.85    -2.15    0/1    BONCOS
-abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
-abigail24challenger      5.00      0   2.82    -2.18    0/1    BONCOS
-abimanyukencana          5.00      0   2.81    -2.19    0/1    BONCOS
-abimanyukeris            5.00      0   2.81    -2.19    0/1    BONCOS
-abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
-abimanyukarya            5.00      0   2.80    -2.20    0/1    BONCOS
-abimanyudigdaya          5.00      0   2.80    -2.20    0/1    BONCOS
+ubbisonikaa              5.00     10  13.57    +8.57    1/0    PROFIT
+bontokdoibhilin          5.00      0  13.56    +8.56    1/0    PROFIT
+thorgautskemal           5.00      0  13.56    +8.56    1/0    PROFIT
+siihraachkorede          5.00      0  13.56    +8.56    1/0    PROFIT
+olgertsthakali           5.00     10  13.56    +8.56    1/0    PROFIT
+dotyalijanneth           5.00     10  13.56    +8.56    1/0    PROFIT
+macartbudaqli            5.00      0  13.55    +8.55    1/0    PROFIT
+sonagavessie             5.00     10  13.55    +8.55    1/0    PROFIT
+agaliotesvelandia        5.00      0  13.55    +8.55    1/0    PROFIT
+ilariesbarbaro           5.00      0  13.55    +8.55    1/0    PROFIT
+thomakouremun            5.00      0  13.55    +8.55    1/0    PROFIT
+svetlanarallia           5.00      0  13.55    +8.55    1/0    PROFIT
+sarvarkandahar           5.00      0  13.44    +8.44    1/0    PROFIT
+veracruzsbuhi            5.00     10  13.05    +8.05    1/0    PROFIT
+tilinnnuvn               5.00      0  12.17    +7.17    1/0    PROFIT
+kaohsiungjesika          5.00     10  10.27    +5.27    1/1    PROFIT
+wirafedtheokleia         5.00      0   5.00    +0.00    0/2    BONCOS
+herrmannergonul          5.00      0   3.48    -1.52    0/1    BONCOS
+ioneliasouthland         5.00      0   3.48    -1.52    0/1    BONCOS
+federacijaorlena         5.00      0   3.47    -1.53    0/1    BONCOS
+daniquewaritai           5.00      0   3.47    -1.53    0/1    BONCOS
+alajajyanurban           5.00      0   3.47    -1.53    0/1    BONCOS
+deividassankuru          5.00      0   3.47    -1.53    0/1    BONCOS
+veyslliiliyah            5.00      0   3.47    -1.53    0/1    BONCOS
+gilbertmahdiev           5.00      0   3.47    -1.53    0/1    BONCOS
+shrqybrantley            5.00      0   3.47    -1.53    0/1    BONCOS
+barkahsalumets           5.00      0   3.47    -1.53    0/1    BONCOS
+bhainingivalds           5.00      0   3.47    -1.53    0/1    BONCOS
+nyankoleheryanto         5.00      0   3.06    -1.94    0/1    BONCOS
+likilahuttunen           5.00      0   2.89    -2.11    0/1    BONCOS
+kaidenubaghara           5.00      0   2.85    -2.15    0/1    BONCOS
+zenagrizzo               5.00      0   2.83    -2.17    0/1    BONCOS
+wynantsmunsee            5.00      0   2.82    -2.18    0/1    BONCOS
+pirriyamwinzi            5.00      0   2.81    -2.19    0/1    BONCOS
+guntaivrhovec            5.00      0   2.81    -2.19    0/1    BONCOS
+mhmdmynnodanga           5.00      0   2.80    -2.20    0/1    BONCOS
+jadidaoktovius           5.00      0   2.80    -2.20    0/1    BONCOS
+hartnettnomasonto        5.00      0   2.80    -2.20    0/1    BONCOS
 total selisih akun yang sudah selesai: +93.30 FLOP
 
 --- 2026-12-19 ----------------------------------------
 
-#38  12-19 08:28  abimanyukesuma  [GAGAL]
+#38  12-19 08:28  wirafedtheokleia  [GAGAL]
   wallet : 5DF6ryNY1D...NLX84H
   aksi   : spend
   hasil  : gagal setelah 8 detik
@@ -57,7 +57,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   rinci  : error: Could not open the wallet: wrong password or a damaged file.
   lalu   : 12-19 08:27 — gagal, 8 detik, BELUM CAIR - lihat respon
 
-#37  12-19 07:55  abimanyukeris  [GAGAL]
+#37  12-19 07:55  guntaivrhovec  [GAGAL]
   wallet : 5FhzG7aJtA...CZbNni
   aksi   : spend
   miner  : granbluefantasy.eu:28645 (5GTANkJoWP...JBKSnC)
@@ -69,7 +69,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0x8b22d6540d46429ba7e491d52bcfc606fc31b36f9a122b7139b4dd49ef9f0336
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#36  12-19 07:46  abimanyukencana  [GAGAL]
+#36  12-19 07:46  pirriyamwinzi  [GAGAL]
   wallet : 5HeCeWei4Q...9QT6Fn
   aksi   : spend
   miner  : ipj-flop-miner.duckdns.org (5CDhNxRCrb...X5WtZ6)
@@ -81,7 +81,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xdf49a8de7327a52ee0f79cac51f4b7ad6b5bfc5b70223916238b1eae1b79aabf
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#35  12-19 07:45  abimanyukarya  [GAGAL]
+#35  12-19 07:45  jadidaoktovius  [GAGAL]
   wallet : 5EyMAM4Fik...tARDUF
   aksi   : spend
   miner  : ipj-flop-miner.duckdns.org (5CDhNxRCrb...X5WtZ6)
@@ -93,7 +93,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xffca933d72dc6bddf198d83013f9226767ad05ee9ac7876d30ec2a7a49b310d5
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#34  12-19 07:25  abimanyujaya  [GAGAL]
+#34  12-19 07:25  ioneliasouthland  [GAGAL]
   wallet : 5Gm17dNUNv...34fkiL
   aksi   : spend
   miner  : miner09.95-216-35-23.sslip.io
@@ -105,7 +105,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0x99daced735bffeb1b49f86c74ee627d5c6ac07bffa524077b1a41fd7e849971d
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#33  12-19 07:25  abimanyukarsa  [GAGAL]
+#33  12-19 07:25  daniquewaritai  [GAGAL]
   wallet : 5E2kZnLX35...VBXjSM
   aksi   : spend
   miner  : miner09.95-216-35-23.sslip.io
@@ -117,7 +117,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0x2205831666436b9d39a9dbce797a49df9ad8ba2ef506660aec237afe2e233406
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#32  12-19 07:20  abimanyuintan  [SUKSES]
+#32  12-19 07:20  bontokdoibhilin  [SUKSES]
   wallet : 5G7L9Uwv6n...j1JDtd
   aksi   : spend
   miner  : granbluefantasy.eu:28647 (5FxhTrkHWm...dWbtBG)
@@ -128,7 +128,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   channel: settled / PAID — miner sudah dibayar
   tautan : https://testnet.flopscan.io/api/compute-channels/0x6c85a12d9db1a459ed4b376b66475317f1de94e654e770e2e9ac9b5eccdd9817
 
-#31  12-19 06:58  abimanyugemilang  [GAGAL]
+#31  12-19 06:58  gilbertmahdiev  [GAGAL]
   wallet : 5G5Xw3Dng1...s4W1FG
   aksi   : spend
   miner  : miner07.95-216-35-23.sslip.io
@@ -140,7 +140,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0x4a353bb4e2e7e0944dc3801338ad0bb79e92af0487e4833666a6046e70923faa
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#30  12-19 06:42  abimanyudigdaya  [GAGAL]
+#30  12-19 06:42  hartnettnomasonto  [GAGAL]
   wallet : 5C8wYeTnk1...3yzPbU
   aksi   : spend
   miner  : granbluefantasy.eu:28647 (5FxhTrkHWm...dWbtBG)
@@ -152,7 +152,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xc2f9f6802ca6199fdac8e5e0b3b3af25adf78bf57e5f64a3f961390ba4e4feae
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#29  12-19 06:41  abimanyudharma  [SUKSES]
+#29  12-19 06:41  svetlanarallia  [SUKSES]
   wallet : 5EbfGBGzwU...aBnaxz
   aksi   : spend
   miner  : granbluefantasy.eu:28645 (5GTANkJoWP...JBKSnC)
@@ -163,7 +163,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   channel: settled / PAID — miner sudah dibayar
   tautan : https://testnet.flopscan.io/api/compute-channels/0x529a1a7cb7d79203a1899f62d3c298b40f06b12269aea9bfc0c5cfad22aaef8c
 
-#28  12-19 06:22  abimanyudelima  [SUKSES]
+#28  12-19 06:22  thomakouremun  [SUKSES]
   wallet : 5DSKhXkF4T...wgw8JJ
   aksi   : spend
   miner  : granbluefantasy.eu:28646 (5HQXx6BZPh...QE2k39)
@@ -174,7 +174,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   channel: settled / PAID — miner sudah dibayar
   tautan : https://testnet.flopscan.io/api/compute-channels/0x6af37477b52f78ed60d0381dd7fb865d167b31b875c53502f50fc4b9976f6937
 
-#27  12-19 06:22  abimanyucipta  [SUKSES]
+#27  12-19 06:22  macartbudaqli  [SUKSES]
   wallet : 5Fjt5RW3bt...Lq7M6E
   aksi   : spend
   miner  : granbluefantasy.eu:28646 (5HQXx6BZPh...QE2k39)
@@ -185,7 +185,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   channel: settled / PAID — miner sudah dibayar
   tautan : https://testnet.flopscan.io/api/compute-channels/0x67f9c5d4f9e361f9acf6060002f226958c98ecce86f1f9246e71ca0cb602b29b
 
-#26  12-19 06:11  abimanyucemerlang  [SUKSES]
+#26  12-19 06:11  ilariesbarbaro  [SUKSES]
   wallet : 5HVqfUZd8t...eqXNzD
   aksi   : spend
   miner  : granbluefantasy.eu:28646 (5HQXx6BZPh...QE2k39)
@@ -196,7 +196,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   channel: settled / PAID — miner sudah dibayar
   tautan : https://testnet.flopscan.io/api/compute-channels/0x8e2fb8f3c3df1f5b20ac2c5c0cce6762118c079446cdbde521a8a1c2a257dee7
 
-#25  12-19 05:58  abimanyucahaya  [SUKSES]
+#25  12-19 05:58  agaliotesvelandia  [SUKSES]
   wallet : 5HonKVYXNc...bQAHXJ
   aksi   : spend
   miner  : granbluefantasy.eu:28645 (5GTANkJoWP...JBKSnC)
@@ -207,7 +207,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   channel: settled / PAID — miner sudah dibayar
   tautan : https://testnet.flopscan.io/api/compute-channels/0x64afc17241aa1e52a0627da9a70e752dcfd89bd446777f40d90c1b05adb1cff5
 
-#24  12-19 05:47  abimanyubudiman  [SUKSES]
+#24  12-19 05:47  sarvarkandahar  [SUKSES]
   wallet : 5F93iKQGmJ...exDNpd
   aksi   : spend
   miner  : edge-02.f.tensormesh.app (5Fs8Yr6E34...i6oms2)
@@ -218,7 +218,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   channel: settled / PAID — miner sudah dibayar
   tautan : https://testnet.flopscan.io/api/compute-channels/0xc4e7f43388f15a9eb49cc905631bddab187e9204919fbf7258719bd06ac92031
 
-#23  12-19 05:42  abimanyubuana  [GAGAL]
+#23  12-19 05:42  herrmannergonul  [GAGAL]
   wallet : 5DqMgc8RWd...BukoaH
   aksi   : spend
   miner  : miner09.95-216-35-23.sslip.io
@@ -230,7 +230,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xfd93835d0be890c8abaaa816e357fefd64b2ad0fc32aaf1e44e1628162c93873
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#22  12-19 05:35  abimanyubestari  [GAGAL]
+#22  12-19 05:35  kaidenubaghara  [GAGAL]
   wallet : 5CmM3n5Mip...BypdaU
   aksi   : spend
   miner  : edge-24.f.tensormesh.app (5GpF3ztimb...dydDaK)
@@ -243,7 +243,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   sebab  : SESI DI-REFUND - jaringan tidak bayar
   rinci  : [1] Session failed: https://edge-24.f.tensormesh.app/session/turn → 500 {"error":"TimeoutE
 
-#21  12-19 05:27  abimanyuberwibawa  [GAGAL]
+#21  12-19 05:27  alajajyanurban  [GAGAL]
   wallet : 5GGgdWYtUU...TqbT8U
   aksi   : spend
   miner  : miner17.95-216-35-23.sslip.io
@@ -255,7 +255,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xfa6bfb128f884034b0716034d7572c0bbbd7c58a02f6d0006f26a316d2717506
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#20  12-19 05:21  abimanyubertuah  [GAGAL]
+#20  12-19 05:21  shrqybrantley  [GAGAL]
   wallet : 5GYUpMBPSs...M8sVAp
   aksi   : spend
   miner  : miner17.95-216-35-23.sslip.io
@@ -267,7 +267,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xbbcdf9d659704fa36b5f5a89ba63e705495e8a34bcb6a9d2b58ee87921165f59
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#19  12-19 05:13  abimanyubermartabat  [GAGAL]
+#19  12-19 05:13  deividassankuru  [GAGAL]
   wallet : 5GNkgXqB9e...Hha5Tv
   aksi   : spend
   miner  : miner17.95-216-35-23.sslip.io
@@ -279,7 +279,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xfaf84305a8164497ecda8d996f34c8916d5767f89d98c1238dc336ed2b2efdc3
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#18  12-19 05:06  abimanyuberjaya  [GAGAL]
+#18  12-19 05:06  barkahsalumets  [GAGAL]
   wallet : 5ERAjzBu1M...P848uW
   aksi   : spend
   miner  : miner01.95-216-35-23.sslip.io
@@ -291,7 +291,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xe627515f3cd70b75b83cbbc8b5e3af298aba87e8083feb72e613f94afe478629
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#17  12-19 05:02  abimanyuberdikari  [SUKSES]
+#17  12-19 05:02  thorgautskemal  [SUKSES]
   wallet : 5Hir6HeUYs...NdvnmL
   aksi   : spend
   miner  : granbluefantasy.eu:28646 (5HQXx6BZPh...QE2k39)
@@ -302,7 +302,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   channel: settled / PAID — miner sudah dibayar
   tautan : https://testnet.flopscan.io/api/compute-channels/0x0d6a00dc27ea618316405e318d4d0ba411482ea4a6d513e9c0258184a656e603
 
-#16  12-19 04:50  abimanyuberdaya  [GAGAL]
+#16  12-19 04:50  bhainingivalds  [GAGAL]
   wallet : 5CSL5zLw7n...bcaX88
   aksi   : spend
   miner  : miner04.95-216-35-23.sslip.io
@@ -314,7 +314,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0x1b03852292d7159ca06f616f271e7a9e68a8ed62aebea9bcd1991f18346aa4ba
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#15  12-19 04:45  abimanyuberdaulat  [GAGAL]
+#15  12-19 04:45  veyslliiliyah  [GAGAL]
   wallet : 5FjtH33uQd...MhBLbi
   aksi   : spend
   miner  : ozone-patient-prayer.ngrok-free.dev
@@ -326,7 +326,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xa650a6db73bf98b9c2f157e3bac88ce8eb99890f67a00ca935afdb2df999e994
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#14  12-19 04:39  abimanyubenteng  [SUKSES]
+#14  12-19 04:39  veracruzsbuhi  [SUKSES]
   wallet : 5FPA1NnqL7...N7BMQm
   aksi   : spend + claim
   miner  : edge-24.f.tensormesh.app (5GpF3ztimb...dydDaK)
@@ -340,7 +340,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tx     : 0xa467c7c28483b567be55c3e834d0e82bfb0fc63533415d4415731220a3d87f37
   bukti  : https://testnet.flopscan.io/transactions/0xa467c7c28483b567be55c3e834d0e82bfb0fc63533415d4415731220a3d87f37
 
-#13  12-19 04:37  abimanyuampuh  [SUKSES]
+#13  12-19 04:37  siihraachkorede  [SUKSES]
   wallet : 5Fjf3NqFrR...GC3i6e
   aksi   : spend
   miner  : granbluefantasy.eu:28645 (5GTANkJoWP...JBKSnC)
@@ -351,7 +351,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   channel: settled / PAID — miner sudah dibayar
   tautan : https://testnet.flopscan.io/api/compute-channels/0xa04b3059b287784c92fd1a1b71b6ae5b5bfbaf7ac8d5ee6b4be8b3af438a5b08
 
-#12  12-19 04:07  abigail46viper  [GAGAL]
+#12  12-19 04:07  federacijaorlena  [GAGAL]
   wallet : 5GomijJHa2...rFApdd
   aksi   : spend
   miner  : edge-42.f.tensormesh.app
@@ -363,7 +363,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0x2ee8feecfa45bbf3adbf7bea345194dfdbf2de617f302952fe4027d0f5e8d60a
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#11  12-19 04:07  abigailbrooklyncd  [SUKSES]
+#11  12-19 04:07  olgertsthakali  [SUKSES]
   wallet : 5Euh2XtkCw...9vs72S
   aksi   : spend + claim
   miner  : granbluefantasy.eu:28645 (5GTANkJoWP...JBKSnC)
@@ -377,7 +377,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tx     : 0xabe7a79aa9cad40589faaaabb3e7e0f8b3eb3ea2e998f183f3c728c12b620798
   bukti  : https://testnet.flopscan.io/transactions/0xabe7a79aa9cad40589faaaabb3e7e0f8b3eb3ea2e998f183f3c728c12b620798
 
-#10  12-19 04:07  abimanyuagung  [SUKSES]
+#10  12-19 04:07  dotyalijanneth  [SUKSES]
   wallet : 5D1pkq6pTo...wbRumi
   aksi   : spend + claim
   miner  : granbluefantasy.eu:28645 (5GTANkJoWP...JBKSnC)
@@ -391,7 +391,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tx     : 0x11efd8b1c398e6fe9e8d35328be447b82d32d21996b414fc89cfd8484db86157
   bukti  : https://testnet.flopscan.io/transactions/0x11efd8b1c398e6fe9e8d35328be447b82d32d21996b414fc89cfd8484db86157
 
-#9  12-19 02:06  abigail24challenger  [GAGAL]
+#9  12-19 02:06  wynantsmunsee  [GAGAL]
   wallet : 5GgQwLh7xe...ia4Dh7
   aksi   : recover + spend
   miner  : edge-03.f.tensormesh.app
@@ -401,7 +401,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   saldo  : 5.00 -> 3.55 FLOP
   sebab  : BELUM CAIR - lihat respon
 
-#8  12-19 02:00  abigail22dallas  [GAGAL]
+#8  12-19 02:00  mhmdmynnodanga  [GAGAL]
   wallet : 5GK7Y5zFsq...FrEVpv
   aksi   : spend
   miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
@@ -413,7 +413,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0xc8180d752d0f29960bb3f71d7eb929ef384347d24fa5e509ccec30ab10023d53
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#7  12-19 01:59  abadieko  [GAGAL]
+#7  12-19 01:59  zenagrizzo  [GAGAL]
   wallet : 5CuzmE5VK1...L3Vqf2
   aksi   : spend
   miner  : flop.leccaventures.com (5FZAzdnV1u...tGbgHu)
@@ -425,7 +425,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0x55b1b024500d09908d40e418dea6a3b5aabac9cd52202cf97aca490927ee939f
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#6  12-19 01:43  aarontoyota32  [SUKSES]
+#6  12-19 01:43  sonagavessie  [SUKSES]
   wallet : 5CcDdaytyt...GmrnTZ
   aksi   : spend + claim
   miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
@@ -439,7 +439,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tx     : 0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
   bukti  : https://testnet.flopscan.io/transactions/0x380c49f3259a75885848ceecc8125626eae949c187dd9aea121d216d46076473
 
-#5  12-19 01:42  aaron90kingfisher  [SUKSES]
+#5  12-19 01:42  ubbisonikaa  [SUKSES]
   wallet : 5Ek3sveuda...RX1mrY
   aksi   : spend + claim
   miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
@@ -453,7 +453,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tx     : 0xc993a63d7846740ac45af56e0af27676370c144176224ddc3c6166cd25796886
   bukti  : https://testnet.flopscan.io/transactions/0xc993a63d7846740ac45af56e0af27676370c144176224ddc3c6166cd25796886
 
-#4  12-19 01:19  anggreknagari  [GAGAL]
+#4  12-19 01:19  likilahuttunen  [GAGAL]
   wallet : 5HTdC39XG4...bJ545q
   aksi   : spend
   miner  : edge-13.f.tensormesh.app (5EXcecqiko...bGH2x7)
@@ -465,7 +465,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   tautan : https://testnet.flopscan.io/api/compute-channels/0x8ad9f61807cb01c752dee36554e19c0ad42c42ee71a8e82e75e22bb1244d3e9a
   sebab  : SESI DI-REFUND - jaringan tidak bayar
 
-#3  12-19 01:03  adlerbecker  [GAGAL]
+#3  12-19 01:03  kaohsiungjesika  [GAGAL]
   wallet : 5DvPda2Qk5...ncL14J
   aksi   : spend
   miner  : m10.flopminer.org (5FsUpWCKQs...FLFFe1)
@@ -478,7 +478,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
   sebab  : REFUND
   lalu   : 12-19 00:19 — sukses, 634 detik
 
-#2  12-19 00:37  adipatimahkota  [GAGAL]
+#2  12-19 00:37  nyankoleheryanto  [GAGAL]
   wallet : 5F7PgtydDR...ofHuBd
   aksi   : spend
   miner  : flop.leccaventures.com (5FZAzdnV1u...tGbgHu)
@@ -493,7 +493,7 @@ total selisih akun yang sudah selesai: +93.30 FLOP
 
 --- 2026-12-18 ----------------------------------------
 
-#1  12-18 23:30  adisumatra9  [SUKSES]
+#1  12-18 23:30  tilinnnuvn  [SUKSES]
   wallet : 5Co8jHsefq...6GQ5kp
   aksi   : spend
   miner  : flop.leccaventures.com (5FZAzdnV1u...tGbgHu)

@@ -1,0 +1,38 @@
+waktu: 2026-12-19 05:47:35 | hasil: ok | durasi: 566s
+
+[G1:001/1] abimanyubudiman
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:001/1] abimanyubudiman  ST2 PUNYA tier=T0 saldo=5.0 | saldo 5.000 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:001/1] abimanyubudiman  SPEND budget=2.5 per=0.6 max=2.5 n=1
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+  S1 spend | 05:47:36 | menjalankan S1 spend | 0s
+  S1 spend | 05:47:50 | channel kompute | 14s
+  S1 spend / 05:48:20 | channel kompute | 44s
+  S1 spend \ 05:48:50 | channel kompute | 74s
+  S1 spend \ 05:49:20 | channel kompute | 104s
+  S1 spend - 05:49:50 | channel kompute | 134s
+  S1 spend - 05:50:20 | channel kompute | 164s
+  S1 spend / 05:50:50 | channel kompute | 194s
+  S1 spend / 05:51:20 | channel kompute | 224s
+  S1 spend / 05:51:43 | menunggu jeda | 247s
+  S1 spend | 05:52:13 | menunggu jeda | 277s
+  S1 spend \ 05:52:43 | menunggu jeda | 307s
+  S1 spend | 05:52:43 | channel kompute | 307s
+  S1 spend - 05:53:13 | channel kompute | 337s
+  S1 spend - 05:53:43 | channel kompute | 367s
+  S1 spend / 05:54:13 | channel kompute | 397s
+  S1 spend | 05:54:43 | channel kompute | 427s
+  S1 spend \ 05:55:13 | channel kompute | 457s
+  S1 spend \ 05:55:43 | channel kompute | 487s
+  S1 spend - 05:56:13 | channel kompute | 517s
+  S1 spend / 05:56:43 | channel kompute | 547s
+  S1 spend \ 05:57:02 | settle | 565s
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=1 dikembalikan=0 menunggu=0 terkunci=0
+  > SPEND OK 0.6057 FLOP (565s) | [1] Session failed: cooperative settlement outcome unknown; inspect finalized history before recovery (channel 0xc4e7f43388f15a9eb
+    [S7] claim lagi (syarat: settle >= 0.425, kuota masih ada)
+      R04 kuota wallet: lolos sudah dapat 0.0/100 FLOP (sisa 100.0)
+      R05 kuota IP: TAHAN IP [ip] sudah 3 grant hari ini (batas 3) - pakai IP lain / tunggu 24 jam

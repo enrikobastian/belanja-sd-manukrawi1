@@ -1,54 +1,23 @@
-STATUS | update 2026-12-19 18:28:59 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 18:31:51 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
-SEDANG DIKERJAKAN: 31 akun
+SEDANG DIKERJAKAN: 0 akun
   folder    wallet                 aksi    menit  channel
-  faucet1   abimanyubestari        claim      19  -
-  faucet2   badakmulia             claim      19  -
-  faucet1   abimanyuberdaya        claim      17  -
-  faucet2   cakrawalaunggul        claim      16  -
-  faucet2   blueberrysophia        claim      14  -
-  faucet2   bharatajaya            claim      10  -
-  faucet1   abimanyubermartabat    claim       9  -
-  faucet2   bonjolpedang           claim       9  -
-  faucet2   bangaubertuah          claim       9  -
-  faucet2   beaconwawasan          claim       7  -
-  faucet2   bimabuana              claim       7  -
-  faucet2   bimaampuh              claim       7  -
-  faucet1   abigail46viper         claim       6  -
-  faucet1   abimanyugemilang       claim       6  -
-  faucet1   abimanyubertuah        claim       6  -
-  faucet2   bahariintan            claim       5  -
-  faucet2   botschafterbecker      claim       5  -
-  faucet2   buayateguh             claim       4  -
-  faucet2   bayuinnova85           claim       4  -
-  faucet2   beomegah               claim       4  -
-  faucet1   adipatimahkota         claim       4  -
-  faucet2   buayaberwibawa         claim       3  -
-  faucet2   beaconperdana          claim       2  -
-  faucet1   abimanyubuana          claim       2  -
-  faucet2   buayamustika           claim       2  -
-  faucet1   abimanyuberjaya        claim       1  -
-  faucet2   bentalaberdikari       claim       1  -
-  faucet2   cakrawalapersada       claim       1  -
-  faucet1   abimanyukarsa          claim       1  -
-  faucet1   adipatinegara          claim       0  -
-  faucet1   anggrekindah           claim       0  -
+  (tidak ada)
 
 CHANNEL (diperiksa 10:19:51)
   wallet: 40 | sukses: 16 | refund: 26 | menunggu: 0 | terkunci: 0
 
 BOT HIDUP
   bot              jumlah  menit
-  monitor               2    457
-  worker               40    457
+  (tidak ada)
 
 HASIL TERAKHIR
-  08:42:49  abimanyukeris          spend   GAGAL
-  08:30:00  abimanyukencana        spend   GAGAL
-  08:28:37  abimanyukesuma         spend   GAGAL
-  08:27:29  abimanyukesuma         spend   GAGAL
-  08:25:55  abimanyukarya          spend   GAGAL
-  07:54:06  abimanyuintan          spend   OK
-  07:44:59  abimanyukarsa          spend   GAGAL
-  07:44:28  abimanyujaya           spend   GAGAL
+  08:42:49  guntaivrhovec          spend   GAGAL
+  08:30:00  pirriyamwinzi          spend   GAGAL
+  08:28:37  wirafedtheokleia       spend   GAGAL
+  08:27:29  wirafedtheokleia       spend   GAGAL
+  08:25:55  jadidaoktovius         spend   GAGAL
+  07:54:06  bontokdoibhilin        spend   OK
+  07:44:59  daniquewaritai         spend   GAGAL
+  07:44:28  ioneliasouthland       spend   GAGAL

@@ -1,0 +1,20 @@
+waktu: 2026-12-18 23:04:42 | hasil: ok | durasi: 327s
+
+lozerelklgsy  ST1 BARU tier=T0 saldo=0 | saldo 0.000 + belum pernah claim -> claim (grant pertama)
+(disusun dari catatan; rekaman CMD belum ada saat wallet ini diproses)
+  R11 journal: lolos belum ada journal (belum pernah spend)
+  R04 kuota wallet: lolos sudah dapat 0.0/100 FLOP (sisa 100.0)
+  R05 kuota IP: lolos IP [ip] sudah 0/3 grant hari ini
+  R06 settle: lolos grant pertama - syarat settle belum berlaku
+  R09 retry: lolos riwayat bersih
+  [CLAIM] 23:10:09 324s
+      | Connecting: wss://testnet.flop.network
+      | Wallet: 5ChRqSvfaA...GQ23mn
+      | Asking the faucet for the agent grant; while it is busy, trying again for 18 minutes (Ctrl+C stops)...
+      | … try 1: the faucet is busy (capacity full); about 17 more minutes...
+      | … try 2: the faucet is busy (capacity full); about 16 more minutes...
+      | … try 3: the faucet is busy (capacity full); about 15 more minutes...
+      | Faucet accepted: 5 FLOP (tx 0x01015568c36ef1ae9300d426d8f60f3112b29108b5ffa60c49f142059a68fab7)
+      | Balance: 5.000000 FLOP (available)
+  > OK 5 FLOP tx 0x01015568c36ef1ae9300d426d8f60f3112b29108b5ffa60c49f142059a68fab7
+saldo: 0 -> 5 FLOP

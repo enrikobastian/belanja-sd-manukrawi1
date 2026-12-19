@@ -1,0 +1,19 @@
+waktu: 2026-12-18 23:10:54 | hasil: gagal | durasi: 133s
+
+ohalloranpiccand  ST1 BARU tier=T0 saldo=0 | saldo 0.000 + belum pernah claim -> claim (grant pertama)
+(disusun dari catatan; rekaman CMD belum ada saat wallet ini diproses)
+  R11 journal: lolos belum ada journal (belum pernah spend)
+  R04 kuota wallet: lolos sudah dapat 0.0/100 FLOP (sisa 100.0)
+  R05 kuota IP: lolos IP [ip] sudah 0/3 grant hari ini
+  R06 settle: lolos grant pertama - syarat settle belum berlaku
+  R09 retry: lolos riwayat bersih
+  [CLAIM] 23:13:08 131s
+      | Connecting: wss://testnet.flop.network
+      | Wallet: 5CMMMGPQt1...ckUv8j
+      | Asking the faucet for the agent grant; while it is busy, trying again for 18 minutes (Ctrl+C stops)...
+      | … try 1: the faucet is busy (capacity full); about 18 more minutes...
+      | … try 2: the faucet is busy (capacity full); about 16 more minutes...
+      | The faucet briefly rate-limited this connection (HTTP 429, too many requests). Run claim once in 60 minutes; the tool sends the same request.
+      | Balance: 0.000000 FLOP (available)
+  > GAGAL RATE LIMIT 429
+saldo: 0 -> 0 FLOP

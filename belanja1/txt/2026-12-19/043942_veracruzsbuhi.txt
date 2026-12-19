@@ -1,0 +1,44 @@
+waktu: 2026-12-19 04:39:42 | hasil: ok | durasi: 611s
+
+[G1:001/1] abimanyubenteng
+    [S1] baca file wallet + password
+    [S2] cek saldo on-chain -> tentukan claim atau spend
+    [S3] cek koneksi / IP (untuk kuota 3 grant)
+[G1:001/1] abimanyubenteng  ST2 PUNYA tier=T0 saldo=5.0 | saldo 5.000 siap dihabiskan (spend)
+    [S4] cek rule: channel lama, fee, jaringan, kuota
+[G1:001/1] abimanyubenteng  SPEND budget=2.5 per=0.6 max=2.5 n=1
+    [S5] SPEND: buka channel -> tanya miner -> tunggu jawaban -> bayar
+  S1 spend | 04:39:43 | menjalankan S1 spend | 0s
+  S1 spend \ 04:39:56 | channel kompute | 12s
+  S1 spend | 04:40:25 | channel kompute | 42s
+  S1 spend | 04:40:55 | channel kompute | 72s
+  S1 spend - 04:41:25 | channel kompute | 102s
+  S1 spend | 04:41:55 | channel kompute | 132s
+  S1 spend / 04:42:25 | channel kompute | 162s
+  S1 spend \ 04:42:55 | channel kompute | 192s
+  S1 spend - 04:43:25 | channel kompute | 222s
+  S1 spend | 04:43:30 | menunggu jeda | 226s
+  S1 spend - 04:43:59 | menunggu jeda | 256s
+  S1 spend / 04:44:29 | menunggu jeda | 286s
+  S1 spend | 04:44:30 | channel kompute | 286s
+  S1 spend | 04:44:59 | channel kompute | 316s
+  S1 spend | 04:45:29 | channel kompute | 346s
+  S1 spend \ 04:45:59 | channel kompute | 376s
+  S1 spend \ 04:46:29 | channel kompute | 406s
+  S1 spend \ 04:46:59 | channel kompute | 436s
+  S1 spend / 04:47:29 | channel kompute | 466s
+  S1 spend / 04:47:59 | channel kompute | 496s
+  S1 spend / 04:48:29 | channel kompute | 526s
+  S1 spend | 04:48:59 | channel kompute | 556s
+  S1 spend | 04:49:11 | settle | 568s
+    [S6] cek ulang channel: dibayar ke miner, kembali ke kita, atau masih terkunci?
+      channel: dibayar=1 dikembalikan=0 menunggu=0 terkunci=0
+  > SPEND OK 0.935 FLOP (568s) | Network fees right now: ~0.8464 FLOP to open a channel (every session), ~1.3562 FLOP more for the refund if a session fails (on to
+    [S7] claim lagi (syarat: settle >= 0.425, kuota masih ada)
+      R04 kuota wallet: lolos sudah dapat 0.0/100 FLOP (sisa 100.0)
+      R05 kuota IP: lolos IP [ip] sudah 2/3 grant hari ini
+      R06 settle: lolos grant pertama - syarat settle belum berlaku
+  S1 claim | 04:49:12 | menjalankan S1 claim | 0s
+  S1 claim - 04:49:23 | meminta hibah | 11s
+  S1 claim | 04:49:53 | DITERIMA faucet | 41s
+  > CLAIM OK 10 FLOP

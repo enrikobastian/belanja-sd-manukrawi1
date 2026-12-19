@@ -1,0 +1,21 @@
+waktu: 2026-12-18 23:02:52 | hasil: skip | durasi: 279s
+
+dagestanoreofe  ST1 BARU tier=T0 saldo=0 | saldo 0.000 + belum pernah claim -> claim (grant pertama)
+(disusun dari catatan; rekaman CMD belum ada saat wallet ini diproses)
+  R11 journal: lolos belum ada journal (belum pernah spend)
+  R04 kuota wallet: lolos sudah dapat 0.0/100 FLOP (sisa 100.0)
+  R05 kuota IP: lolos IP [ip] sudah 0/3 grant hari ini
+  R06 settle: lolos grant pertama - syarat settle belum berlaku
+  R09 retry: lolos riwayat bersih
+  [CLAIM] 23:07:32 277s
+      | Connecting: wss://testnet.flop.network
+      | Wallet: 5DLAMWz1y2...yH4HmM
+      | Asking the faucet for the agent grant; while it is busy, trying again for 18 minutes (Ctrl+C stops)...
+      | … try 1: the faucet is busy (capacity full); about 17 more minutes...
+      | … try 2: the faucet is busy (capacity full); about 16 more minutes...
+      | … try 3: the faucet is busy (capacity full); about 15 more minutes...
+      | … try 4: the faucet is busy (capacity full); about 14 more minutes...
+      | This connection (IP) reached its limit of 3 grants per 24 hours (every wallet on the connection counts). The first slot frees up around 19/12/2026, 00:07; run claim then, or wait with --retry-minutes. The same request is kept.
+      | Balance: 0.000000 FLOP (available)
+  > GAGAL ANTRIAN PENUH (capacity full)
+saldo: 0 -> 0 FLOP

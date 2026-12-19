@@ -1,0 +1,42 @@
+waktu: 2026-12-19 00:19:32 | hasil: ok | durasi: 1092s
+
+kaohsiungjesika  ST2 PUNYA tier=T0 saldo=5 | saldo 5.000 siap dihabiskan (spend)
+(disusun dari catatan; rekaman CMD belum ada saat wallet ini diproses)
+  R11 journal: lolos journal 0 channel beres
+  R02 fee: lolos dipaksa pemilik: fee 92x > 50x - tunda spend (fee kebakar, tanpa voucher)
+  R03 sibuk: lolos data sesi masih tipis (1), lanjut saja
+  R09 retry: lolos riwayat bersih
+  channel sesudah spend: lolos dibayar=1 dikembalikan=0 menunggu=0 terkunci=0
+  R04 kuota wallet: lolos sudah dapat 5.0/100 FLOP (sisa 95.0)
+  R05 kuota IP: lolos IP [ip] sudah 0/3 grant hari ini
+  R06 settle: lolos terlanjur settle 1.685 FLOP (>= 0.425)
+  [SPEND] 00:30:07 634s
+      | Connecting: wss://testnet.flop.network
+      | Wallet: 5DvPda2Qk5...ncL14J
+      | Balance: 5.000000 FLOP (available)
+      | Network fees right now: ~0.7679 FLOP to open a channel (every session), ~1.2304 FLOP more for the refund if a session fails (on top of the payment).
+      | Read 283 miner endpoints from GitHub.
+      | Checking 284 miners (FLOPScan, endpoint, chain capacity); this can take 1–2 minutes...
+      | [1] flop.leccaventures.com · qwen/qwen3-14b · paying 1.9825 FLOP
+      | Prompt: How does a solar panel make electricity? Explain briefly.
+      | … 1 min; channel: waiting for the miner's acknowledgement (block 1592780)
+      | … 2 min; channel: waiting for the miner's acknowledgement (block 1592822)
+      | … 3 min; channel: open (block 1592860)
+      | … 4 min; channel: open (block 1592899)
+      | … 5 min; channel: open (block 1592937)
+      | [1] Done ✓ payment settled (1.6851 FLOP to the miner). Channel 0x2199ed4e7715a49a1723a885e11ec5c4c0d0146c83bbe1bebe9382a3e79812cf
+      | Reply: ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ? ?
+      | Summary: 1 sessions done, 0 failed. Spent: 1.9825 FLOP. Network fees: ~0.7332 FLOP. Balance: 5.0000 → 2.2842 FLOP.
+  > OK 1.6851 FLOP
+  [CLAIM] 00:37:44 456s
+      | Connecting: wss://testnet.flop.network
+      | Wallet: 5DvPda2Qk5...ncL14J
+      | Asking the faucet for the agent grant; while it is busy, trying again for 18 minutes (Ctrl+C stops)...
+      | … try 1: the faucet is busy (capacity full); about 17 more minutes...
+      | … try 3: the faucet is busy (capacity full); about 15 more minutes...
+      | … try 5: the faucet is busy (capacity full); about 14 more minutes...
+      | … try 7: the faucet is busy (capacity full); about 12 more minutes...
+      | Faucet accepted: 10 FLOP (tx 0xeed9bb08b57fbd73a4c2f7d3136de456fbebe749d4cdf992c9ac9f4fb9534e8c)
+      | Balance: 12.284220 FLOP (available)
+  > OK 10 FLOP tx 0xeed9bb08b57fbd73a4c2f7d3136de456fbebe749d4cdf992c9ac9f4fb9534e8c
+saldo: 5 -> 12.2842 FLOP
