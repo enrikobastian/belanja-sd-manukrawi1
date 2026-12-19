@@ -1,10 +1,27 @@
-FAUCET2 | update 2026-12-19 17:57:41
-total wallet: 1000 | klaim OK: 208 | gagal: 297 | FLOP masuk: 1040.00 | hari ini: 0 OK
+FAUCET2 | update 2026-12-19 18:05:57
+total wallet: 1000 | klaim OK: 208 | gagal: 314 | FLOP masuk: 1040.00 | hari ini: 0 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet2
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 18:05  bantengkencana          [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 256s
+  12-19 18:04  bangaunagari            [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 580s
+  12-19 18:04  beowira                 [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-19 18:03  bakaunagari             [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 300s
+  12-19 18:03  bussardkraus            [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 301s
+  12-19 18:03  bentley46apple          [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 709s
+  12-19 18:03  beosurya                [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 315s
+  12-19 18:02  bakauperwira            [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 379s
+  12-19 18:01  bangaumegah             [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 865s
+  12-19 18:01  bromowira               [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 616s
+  12-19 17:59  buayapersada            [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 321s
+  12-19 17:58  beaconthornton          [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 262s
+  12-19 17:58  badakprima              [GAGAL]  maks percobaan  | 184s
+  12-19 17:58  bonjolperwira           [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 189s
+  12-19 17:58  bharataabadi            [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 209s
+  12-19 17:57  beckerhannah            [GAGAL]  … try 14: the faucet is busy (capacity full); about 4 more minutes...  | 943s
+  12-19 17:57  badakperwira            [GAGAL]  … try 4: the faucet is busy (capacity full); about 15 more minutes...  | 483s
   12-19 17:57  biawakunggul            [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 187s
   12-19 17:57  bromomakmur             [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 182s
   12-19 17:56  bussardkoch             [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 520s
