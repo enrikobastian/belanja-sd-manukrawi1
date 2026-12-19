@@ -1,8 +1,120 @@
-FAUCET1 | update 2026-12-19 17:33:19
+FAUCET1 | update 2026-12-19 17:37:34
 total wallet: 1000 | siap belanja (>=3 FLOP): 980 | total FLOP: 5038.30
 sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
 
 === CLAIM TERAKHIR (30 terbaru + 3 terbaru tiap folder) ====
+
+12-19 17:37  abimanyuberjaya  [GAGAL]
+  wallet : 5ERAjzBu1M...P848uW
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 2: the faucet is busy (capacity full); about 16 more m | 388s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
+
+12-19 17:37  abimanyugemilang  [GAGAL]
+  wallet : 5G5Xw3Dng1...s4W1FG
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : Asking the faucet for the agent grant; while it is busy, try | 77s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
+
+12-19 17:37  akasiaberwibawa  [GAGAL]
+  wallet : 5DRix1dTyM...ngQeBV
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 28s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 17:36  arjunazamrud  [GAGAL]
+  wallet : 5GsLV5F6up...DCVSNg
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 59s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 17:36  angkasaintan  [GAGAL]
+  wallet : 5Dt3KHL8sZ...EdnPhA
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 94s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 17:36  angkasasurya  [GAGAL]
+  wallet : 5HVuSht1Jf...g2GPFZ
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 96s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 17:36  biawakmakmur  [GAGAL]
+  wallet : 5ELpmmTL7A...sbCGhQ
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : maks percobaan | 1125s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 17:35  abigail24challenger  [GAGAL]
+  wallet : 5GgQwLh7xe...ia4Dh7
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 10: the faucet is busy (capacity full); about 8 more m | 680s
+  saldo  : 2.82 FLOP (sekarang, dari chain)
+
+12-19 17:35  bimanusa  [GAGAL]
+  wallet : 5EZfGUkz4P...yb1zAX
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 257s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 17:35  adipatinegara  [GAGAL]
+  wallet : 5CaX9jHxCS...3Fwm1w
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 138s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 17:35  alapberjaya  [GAGAL]
+  wallet : 5D7F6akoje...cvB7UD
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 188s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 17:34  bahariteguh  [GAGAL]
+  wallet : 5Fh5EGjHua...MW28Cm
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 7: the faucet is busy (capacity full); about 11 more m | 510s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 17:34  buayagemilang  [GAGAL]
+  wallet : 5EZ8tDEb3m...JVn5cE
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : maks percobaan | 161s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 17:33  bimamahkota  [GAGAL]
+  wallet : 5GPQtMu6RW...WciVMX
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 10: the faucet is busy (capacity full); about 9 more m | 666s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 17:33  abimanyukencana  [GAGAL]
+  wallet : 5HeCeWei4Q...9QT6Fn
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 16: the faucet is busy (capacity full); about 2 more m | 1078s
+  saldo  : 2.81 FLOP (sekarang, dari chain)
+
+12-19 17:33  anggrekindah  [GAGAL]
+  wallet : 5DZWdsuaoE...FAQYmJ
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 173s
+  saldo  : 0 FLOP (sekarang, dari chain)
 
 12-19 17:33  abimanyugemilang  [GAGAL]
   wallet : 5G5Xw3Dng1...s4W1FG
@@ -101,120 +213,6 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
   jenis  : grant faucet
   hasil  : maks percobaan | 33s
   saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 17:30  angkasasurya  [GAGAL]
-  wallet : 5HVuSht1Jf...g2GPFZ
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 35s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 17:29  abimanyuintan  [SUKSES]
-  wallet : 5G7L9Uwv6n...j1JDtd
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : +10 FLOP | 376s
-  saldo  : 13.56 FLOP (sekarang, dari chain)
-  tx     : 0x48f62113c2fb9bcffb6d2e119226d36cb19da1577b02390990bf426ca138343d
-  bukti  : https://testnet.flopscan.io/transactions/0x48f62113c2fb9bcffb6d2e119226d36cb19da1577b02390990bf426ca138343d
-
-12-19 17:29  abimanyukarya  [GAGAL]
-  wallet : 5EyMAM4Fik...tARDUF
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 142s
-  saldo  : 2.8 FLOP (sekarang, dari chain)
-
-12-19 17:29  arjunazamrud  [GAGAL]
-  wallet : 5GsLV5F6up...DCVSNg
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 34s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 17:29  beoberdaya  [GAGAL]
-  wallet : 5FP4nBzqWZ...v341m1
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 216s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 17:29  alapberjaya  [GAGAL]
-  wallet : 5D7F6akoje...cvB7UD
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 41s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 17:28  abimanyukeris  [GAGAL]
-  wallet : 5FhzG7aJtA...CZbNni
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : … try 14: the faucet is busy (capacity full); about 4 more m | 972s
-  saldo  : 2.81 FLOP (sekarang, dari chain)
-
-12-19 17:28  adipatinegara  [GAGAL]
-  wallet : 5CaX9jHxCS...3Fwm1w
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 27s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 17:28  bangautangguh  [GAGAL]
-  wallet : 5ED3E5BmzQ...U2PDax
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 6: the faucet is busy (capacity full); about 12 more m | 561s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 17:28  bharatamakmur  [GAGAL]
-  wallet : 5E5LXhQTPM...LVtkNX
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 15: the faucet is busy (capacity full); about 4 more m | 952s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 17:28  bentalabestari  [GAGAL]
-  wallet : 5FZZtzg3Uw...BSRm3a
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 128s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 17:27  abigail22dallas  [GAGAL]
-  wallet : 5GK7Y5zFsq...FrEVpv
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : … try 8: the faucet is busy (capacity full); about 10 more m | 599s
-  saldo  : 2.8 FLOP (sekarang, dari chain)
-
-12-19 17:27  angkasasurya  [GAGAL]
-  wallet : 5HVuSht1Jf...g2GPFZ
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 30s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 17:27  arjunazamrud  [GAGAL]
-  wallet : 5GsLV5F6up...DCVSNg
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : maks percobaan | 72s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
-12-19 17:27  badakkusuma  [GAGAL]
-  wallet : 5HnECQQ6Z8...9xjx51
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 5: the faucet is busy (capacity full); about 14 more m | 364s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-19 17:27  abadieko  [GAGAL]
-  wallet : 5CuzmE5VK1...L3Vqf2
-  folder : faucet1
-  jenis  : grant faucet
-  hasil  : … try 1: the faucet is busy (capacity full); about 17 more m | 132s
-  saldo  : 2.83 FLOP (sekarang, dari chain)
 
 12-18 12:54  gretamunchen  [SUKSES]
   wallet : 5CfuBEx4w9...dKc2An
