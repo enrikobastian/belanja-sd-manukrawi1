@@ -1,10 +1,19 @@
-FAUCET1 | update 2026-12-19 18:42:52
-total wallet: 1000 | klaim OK: 245 | gagal: 467 | FLOP masuk: 1250.00 | hari ini: 6 OK
+FAUCET1 | update 2026-12-19 18:46:10
+total wallet: 1000 | klaim OK: 245 | gagal: 476 | FLOP masuk: 1250.00 | hari ini: 6 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet1
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 18:46  federacijaorlena        [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 147s
+  12-19 18:45  ahaljovanovic           [GAGAL]  maks percobaan  | 53s
+  12-19 18:45  guntaivrhovec           [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 403s
+  12-19 18:45  anubhbnarkis            [GAGAL]  maks percobaan  | 99s
+  12-19 18:45  fuzaylovmubarak         [GAGAL]  maks percobaan  | 99s
+  12-19 18:44  nyankoleheryanto        [GAGAL]  … try 5: the faucet is busy (capacity full); about 13 more minutes...  | 474s
+  12-19 18:44  fgnycetnaa              [GAGAL]  maks percobaan  | 80s
+  12-19 18:44  deividassankuru         [GAGAL]  … try 6: the faucet is busy (capacity full); about 12 more minutes...  | 565s
+  12-19 18:42  daniquewaritai          [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 519s
   12-19 18:42  pamonasubrmnnym         [GAGAL]  maks percobaan  | 39s
   12-19 18:42  barkahsalumets          [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 306s
   12-19 18:41  mhmdmynnodanga          [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 54s
