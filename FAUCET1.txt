@@ -1,8 +1,43 @@
-FAUCET1 | update 2026-12-19 10:52:44
+FAUCET1 | update 2026-12-19 10:57:36
 total wallet: 1000 | siap belanja (>=3 FLOP): 980 | total FLOP: 4988.30
 sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
 
 === CLAIM TERAKHIR (30 terbaru + 3 terbaru tiap folder) ====
+
+12-19 10:57  bimadelima  [GAGAL]
+  wallet : 5DMK2eBivZ...MXC14U
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : Asking the faucet for the agent grant; while it is busy, try | 264s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 10:57  bimasentosa  [GAGAL]
+  wallet : 5Co5zfJhia...cF5pHU
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : Asking the faucet for the agent grant; while it is busy, try | 257s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 10:56  brandon10bronco  [GAGAL]
+  wallet : 5GJmm24tsc...UBmrsS
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : Asking the faucet for the agent grant; while it is busy, try | 260s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 10:56  anoaberdikari  [GAGAL]
+  wallet : 5EpsmXXXPa...tcidDm
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 236s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 10:56  baharimulia  [GAGAL]
+  wallet : 5HHUqvVxX2...5v7WYM
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : maks percobaan | 228s
+  saldo  : 5 FLOP (sekarang, dari chain)
 
 12-19 04:49  abimanyubenteng  [SUKSES]
   wallet : 5FPA1NnqL7...N7BMQm
@@ -215,49 +250,6 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
   hasil  : BELUM CAIR - lihat respon | 6s
   saldo  : 0 FLOP (sekarang, dari chain)
 
-12-18 23:15  adipatimahkota  [SUKSES]
-  wallet : 5F7PgtydDR...ofHuBd
-  folder : faucet1
-  jenis  : claim
-  hasil  : +5 FLOP | 881s
-  saldo  : 3.06 FLOP (sekarang, dari chain)
-  tx     : 0x95a3c7e5119b49c6ac4b702df189652a13ec9c9d656504f76e904059c357fa9d
-  bukti  : https://testnet.flopscan.io/transactions/0x95a3c7e5119b49c6ac4b702df189652a13ec9c9d656504f76e904059c357fa9d
-
-12-18 23:15  agungbrio  [SUKSES]
-  wallet : 5DAmBSLWdU...qNawL5
-  folder : faucet1
-  jenis  : claim
-  hasil  : +5 FLOP | 338s
-  saldo  : 5 FLOP (sekarang, dari chain)
-  tx     : 0x1a4c26e7289d9b4cee374e2eb9d5223a7262cc71e97e532d523cfcc614b3c4b1
-  bukti  : https://testnet.flopscan.io/transactions/0x1a4c26e7289d9b4cee374e2eb9d5223a7262cc71e97e532d523cfcc614b3c4b1
-
-12-18 23:15  abigail46viper  [SUKSES]
-  wallet : 5GomijJHa2...rFApdd
-  folder : faucet1
-  jenis  : claim
-  hasil  : +5 FLOP | 267s
-  saldo  : 3.47 FLOP (sekarang, dari chain)
-  tx     : 0x1a4c26e7289d9b4cee374e2eb9d5223a7262cc71e97e532d523cfcc614b3c4b1
-  bukti  : https://testnet.flopscan.io/transactions/0x1a4c26e7289d9b4cee374e2eb9d5223a7262cc71e97e532d523cfcc614b3c4b1
-
-12-18 23:14  apexmorrison  [SUKSES]
-  wallet : 5Ginis7HtU...x3bP8V
-  folder : faucet1
-  jenis  : claim
-  hasil  : +5 FLOP | 216s
-  saldo  : 5 FLOP (sekarang, dari chain)
-  tx     : 0x67fe6efb859b625b95b0d81f68945762a07ecffe86afd68d004dea1a5259d4c0
-  bukti  : https://testnet.flopscan.io/transactions/0x67fe6efb859b625b95b0d81f68945762a07ecffe86afd68d004dea1a5259d4c0
-
-12-18 23:13  angkasaintan  [GAGAL]
-  wallet : 5Dt3KHL8sZ...EdnPhA
-  folder : faucet1
-  jenis  : claim
-  hasil  : BELUM CAIR - lihat respon | 6s
-  saldo  : 0 FLOP (sekarang, dari chain)
-
 12-18 12:54  gretamunchen  [SUKSES]
   wallet : 5CfuBEx4w9...dKc2An
   folder : faucet4
@@ -302,29 +294,6 @@ sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
   folder : faucet4
   jenis  : grant faucet
   hasil  : … try 2: the faucet is busy (capacity full); about 28 more m | 647s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-18 12:33  bussardrichter  [GAGAL]
-  wallet : 5CdknWLbQT...YsyMqw
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 5: the faucet is busy (capacity full); about 25 more m | 1052s
-  saldo  : 5 FLOP (sekarang, dari chain)
-
-12-18 12:23  bonjolpedang  [SUKSES]
-  wallet : 5HmPxuTbgM...rUZ9La
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : +5 FLOP | 1239s
-  saldo  : 5 FLOP (sekarang, dari chain)
-  tx     : 0x78671ce196ee907a5ef758428a77845fa488aead707ea2b86f6832355831428d
-  bukti  : https://testnet.flopscan.io/transactions/0x78671ce196ee907a5ef758428a77845fa488aead707ea2b86f6832355831428d
-
-12-18 12:14  blitzwolf  [GAGAL]
-  wallet : 5Eb6obFbdv...eH3eaC
-  folder : faucet2
-  jenis  : grant faucet
-  hasil  : … try 7: the faucet is busy (capacity full); about 23 more m | 1262s
   saldo  : 5 FLOP (sekarang, dari chain)
 
 === STOK MODAL (saldo >= 3 FLOP) ====
