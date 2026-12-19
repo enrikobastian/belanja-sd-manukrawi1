@@ -1,5 +1,5 @@
-BELANJA1 | update 2026-12-19 07:44:35
-hari ini: sukses 14 | gagal 17 | belum diverifikasi 0 | ke miner 8.84 | grant 60.00 | fee hangus ±30.83
+BELANJA1 | update 2026-12-19 07:45:12
+hari ini: sukses 14 | gagal 19 | belum diverifikasi 0 | ke miner 8.84 | grant 60.00 | fee hangus ±33.88
 claim tanpa spend hari ini: 0
 SUKSES = FLOPScan menyatakan PAID
 
@@ -20,7 +20,9 @@ abimanyucipta            5.00      0   3.55    -1.45    1/0    BONCOS
 abimanyucemerlang        5.00      0   3.55    -1.45    1/0    BONCOS
 abimanyudharma           5.00      0   3.55    -1.45    1/0    BONCOS
 abimanyubuana            5.00      0   3.48    -1.52    0/1    BONCOS
+abimanyujaya             5.00      0   3.48    -1.52    0/1    BONCOS
 abigail46viper           5.00      0   3.47    -1.53    0/1    BONCOS
+abimanyukarsa            5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyuberwibawa        5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyubermartabat      5.00      0   3.47    -1.53    0/1    BONCOS
 abimanyuberdaulat        5.00      0   3.47    -1.53    0/1    BONCOS
@@ -36,9 +38,29 @@ abadieko                 5.00      0   2.83    -2.17    0/1    BONCOS
 abigail24challenger      5.00      0   2.82    -2.18    0/1    BONCOS
 abigail22dallas          5.00      0   2.80    -2.20    0/1    BONCOS
 abimanyudigdaya          5.00      0   2.80    -2.20    0/1    BONCOS
-total selisih akun yang sudah selesai: +44.36 FLOP
+total selisih akun yang sudah selesai: +41.31 FLOP
 
 --- 2026-12-19 ----------------------------------------
+
+#34  07:25  abimanyujaya  [GAGAL]
+  wallet : 5Gm17dNUNv...34fkiL
+  miner  : miner09.95-216-35-23.sslip.io
+  model  : qwen/qwen3-14b
+  spend  : bayar 1.00 | fee hangus ±1.52 | 1151s
+  saldo  : 5.00 -> 3.48
+  channel: belum terbaca / -
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x99daced735bffeb1b49f86c74ee627d5c6ac07bffa524077b1a41fd7e849971d
+  sebab  : SESI DI-REFUND - jaringan tidak bayar
+
+#33  07:25  abimanyukarsa  [GAGAL]
+  wallet : 5E2kZnLX35...VBXjSM
+  miner  : miner09.95-216-35-23.sslip.io
+  model  : qwen/qwen3-14b
+  spend  : bayar 1.00 | fee hangus ±1.53 | 1181s
+  saldo  : 5.00 -> 3.47
+  channel: belum terbaca / -
+  bukti  : https://testnet.flopscan.io/api/compute-channels/0x2205831666436b9d39a9dbce797a49df9ad8ba2ef506660aec237afe2e233406
+  sebab  : SESI DI-REFUND - jaringan tidak bayar
 
 #32  06:58  abimanyugemilang  [GAGAL]
   wallet : 5G5Xw3Dng1...s4W1FG
