@@ -1,10 +1,25 @@
-FAUCET2 | update 2026-12-19 18:18:10
-total wallet: 1000 | klaim OK: 208 | gagal: 340 | FLOP masuk: 1040.00 | hari ini: 0 OK
+FAUCET2 | update 2026-12-19 18:21:46
+total wallet: 1000 | klaim OK: 208 | gagal: 355 | FLOP masuk: 1040.00 | hari ini: 0 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet2
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 18:21  badakkencanasejahtera   [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 175s
+  12-19 18:20  benjamin18tampines      [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 397s
+  12-19 18:20  biawakgemilang          [GAGAL]  HTTP 403 / Cloudflare in front of the faucet blocked this connection (  | 1105s
+  12-19 18:20  beaconsterling          [GAGAL]  … try 4: the faucet is busy (capacity full); about 15 more minutes...  | 335s
+  12-19 18:20  brooklynolivia          [GAGAL]  HTTP 503 / The faucet's answer is unclear (indexer_unavailable, Faucet  | 988s
+  12-19 18:20  biawakmandiri           [GAGAL]  maks percobaan  | 82s
+  12-19 18:20  beopraja                [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
+  12-19 18:19  bromomegah              [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 86s
+  12-19 18:19  blitzneumann            [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 328s
+  12-19 18:18  bangausentana           [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 341s
+  12-19 18:18  bentalacemerlang        [GAGAL]  … try 6: the faucet is busy (capacity full); about 12 more minutes...  | 470s
+  12-19 18:18  beosurya                [GAGAL]  … try 4: the faucet is busy (capacity full); about 14 more minutes...  | 350s
+  12-19 18:18  blitzrichter            [GAGAL]  … try 3: the faucet is busy (capacity full); about 16 more minutes...  | 324s
+  12-19 18:18  beomerdeka              [GAGAL]  … try 6: the faucet is busy (capacity full); about 12 more minutes...  | 450s
+  12-19 18:18  botschaftervogel        [GAGAL]  … try 10: the faucet is busy (capacity full); about 8 more minutes...  | 862s
   12-19 18:17  benjaminadler95         [GAGAL]  … try 1: the faucet is busy (capacity full); about 17 more minutes...  | 210s
   12-19 18:16  badakkencanaperisai     [GAGAL]  Asking the faucet for the agent grant; while it is busy, trying again   | 89s
   12-19 18:16  biawaknegara            [GAGAL]  tidak ada jawaban (akan retry)  | 1141s
