@@ -1,16 +1,44 @@
-STATUS | update 2026-12-19 18:31:51 | dikirim tiap 2 menit
+STATUS | update 2026-12-19 18:35:36 | dikirim tiap 2 menit
 Kalau jam di atas lebih tua dari 10 menit, pengirim status mati.
 
-SEDANG DIKERJAKAN: 0 akun
+SEDANG DIKERJAKAN: 28 akun
   folder    wallet                 aksi    menit  channel
-  (tidak ada)
+  faucet2   fraccipalu             claim       2  -
+  faucet2   degenanzamudio         claim       2  -
+  faucet2   thimphuhukumdar        claim       2  -
+  faucet2   rnyjitlikum            claim       2  -
+  faucet2   udmurttsiakos          claim       2  -
+  faucet2   kupkovasenkova         claim       2  -
+  faucet2   nyokongudvards         claim       2  -
+  faucet2   subaahubumbita         claim       2  -
+  faucet2   jeanniebenedita        claim       2  -
+  faucet2   magutshwatosoune       claim       2  -
+  faucet2   gianglittleton         claim       2  -
+  faucet2   nixontudor             claim       2  -
+  faucet2   tugimancassiano        claim       2  -
+  faucet2   ansermaindrjit         claim       2  -
+  faucet2   fiannaigharnthor       claim       2  -
+  faucet2   ebughudhrmdaas         claim       2  -
+  faucet2   kurdishborahan         claim       2  -
+  faucet2   margaryanpatuakhali    claim       2  -
+  faucet2   pausinisekani          claim       2  -
+  faucet2   dimashqsaelaugs        claim       1  -
+  faucet1   daniquewaritai         claim       1  -
+  faucet1   fgnycetnaa             claim       1  -
+  faucet1   nphntanguita           claim       1  -
+  faucet1   deividassankuru        claim       1  -
+  faucet1   wellensboikin          claim       1  -
+  faucet1   shrqybrantley          claim       0  -
+  faucet1   pamonasubrmnnym        claim       0  -
+  faucet1   bhainingivalds         claim       0  -
 
 CHANNEL (diperiksa 10:19:51)
   wallet: 40 | sukses: 16 | refund: 26 | menunggu: 0 | terkunci: 0
 
 BOT HIDUP
   bot              jumlah  menit
-  (tidak ada)
+  monitor               2      2
+  worker               40      2
 
 HASIL TERAKHIR
   08:42:49  guntaivrhovec          spend   GAGAL
