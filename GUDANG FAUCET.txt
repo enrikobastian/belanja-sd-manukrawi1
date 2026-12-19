@@ -1,11 +1,11 @@
-GUDANG FAUCET | update 2026-12-19 17:48:04
-11 folder | 11000 wallet | klaim OK: 988 | gagal: 894 | FLOP masuk: 4965
+GUDANG FAUCET | update 2026-12-19 17:53:08
+11 folder | 11000 wallet | klaim OK: 988 | gagal: 912 | FLOP masuk: 4965
 satu tautan untuk semua folder; rincian ada di file masing-masing folder
 
 === RINGKAS PER FOLDER ===
 folder      wallet      OK   gagal    FLOP  tautan
-faucet1       1000     226     361    1155  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet1/FAUCET1.txt
-faucet2       1000     208     274    1040  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet2/FAUCET2.txt
+faucet1       1000     226     366    1155  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet1/FAUCET1.txt
+faucet2       1000     208     287    1040  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet2/FAUCET2.txt
 faucet3       1000      90      44     450  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet3/FAUCET3.txt
 faucet4       1000     101      58     505  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet4/FAUCET4.txt
 faucet5       1000      69      43     345  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet5/FAUCET5.txt
@@ -17,6 +17,24 @@ faucet10      1000       0       0       0  https://github.com/enrikobastian/bel
 faucet11      1000     243      69    1215  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/faucet11/FAUCET11.txt
 
 === KLAIM TERAKHIR (40 terbaru, semua folder) ===
+  12-19 17:52  bharatajaya             [GAGAL]  … try 10: the faucet is busy (capacity full);   | sumber: faucet2
+  12-19 17:52  angkasasurya            [GAGAL]  maks percobaan  | sumber: faucet1
+  12-19 17:52  bimadharma              [GAGAL]  … try 7: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 17:52  bantengkesuma           [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 17:52  baritosari              [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet2
+  12-19 17:52  buayacipta              [GAGAL]  … try 10: the faucet is busy (capacity full);   | sumber: faucet2
+  12-19 17:51  arjunazamrud            [GAGAL]  maks percobaan  | sumber: faucet1
+  12-19 17:51  bantengdharma           [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 17:51  angkasaintan            [GAGAL]  maks percobaan  | sumber: faucet1
+  12-19 17:50  bentalamustika          [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet2
+  12-19 17:50  cakrawalasentosa        [GAGAL]  … try 10: the faucet is busy (capacity full);   | sumber: faucet2
+  12-19 17:50  abimanyukarsa           [GAGAL]  … try 10: the faucet is busy (capacity full);   | sumber: faucet1
+  12-19 17:49  bangausejati            [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 17:49  abigail24challenger     [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet1
+  12-19 17:49  beoratna                [GAGAL]  … try 15: the faucet is busy (capacity full);   | sumber: faucet2
+  12-19 17:48  cakrawalasentana        [GAGAL]  … try 7: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 17:48  bromosentosa            [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet2
+  12-19 17:48  badakperdana            [GAGAL]  … try 3: the faucet is busy (capacity full); a  | sumber: faucet2
   12-19 17:47  benaudi                 [GAGAL]  … try 10: the faucet is busy (capacity full);   | sumber: faucet2
   12-19 17:47  abimanyuberdaya         [GAGAL]  … try 6: the faucet is busy (capacity full); a  | sumber: faucet1
   12-19 17:47  bentalapersada          [GAGAL]  … try 5: the faucet is busy (capacity full); a  | sumber: faucet2
@@ -39,21 +57,3 @@ faucet11      1000     243      69    1215  https://github.com/enrikobastian/bel
   12-19 17:44  beschuetzerfischer      [GAGAL]  … try 1: the faucet is busy (capacity full); a  | sumber: faucet2
   12-19 17:44  biawakintan             [GAGAL]  … try 7: the faucet is busy (capacity full); a  | sumber: faucet2
   12-19 17:44  budisaputra             [GAGAL]  … try 2: the faucet is busy (capacity full); a  | sumber: faucet2
-  12-19 17:44  anggrekindah            [GAGAL]  maks percobaan  | sumber: faucet1
-  12-19 17:44  angkasasurya            [GAGAL]  maks percobaan  | sumber: faucet1
-  12-19 17:43  bakauperkasa            [GAGAL]  … try 8: the faucet is busy (capacity full); a  | sumber: faucet2
-  12-19 17:43  bentalaratna            [GAGAL]  The faucet's answer is unclear (Faucet request  | sumber: faucet2
-  12-19 17:42  adipatimahkota          [GAGAL]  … try 6: the faucet is busy (capacity full); a  | sumber: faucet1
-  12-19 17:42  bentalamegah            [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet2
-  12-19 17:42  abigail24challenger     [GAGAL]  … try 4: the faucet is busy (capacity full); a  | sumber: faucet1
-  12-19 17:42  abadieko                [GAGAL]  Asking the faucet for the agent grant; while i  | sumber: faucet1
-  12-19 17:42  bantengindah            [GAGAL]  The faucet's answer is unclear (Faucet request  | sumber: faucet2
-  12-19 17:42  abimanyuberdaulat       [GAGAL]  … try 7: the faucet is busy (capacity full); a  | sumber: faucet1
-  12-19 17:42  badakkesuma             [GAGAL]  maks percobaan  | sumber: faucet2
-  12-19 17:42  buyapembina             [GAGAL]  … try 6: the faucet is busy (capacity full); a  | sumber: faucet2
-  12-19 17:42  adipatinegara           [GAGAL]  maks percobaan  | sumber: faucet1
-  12-19 17:42  abimanyuberwibawa       [GAGAL]  … try 4: the faucet is busy (capacity full); a  | sumber: faucet1
-  12-19 17:42  beaconbriggs            [GAGAL]  The faucet's answer is unclear (Faucet request  | sumber: faucet2
-  12-19 17:41  alapberjaya             [GAGAL]  maks percobaan  | sumber: faucet1
-  12-19 17:41  arjunazamrud            [GAGAL]  maks percobaan  | sumber: faucet1
-  12-19 17:41  adipatinegara           [GAGAL]  maks percobaan  | sumber: faucet1
