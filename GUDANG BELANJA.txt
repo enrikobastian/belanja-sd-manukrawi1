@@ -1,20 +1,20 @@
-GUDANG BELANJA | update 2026-12-19 17:18:02
-1 folder berisi data | 1000 wallet | 106 aksi tercatat | 65 sukses
+GUDANG BELANJA | update 2026-12-19 17:22:00
+11 folder berisi data | 11000 wallet | 106 aksi tercatat | 65 sukses
 satu tautan untuk semua folder; rincian ada di file masing-masing folder
 
 === RINGKAS PER FOLDER ===
 folder      wallet    aksi  sukses  tautan
 belanja1      1000     106      65  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja1/BELANJA1.txt
-belanja2         -       0       0  belum ada data
-belanja3         -       0       0  belum ada data
-belanja4         -       0       0  belum ada data
-belanja5         -       0       0  belum ada data
-belanja6         -       0       0  belum ada data
-belanja7         -       0       0  belum ada data
-belanja8         -       0       0  belum ada data
-belanja9         -       0       0  belum ada data
-belanja10        -       0       0  belum ada data
-belanja11        -       0       0  belum ada data
+belanja2      1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja2/BELANJA2.txt
+belanja3      1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja3/BELANJA3.txt
+belanja4      1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja4/BELANJA4.txt
+belanja5      1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja5/BELANJA5.txt
+belanja6      1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja6/BELANJA6.txt
+belanja7      1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja7/BELANJA7.txt
+belanja8      1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja8/BELANJA8.txt
+belanja9      1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja9/BELANJA9.txt
+belanja10     1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja10/BELANJA10.txt
+belanja11     1000       0       0  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja11/BELANJA11.txt
 
 === KARTU TERAKHIR (15, dengan sumber folder) ===
   12-19 08:42  abimanyukeris           [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
