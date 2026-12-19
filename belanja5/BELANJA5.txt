@@ -1,0 +1,3 @@
+BELANJA5 | update 2026-12-19 16:30:34
+belum ada data: folder belanja5 belum punya database
+(file ini disiapkan otomatis; terisi sendiri begitu ada isinya)

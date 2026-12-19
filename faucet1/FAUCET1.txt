@@ -1,0 +1,1255 @@
+FAUCET1 | update 2026-12-19 16:31:12
+total wallet: 1000 | siap belanja (>=3 FLOP): 980 | total FLOP: 5028.30
+sumber: faucet resmi FLOP lewat @flop-labs/sdk (faucet1-4)
+
+=== CLAIM TERAKHIR (30 terbaru + 3 terbaru tiap folder) ====
+
+12-19 16:30  abimanyuberdaulat  [GAGAL]
+  wallet : 5FjtH33uQd...MhBLbi
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 1142s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
+
+12-19 16:29  abimanyukencana  [GAGAL]
+  wallet : 5HeCeWei4Q...9QT6Fn
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 2: the faucet is busy (capacity full); about 16 more m | 433s
+  saldo  : 2.81 FLOP (sekarang, dari chain)
+
+12-19 16:29  buayajaya  [GAGAL]
+  wallet : 5DqdbLoYfC...wdAAPN
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : maks percobaan | 276s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 16:28  bantengwijaya  [GAGAL]
+  wallet : 5CJwSYcWfp...kJYvR3
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 10: the faucet is busy (capacity full); about 8 more m | 985s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:27  beoagung  [GAGAL]
+  wallet : 5F4g34PMu1...7YAvYf
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 7: the faucet is busy (capacity full); about 11 more m | 697s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:26  bonjolagung  [GAGAL]
+  wallet : 5GYuig2SJi...BKBc2F
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 2: the faucet is busy (capacity full); about 16 more m | 426s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:26  bentalamantap  [GAGAL]
+  wallet : 5FPFtFnStV...nBGMFh
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 2: the faucet is busy (capacity full); about 16 more m | 406s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:25  benjaminopel23  [GAGAL]
+  wallet : 5EHeYqo557...XjHS3d
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 1143s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:25  cakrawalaluhur  [GAGAL]
+  wallet : 5CXCqsrLoo...h7BC7v
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 1141s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:25  bangauwijaya  [GAGAL]
+  wallet : 5DyvbL3Yco...GvYuom
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : tidak ada jawaban (akan retry) | 1142s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:25  abimanyukeris  [GAGAL]
+  wallet : 5FhzG7aJtA...CZbNni
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 13: the faucet is busy (capacity full); about 6 more m | 1062s
+  saldo  : 2.81 FLOP (sekarang, dari chain)
+
+12-19 16:25  abimanyubertuah  [GAGAL]
+  wallet : 5GYUpMBPSs...M8sVAp
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 1: the faucet is busy (capacity full); about 18 more m | 304s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
+
+12-19 16:25  abimanyuberdaya  [GAGAL]
+  wallet : 5CSL5zLw7n...bcaX88
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : Asking the faucet for the agent grant; while it is busy, try | 266s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
+
+12-19 16:24  abimanyubermartabat  [GAGAL]
+  wallet : 5GNkgXqB9e...Hha5Tv
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 8: the faucet is busy (capacity full); about 11 more m | 795s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
+
+12-19 16:24  cakrawalajaya  [GAGAL]
+  wallet : 5FHAuS5gna...5x1pYm
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : Asking the faucet for the agent grant; while it is busy, try | 267s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:23  blitzvogel  [GAGAL]
+  wallet : 5GHhRkFJBr...vpkWta
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 3: the faucet is busy (capacity full); about 15 more m | 453s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:23  abigail24challenger  [GAGAL]
+  wallet : 5GgQwLh7xe...ia4Dh7
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : Asking the faucet for the agent grant; while it is busy, try | 235s
+  saldo  : 2.82 FLOP (sekarang, dari chain)
+
+12-19 16:23  bentalanegara  [GAGAL]
+  wallet : 5HbfevLSfS...SNqkmd
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : The faucet's answer is unclear (Faucet request outcome unkno | 1016s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:23  angkasasurya  [GAGAL]
+  wallet : 5HVuSht1Jf...g2GPFZ
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 204s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 16:23  abadieko  [GAGAL]
+  wallet : 5CuzmE5VK1...L3Vqf2
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 10: the faucet is busy (capacity full); about 8 more m | 953s
+  saldo  : 2.83 FLOP (sekarang, dari chain)
+
+12-19 16:23  abimanyuberwibawa  [GAGAL]
+  wallet : 5GGgdWYtUU...TqbT8U
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 6: the faucet is busy (capacity full); about 13 more m | 690s
+  saldo  : 3.47 FLOP (sekarang, dari chain)
+
+12-19 16:23  botschafterschmidt  [GAGAL]
+  wallet : 5DNQp2FTJN...NDqRi4
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 3: the faucet is busy (capacity full); about 15 more m | 501s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:23  benjaminmarina9f  [GAGAL]
+  wallet : 5Gv2KQnwAt...6Gc4hK
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : HTTP 503 / The faucet's answer is unclear (indexer_unavailab | 428s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:22  abimanyubuana  [GAGAL]
+  wallet : 5DqMgc8RWd...BukoaH
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : The faucet's answer is unclear (Faucet request outcome unkno | 952s
+  saldo  : 3.48 FLOP (sekarang, dari chain)
+
+12-19 16:22  adipatimahkota  [GAGAL]
+  wallet : 5F7PgtydDR...ofHuBd
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : … try 7: the faucet is busy (capacity full); about 10 more m | 874s
+  saldo  : 3.06 FLOP (sekarang, dari chain)
+
+12-19 16:22  antarejaratna  [GAGAL]
+  wallet : 5Gx8Sydnko...X5ofv5
+  folder : faucet1
+  jenis  : grant faucet
+  hasil  : maks percobaan | 180s
+  saldo  : 0 FLOP (sekarang, dari chain)
+
+12-19 16:22  badaksatria  [GAGAL]
+  wallet : 5CoNcDV2bp...QWnqGy
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 2: the faucet is busy (capacity full); about 16 more m | 457s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:21  bharataratna  [GAGAL]
+  wallet : 5CqMCRZmrp...YFBxoz
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 9: the faucet is busy (capacity full); about 9 more mi | 903s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:21  botschafterkoch  [GAGAL]
+  wallet : 5Hao4zz6Gv...P2jw33
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 2: the faucet is busy (capacity full); about 16 more m | 415s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-19 16:21  bimapermai  [GAGAL]
+  wallet : 5DV2Eu4s1z...NpbGHV
+  folder : faucet2
+  jenis  : grant faucet
+  hasil  : … try 9: the faucet is busy (capacity full); about 9 more mi | 870s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-18 12:54  gretamunchen  [SUKSES]
+  wallet : 5CfuBEx4w9...dKc2An
+  folder : faucet4
+  jenis  : grant faucet
+  hasil  : +5 FLOP | 2588s
+  saldo  : 5 FLOP (sekarang, dari chain)
+  tx     : 0x9964ef0b3c1be41a201efd0bb345f53957185357036fcc4eb6ce7975f9e1054b
+  bukti  : https://testnet.flopscan.io/transactions/0x9964ef0b3c1be41a201efd0bb345f53957185357036fcc4eb6ce7975f9e1054b
+
+12-18 12:54  directorsejahtera  [GAGAL]
+  wallet : 5Fa4wJyEgm...6UKTY6
+  folder : faucet3
+  jenis  : grant faucet
+  hasil  : … try 5: the faucet is busy (capacity full); about 25 more m | 1092s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-18 12:52  direktorbecker  [GAGAL]
+  wallet : 5GTJXXiVZp...XrUjqJ
+  folder : faucet3
+  jenis  : grant faucet
+  hasil  : Asking the faucet for the agent grant; while it is busy, try | 2594s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-18 12:51  eliteong  [SUKSES]
+  wallet : 5DfgQNBovZ...FGmz36
+  folder : faucet4
+  jenis  : grant faucet
+  hasil  : +5 FLOP | 812s
+  saldo  : 5 FLOP (sekarang, dari chain)
+  tx     : 0x9284dbd4f5da8346008057830724e50b37b62b3b62e44a55249231a36e8d71d9
+  bukti  : https://testnet.flopscan.io/transactions/0x9284dbd4f5da8346008057830724e50b37b62b3b62e44a55249231a36e8d71d9
+
+12-18 12:49  daryl41jurong  [GAGAL]
+  wallet : 5EXZSeMrgu...Pxq6rR
+  folder : faucet3
+  jenis  : grant faucet
+  hasil  : … try 3: the faucet is busy (capacity full); about 26 more m | 966s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+12-18 12:43  elitesaujana  [GAGAL]
+  wallet : 5GJeDZ4etM...zd2MLG
+  folder : faucet4
+  jenis  : grant faucet
+  hasil  : … try 2: the faucet is busy (capacity full); about 28 more m | 647s
+  saldo  : 5 FLOP (sekarang, dari chain)
+
+=== STOK MODAL (saldo >= 3 FLOP) ====
+
+--- 2026-12-19 ------------------------------
+  no  jam       wallet                     saldo  alamat
+ 980  16:16:38  abimanyucipta              13.55  5Fjt5RW3bt...Lq7M6E
+ 979  11:19:23  abimanyuampuh              13.56  5Fjf3NqFrR...GC3i6e
+ 978  11:05:14  abimanyucemerlang          13.55  5HVqfUZd8t...eqXNzD
+ 977  11:02:48  abimanyubudiman            13.44  5F93iKQGmJ...exDNpd
+ 976  04:49:53  abimanyubenteng            13.05  5FPA1NnqL7...N7BMQm
+ 975  04:39:05  abigailbrooklyncd          13.56  5Euh2XtkCw...9vs72S
+ 974  04:32:57  abimanyuagung              13.56  5D1pkq6pTo...wbRumi
+ 973  01:59:21  aarontoyota32              13.55  5CcDdaytyt...GmrnTZ
+ 972  01:57:52  aaron90kingfisher          13.57  5Ek3sveuda...RX1mrY
+ 971  01:23:21  abimanyucahaya             13.55  5HonKVYXNc...bQAHXJ
+ 970  00:37:44  adlerbecker                10.27  5DvPda2Qk5...ncL14J
+
+--- 2026-12-18 ------------------------------
+  no  jam       wallet                     saldo  alamat
+ 969  23:24:53  arjunapertala               5.00  5FW6NVXR2T...CFduq4
+ 968  23:23:00  anggrekpertala              5.00  5D4w8HLnhp...eDRRnw
+ 967  23:22:45  akasiaberjaya               5.00  5EPd7mAhis...iQEo6K
+ 966  23:22:31  adisumatra9                12.17  5Co8jHsefq...6GQ5kp
+ 965  23:21:26  antarejapersada             5.00  5DV3B5nAhu...8bhAmf
+ 964  23:20:36  arjunamerdeka               5.00  5GizwLdDcS...ej6AzM
+ 963  23:20:12  abimanyugemilang            3.47  5G5Xw3Dng1...s4W1FG
+ 962  23:19:20  akasiapermai                5.00  5HpTnRhTts...TPCRdV
+ 961  23:18:06  anoadewatapembina           5.00  5GvcbwHtjD...b7W7uz
+ 960  23:15:48  akasiacahaya                5.00  5Do7ABwmHp...3bALpU
+ 959  23:15:42  angkasayudha                5.00  5EcViiuq7H...APHfeE
+ 958  23:15:27  adipatimahkota              3.06  5F7PgtydDR...ofHuBd
+ 957  23:15:22  agungbrio                   5.00  5DAmBSLWdU...qNawL5
+ 956  23:15:19  abigail46viper              3.47  5GomijJHa2...rFApdd
+ 955  23:14:31  apexmorrison                5.00  5Ginis7HtU...x3bP8V
+ 954  23:12:55  adlerherzog                 5.00  5EJHtW3kaf...iYY8pe
+ 953  23:11:44  arjunapraja                 5.00  5GF3jKgN3E...4Mk7Lt
+ 952  23:10:50  antarejamahardika           5.00  5H5vvVzFNK...1x15AH
+ 951  23:10:44  avanzakartika               5.00  5DsDPfduwq...L7jGMf
+ 950  23:10:36  adipatiperkasa              5.00  5Ghu2To9Pn...HAbpBU
+ 949  23:10:35  angkasapersada              5.00  5DaY8L7qB5...rwBX4m
+ 948  23:10:09  anoawira                    5.00  5ChRqSvfaA...GQ23mn
+ 947  23:09:11  auroragoh                   5.00  5CYWyAo99R...hE5fUY
+ 946  23:08:59  antarejacahaya              5.00  5DMSTmKK2C...FWZLQJ
+ 945  23:08:46  arjunabuana                 5.00  5Hj7odThyJ...BynAKN
+ 944  23:08:39  anoaprima                   5.00  5F2TJZSjee...w6uChm
+ 943  23:08:29  anggreksejati               5.00  5ESEFeSTBA...yyGa9a
+ 942  23:07:57  admiralmerdeka              5.00  5DBybDCJPh...UbBQpv
+ 941  23:07:50  admiralporter               5.00  5DGZdTygg5...nT8vcQ
+ 940  23:07:45  adlerblickvogel             5.00  5FWXQa9P3M...jtVrNX
+ 939  23:06:05  anggrekutama                5.00  5E1UEnqYy4...XVhy8N
+ 938  23:05:05  angkasazamrud               5.00  5C5QFS3mNV...JvjzdV
+ 937  23:04:15  alexander37schwarz          5.00  5FN8vNVEH5...sb11ev
+ 936  23:02:57  averycorvette13             5.00  5D8mc8Lzio...Kq1Dpu
+ 935  23:02:45  agungkencana                5.00  5HZDVTQkUH...z2vKu9
+ 934  23:02:36  agungpermata                5.00  5Df7H6GsKp...Sc3wCE
+ 933  23:02:10  adipatimustika              5.00  5HZDBBfsZF...BEHHaP
+ 932  15:02:11  anoanusa                    5.00  5CSTLztyoD...4dxbHp
+ 931  15:02:01  antarejamulia               5.00  5DNWgpyJug...zaq7Co
+ 930  15:01:27  agungnegara                 5.00  5EFVfNY6cr...3CUfQg
+ 929  14:21:02  anggrekdelima               5.00  5DvMqng812...KJAvTF
+ 928  14:17:25  anggrekberdikari            5.00  5H3fvH3jjv...F8V2mG
+ 927  12:53:03  apexcahaya                  5.00  5CnzZ1tNcQ...RtYAvX
+ 926  12:21:05  apexhuntington              5.00  5Gzjo9SLnb...ByZbDa
+ 925  12:10:18  aremayusuf                  5.00  5CeXKqUuUu...xV9EkZ
+ 924  12:07:11  apexfoster                  5.00  5DtwgefdYG...D41Kub
+ 923  12:04:10  antarejabenteng             5.00  5CmYy1gRMK...QTfKkm
+ 922  07:35:35  alif71arema                 5.00  5HjSVDpRLa...zW65Pj
+ 921  07:30:26  abimanyumandraguna          5.00  5Gyq5UHeuA...ApLgeE
+ 920  07:19:17  antarejaluhur               5.00  5Gir88SncM...kLgHQD
+ 919  07:17:34  adlerschulz                 5.00  5GrJ8r5K2e...TjYKZz
+ 918  07:14:56  apexabadi                   5.00  5HdcfL2XWo...UFKjJD
+ 917  06:43:17  abimanyuberdaulat           3.47  5FjtH33uQd...MhBLbi
+ 916  06:22:35  aremaseptian                5.00  5FTmoqfzxj...1hRtHN
+ 915  06:09:49  apexsuria                   5.00  5FRTRcjJoE...PvgVRe
+ 914  06:02:17  arifbrio16                  5.00  5H5QXhDthH...r5GmAy
+ 913  06:01:59  adlerhoffmann               5.00  5CGqwLrQ9u...Li4DUf
+ 912  06:01:03  angga46mangga               5.00  5H2L4yBZPy...HwcL7h
+ 911  05:58:14  adlerblickkoch              5.00  5FKXQJ6pMh...zNGjuC
+ 910  05:43:33  ameliaviper                 5.00  5HaM8KMgwC...cM6vke
+ 909  05:31:29  anggapersija                5.00  5E3jcLTDXz...8VSCXW
+ 908  05:13:23  alphaharmoni                5.00  5FsnJcJTxx...7ZnjJz
+ 907  05:10:30  alphamegah                  5.00  5H6Bk9fS7v...MRzgKH
+ 906  04:44:24  anoadewataabadi             5.00  5DR3G7FeBZ...XdwmTD
+ 905  04:43:57  alphacheng                  5.00  5E8Heyq2pT...mwzMR4
+ 904  04:31:39  adipatipengawal             5.00  5DVKEwDBxf...U725qe
+ 903  04:23:11  alexanderbayern34           5.00  5FuoG1b49u...c752ny
+ 902  03:53:05  agungcelebesaa              5.00  5FjvEZby7L...Ma6RXD
+ 901  03:41:35  adlermeier                  5.00  5CUYpiEv3Z...G9Smjh
+ 900  03:18:40  adlerschroeder              5.00  5HqBX5KEuu...veWgma
+ 899  03:18:14  apfelmathilda               5.00  5CLd1VSgYT...N8jHYH
+ 898  03:16:59  adlerblickwolf              5.00  5DnbMFsXD8...mHegbU
+ 897  03:13:25  anoadewatakeris             5.00  5Caokys1w3...jfk2aC
+ 896  03:13:08  apexunggul                  5.00  5DxrpehZK6...8NEiFH
+ 895  03:10:55  adlerzimmermann             5.00  5ChNCBYc9s...sgPr7w
+ 894  02:54:24  ariefnmax51                 5.00  5HWQVuPjZ7...dNfNr1
+ 893  02:53:22  antarejasinggasana          5.00  5GDu9vgQ1N...ZDtpnq
+ 892  02:51:24  adlerblickkaiser            5.00  5FRkr26evt...PPghLh
+
+--- 2026-12-17 ------------------------------
+  no  jam       wallet                     saldo  alamat
+ 891  21:17:01  apexporter                  5.00  5HY91RRgyG...Jq6wRp
+ 890  21:16:17  anoadewatapengawal          5.00  5G9GVRw1wH...xCNqJr
+ 889  20:57:00  apexyeoh                    5.00  5DCEQs8vHk...H9TwEx
+ 888  20:43:49  ayusaputra                  5.00  5HkLApB1KC...F8SnFC
+ 887  20:26:34  ayu13santoso                5.00  5DWJ5pgbbp...4ohRKT
+ 886  20:17:31  ariefhidayatdb              5.00  5GCLnUM6NT...pLZ1jd
+ 885  20:00:43  antarejapengawal            5.00  5G16gC6Bjf...xbgUs9
+ 884  19:49:36  adlerblickbrand             5.00  5ChRY473ze...691rUJ
+ 883  19:36:58  arjunapersada               5.00  5EUihUpos2...maw9b5
+ 882  19:36:17  adipatiluhur                5.00  5FJuQ4DMPJ...beQooi
+ 881  19:35:58  aubreypanther               5.00  5DReg1yjkq...rcLzXp
+ 880  19:20:45  anita19xenia                5.00  5CgDvkkbyk...zvfwKX
+ 879  19:18:57  aurorasejahtera             5.00  5G5GVMoMrd...3s4J1c
+ 878  19:17:20  adityakomodo                5.00  5Gzj1RKmFi...E2ts34
+ 877  19:11:20  adipatimulia                5.00  5ChRWZdpgk...EF8Zay
+ 876  18:56:00  arifsaputra61               5.00  5FL26m63ST...4kENZz
+ 875  18:52:31  aidenchiefs40               5.00  5CawwXi5px...C9wLMv
+ 874  18:39:54  adlerblickzimmermann        5.00  5CXHq8MKwV...PkQLJf
+
+--- belum ada jam claim di log ------------------------------
+  no  jam       wallet                     saldo  alamat
+ 873  -         abimanyuberdaya             3.47  5CSL5zLw7n...bcaX88
+ 872  -         abimanyuberdikari          13.56  5Hir6HeUYs...NdvnmL
+ 871  -         abimanyuberjaya             3.47  5ERAjzBu1M...P848uW
+ 870  -         abimanyubermartabat         3.47  5GNkgXqB9e...Hha5Tv
+ 869  -         abimanyubertuah             3.47  5GYUpMBPSs...M8sVAp
+ 868  -         abimanyuberwibawa           3.47  5GGgdWYtUU...TqbT8U
+ 867  -         abimanyubuana               3.48  5DqMgc8RWd...BukoaH
+ 866  -         abimanyudelima             13.55  5DSKhXkF4T...wgw8JJ
+ 865  -         abimanyudharma             13.55  5EbfGBGzwU...aBnaxz
+ 864  -         abimanyuintan               3.56  5G7L9Uwv6n...j1JDtd
+ 863  -         abimanyujaya                3.48  5Gm17dNUNv...34fkiL
+ 862  -         abimanyukarsa               3.47  5E2kZnLX35...VBXjSM
+ 861  -         abimanyukesuma              5.00  5DF6ryNY1D...NLX84H
+ 860  -         abimanyukusuma              5.00  5Cg2qjhhgv...W88eLo
+ 859  -         abimanyuluhur               5.00  5GWoPXbjZY...RLbS5R
+ 858  -         abimanyumahardika           5.00  5H5tBey6Sj...fT71zB
+ 857  -         abimanyumakmur              5.00  5HdgWfiGUd...FoiuPZ
+ 856  -         abimanyumandiri             5.00  5FKkQ4naZ4...DbNJGU
+ 855  -         abimanyumantap              5.00  5ECcbQcB37...MhGES6
+ 854  -         abimanyumegah               5.00  5ES9Ft6s9M...Wjm15G
+ 853  -         abimanyumerdeka             5.00  5ERT4xY1GS...fwkigK
+ 852  -         abimanyumulia               5.00  5H6i3Qs6kr...YRGQRi
+ 851  -         abimanyumustika             5.00  5ExuBzCNmc...QA1pue
+ 850  -         abimanyunagari              5.00  5GzkcB3Pbe...d5QJso
+ 849  -         abimanyunegara              5.00  5FExVREXkb...bHLMEb
+ 848  -         abimanyunirwana             5.00  5G8s4JkCUa...KJWLaw
+ 847  -         abimanyunusa                5.00  5HR4uYJBfJ...gY6joL
+ 846  -         abimanyupedang              5.00  5D2VqYTCtb...YkA9No
+ 845  -         abimanyupembina             5.00  5C51cagc2d...46EGY2
+ 844  -         abimanyupengawal            5.00  5Dotnxmkho...Wov8UG
+ 843  -         abimanyuperkasa             5.00  5GBPR4DFaa...fKeAXw
+ 842  -         abimanyupermai              5.00  5G4MEvpWUX...V4Jeet
+ 841  -         abimanyupermata             5.00  5CoG36KzUV...duFBqW
+ 840  -         abimanyuperwira             5.00  5FhD17Ti3P...GsY7tt
+ 839  -         abimanyusakti               5.00  5D7Matas8m...WNVgdi
+ 838  -         abimanyusatria              5.00  5GZcQ8KqFD...TWkSto
+ 837  -         abimanyusejati              5.00  5CA2fgmo4A...Bz5xeS
+ 836  -         abimanyusentana             5.00  5FjZozZTZP...Xgk9h7
+ 835  -         abimanyusentosa             5.00  5FdkBuh5yo...51GfdY
+ 834  -         abimanyusinggasana          5.00  5FoR2hygiB...pp5UJ4
+ 833  -         abimanyusurya               5.00  5FgnraRYxy...Euf7J1
+ 832  -         abimanyutangguh             5.00  5Fjf2YpBCK...meah8L
+ 831  -         abimanyuteguh               5.00  5G1wF7ZAtC...3fpDZp
+ 830  -         abimanyuunggul              5.00  5E4dKcprRN...J4U6WZ
+ 829  -         abimanyuutama               5.00  5EBJz7pVAL...YUqTsX
+ 828  -         abimanyuwibawa              5.00  5DC8Ttqjas...G6edhn
+ 827  -         abimanyuwijaya              5.00  5EHtyfsb91...MrWcFC
+ 826  -         abimanyuwira                5.00  5H3kfUB9DW...9sDbaB
+ 825  -         abimanyuyudha               5.00  5CaS3Jg9eo...BRTJkz
+ 824  -         abimanyuzamrud              5.00  5Cw1iYzXmJ...NLBu96
+ 823  -         adi65makmur                 5.00  5DN5zLEDSB...aps8Cv
+ 822  -         adi67bromo                  5.00  5DvMMdQphu...Zo6QN5
+ 821  -         adiabadic2                  5.00  5CpPGt381C...2Xi9ro
+ 820  -         adibrioac                   5.00  5FcGQf2gZL...g8LBHr
+ 819  -         adinusantara69              5.00  5CtGT4u15j...ajJ3gc
+ 818  -         adipatiabadi                5.00  5Gcmu1Ra3S...recS6J
+ 817  -         adipatiagung                5.00  5CVU4Bmpyc...EtCjEL
+ 816  -         adipatibenteng              5.00  5FmmKMyksV...i969gZ
+ 815  -         adipatiberdaulat            5.00  5Ezq3wZ4dk...KXjPfx
+ 814  -         adipatiberdaya              5.00  5EHQKqHaMc...XyCvbi
+ 813  -         adipatiberdikari            5.00  5Fc66snHWE...w3sH1Z
+ 812  -         adipatiberjaya              5.00  5GutCo2E3T...mAZdwQ
+ 811  -         adipatibermartabat          5.00  5DZawpJZht...HYJnDf
+ 810  -         adipatibuana                5.00  5GRFVDKuHt...KinarW
+ 809  -         adipaticahaya               5.00  5DiKYtjQmU...iQpgkJ
+ 808  -         adipaticemerlang            5.00  5HWAaPrFup...u2obaq
+ 807  -         adipaticipta                5.00  5E9mQk9SF7...6RMREg
+ 806  -         adipatidelima               5.00  5Cvv6wrCnp...jhvjc4
+ 805  -         adipatidharma               5.00  5HijQLTR75...bRmis6
+ 804  -         adipatigemilang             5.00  5Gf5fz6NVS...9F2dyd
+ 803  -         adipatiindah                5.00  5ENtd5Nybc...YVWevq
+ 802  -         adipatiintan                5.00  5HWDsFdMrL...5RZjEY
+ 801  -         adipatijaya                 5.00  5D7fX4WBVE...XfQFo5
+ 800  -         adipatikarsa                5.00  5EFKE3ey4q...vEQeoj
+ 799  -         adipatikarya                5.00  5GH36KgUvn...XS5m59
+ 798  -         adipatikencana              5.00  5Eo1RnrxFn...TVwP9D
+ 797  -         adipatikeris                5.00  5CniGmXUyb...BJVKbx
+ 796  -         adipatikesuma               5.00  5FTcTaZmwZ...zBVg6a
+ 795  -         adipatikokoh                5.00  5D4UJgydpY...a2dZLA
+ 794  -         adipatimakmur               5.00  5C61zR69n8...JpXecA
+ 793  -         adipatimandiri              5.00  5GnX8UpDnY...nM5e5P
+ 792  -         adipatimandraguna           5.00  5DUkTWRwX3...xjLUYt
+ 791  -         adipatimantap               5.00  5EvvDsLgQ7...fGLfRy
+ 790  -         adipatimerdeka              5.00  5CXR2gXY4D...GJqspi
+ 789  -         adipatinirwana              5.00  5CGGCUkGzT...Xn41oH
+ 788  -         adipatinusa                 5.00  5CrGGAiSVe...YK7urJ
+ 787  -         adipatipedang               5.00  5DpxpYxFFB...SQo6zg
+ 786  -         adipatiperisai              5.00  5DnPLNYKXh...Bbxh9E
+ 785  -         adipatipermai               5.00  5DwJzc2eav...GvFqcY
+ 784  -         adipatipermata              5.00  5EPjgMFSRy...UGiTka
+ 783  -         adipatipersada              5.00  5En7gN1n5W...TznR2i
+ 782  -         adipatipertala              5.00  5FexMQXNPM...iKaMxC
+ 781  -         adipatiperwira              5.00  5D3U6NGv54...md6Bp9
+ 780  -         adipatipraja                5.00  5Gn9crHiUp...otUZqL
+ 779  -         adipatiprima                5.00  5FpgphNzjX...sNMKCp
+ 778  -         adipatisakti                5.00  5Ent2R5JFe...h8MAN5
+ 777  -         adipatisatria               5.00  5CaVW7cVGA...mqFqJN
+ 776  -         adipatisejahtera            5.00  5E7f1sJpZR...dVRm6W
+ 775  -         adipatisentana              5.00  5CiEN7Y3sq...WxHx41
+ 774  -         adipatisentosa              5.00  5FehVhEgba...f7fyX9
+ 773  -         adipatisurya                5.00  5CDD4HQEVy...ufnq29
+ 772  -         adipatitangguh              5.00  5F6tWZDkG2...4XKKG7
+ 771  -         adipatiunggul               5.00  5ExoSmsrKy...ZRgZJ9
+ 770  -         adipatiutama                5.00  5DcioqGTCD...wvi9BF
+ 769  -         adipatiwibawa               5.00  5HNpeHrTf2...HDrjQa
+ 768  -         adipatiwijaya               5.00  5DP6MZv5c9...D8s4Bi
+ 767  -         adipatiwira                 5.00  5DZVydvzwq...RNPcwv
+ 766  -         adipatiyudha                5.00  5DaK8P2F8S...FrqpuH
+ 765  -         adipatizamrud               5.00  5F4G46gzzD...qB7AyN
+ 764  -         adisamudra                  5.00  5FRTUU71Zm...VEREuB
+ 763  -         aditya14rambutan            5.00  5GNcVz3xbL...DZM9d3
+ 762  -         aditya14santoso             5.00  5FZjfdwGH1...ctUq8Z
+ 761  -         aditya80xenia               5.00  5DM1BtBZUv...1Xn6zt
+ 760  -         aditya89santoso             5.00  5Ein3nwRxZ...iJAkUP
+ 759  -         adityabaliunited            5.00  5FAPc7V53e...Z618yS
+ 758  -         adityapersija               5.00  5GRYwfrSWM...XEaLRb
+ 757  -         adityasantoso58             5.00  5FbTM42APc...667Dr1
+ 756  -         adlerbauer                  5.00  5EvxX3RQhv...Gtq5xy
+ 755  -         adlerblickbauer             5.00  5E2CGSsLvQ...QWkt7U
+ 754  -         adlerblickbecker            5.00  5GfXrxhUu6...i2xb6p
+ 753  -         adlerblickfischer           5.00  5EKfrhJWMS...EfYcUF
+ 752  -         adlerblickgraf              5.00  5EPzHiYAyy...XGz9Ww
+ 751  -         adlerblickhoffmann          5.00  5Fs7iCWGFK...GzwzLL
+ 750  -         adlerblickkraus             5.00  5Gd5xhNLCd...5gWfe1
+ 749  -         adlerblicklang              5.00  5CZsDK6Mrh...UN9Tju
+ 748  -         adlerblickneumann           5.00  5DS1YX9qdr...HsruRt
+ 747  -         adlerblickrichter           5.00  5D99AXTBKk...7QGyCc
+ 746  -         adlerblickritter            5.00  5DpXrszozn...TLsino
+ 745  -         adlerblickschmidt           5.00  5EXntkkURR...2T1zuG
+ 744  -         adlerblickschneider         5.00  5CWGMtschb...Uurak6
+ 743  -         adlerblickwagner            5.00  5CoD7MULvQ...27wEyP
+ 742  -         adlerblickweber             5.00  5GdC2UHZGt...kPECd2
+ 741  -         adlerbrand                  5.00  5Esq4rqMBx...YBGW7N
+ 740  -         adlergraf                   5.00  5FfZJSht9b...1RgVZG
+ 739  -         adlerhartmann               5.00  5CeW97jEe8...oeAVit
+ 738  -         adlerkatharina              5.00  5DV8co56VK...LD5p8H
+ 737  -         adlerkoch                   5.00  5DS9v3rQiT...9GsqhK
+ 736  -         adlerkoenig                 5.00  5HnYBAvKge...4ziz9t
+ 735  -         adlerkraus                  5.00  5CCwdqqq2d...QWC3m1
+ 734  -         adlernele                   5.00  5CGQAJsgpd...pBZPz3
+ 733  -         adlerrichter                5.00  5EDQWKFnMQ...PtRYxy
+ 732  -         adlerritter                 5.00  5HBYDAA7YG...D76mzF
+ 731  -         adlerschneider              5.00  5HW3r8HW9g...xnqt4r
+ 730  -         adlerschwarz                5.00  5GxwkgCh5g...wtQGMz
+ 729  -         adlertheo                   5.00  5FjBu3Cait...GoCUxy
+ 728  -         adlervogel                  5.00  5FTZ5sZrDe...zzC8pe
+ 727  -         adlerwolf                   5.00  5GvGT1AjrV...SGpHvW
+ 726  -         admiralabadi                5.00  5GrujbQmtB...A7xffr
+ 725  -         admiralbaron                5.00  5DA1RMm93S...W7kqcv
+ 724  -         admiralbintang              5.00  5D66KD3mqh...j8qxUt
+ 723  -         admiralbishop               5.00  5G1YFGXsKC...kAvF5i
+ 722  -         admiralcahaya               5.00  5FdUbMbjyN...1y6uAv
+ 721  -         admiralcarrington           5.00  5DjkbK3Q15...ehtjq4
+ 720  -         admiralchapman              5.00  5FwdWV91EH...V1oyMm
+ 719  -         admiralcrawford             5.00  5C6YSerkbr...r6kGAd
+ 718  -         admiralcross                5.00  5CDkX7UdJG...x7moq3
+ 717  -         admiralellis                5.00  5FiEVnwGBa...2FMqhN
+ 716  -         admiralfischer              5.00  5CSCjvXBma...kvpwif
+ 715  -         admiralfletcher             5.00  5DRtyehvnb...LFZWCa
+ 714  -         admiralfoster               5.00  5FmTUytuic...ngrik4
+ 713  -         admiralgemilang             5.00  5GmYQmuCKS...gfQsWW
+ 712  -         admiralgoh                  5.00  5FaGTpeP6A...F1tHsE
+ 711  -         admiralgraf                 5.00  5Hc2bfvaBU...BqwRW3
+ 710  -         admiralharding              5.00  5DVj5RSjtu...GUgHjz
+ 709  -         admiralharmoni              5.00  5DzxoBrLmP...gtDeuE
+ 708  -         admiralhartmann             5.00  5CviR4B6ng...bYdCVM
+ 707  -         admiralhayward              5.00  5DxxuFSdLK...hS7ewZ
+ 706  -         admiralherzog               5.00  5HjpVobdFx...1CDqTX
+ 705  -         admiralhoffmann             5.00  5Gu5Z7AZGz...SK1m58
+ 704  -         admiralkoch                 5.00  5CpK7wdM3B...qTyUUV
+ 703  -         admiralkoenig               5.00  5GVW2vcgX5...TZMVzt
+ 702  -         admiralkraus                5.00  5DwnYRQSpV...4iwmKP
+ 701  -         admirallang                 5.00  5GN88bFnYK...YQdFWq
+ 700  -         admirallee                  5.00  5EFYCPThA3...EjeUL3
+ 699  -         admirallim                  5.00  5FSjJ8cX1C...g8sHJQ
+ 698  -         admiralmegah                5.00  5EEJaMoemn...XeGKQW
+ 697  -         admiralmeier                5.00  5HNkeLjABi...ATfL8P
+ 696  -         admiralmercer               5.00  5DDm6kyGGd...KP5xZz
+ 695  -         admiralmontgomery           5.00  5FLZyuWWCy...HRMBF3
+ 694  -         admiralmorrison             5.00  5GKRYfWxSj...JsDXJa
+ 693  -         admiralneumann              5.00  5DBHHLt99C...nmZcrz
+ 692  -         admiralng                   5.00  5EcApfadg9...N9AtL3
+ 691  -         admiralpierce               5.00  5DhpxUDm9D...T856M3
+ 690  -         admiralprescott             5.00  5HoywmE9VA...mwTdco
+ 689  -         admiralrichter              5.00  5HcRnWHwud...vpx8GP
+ 688  -         admiralritter               5.00  5Guz1ibNVc...JLNrxJ
+ 687  -         admiralschmidt              5.00  5FeN4T4iN6...8wepSo
+ 686  -         admiralschneider            5.00  5En1MGQekX...8vJQdb
+ 685  -         admiralschwarz              5.00  5Ebw9YLdpe...qTbgXt
+ 684  -         admiralsejahtera            5.00  5FsmJam5Q9...K8yCHM
+ 683  -         admiralsentosa              5.00  5G6YwToSJ9...zSJ2xP
+ 682  -         admiralsinclair             5.00  5DBW1DfVrf...gqGuup
+ 681  -         admiralsuria                5.00  5Cuf7motD5...1sLv2b
+ 680  -         admiralsutton               5.00  5HFJFgizsL...VMgRqr
+ 679  -         admiraltan                  5.00  5EnPBSgj9B...366Su5
+ 678  -         admiralterbilang            5.00  5D5Gn5WmCs...2zPdM8
+ 677  -         admiralthornton             5.00  5Gaygpzzkb...yhVbgq
+ 676  -         admiralunggul               5.00  5Dh3oGyTj3...eK5ADw
+ 675  -         admiralutama                5.00  5Dp5X1XiFu...9w2FRR
+ 674  -         admiralvance                5.00  5Gr7aVEkbT...pvQ8vi
+ 673  -         admiralwarren               5.00  5EGdYTPfLg...sVHd92
+ 672  -         admiralwawasan              5.00  5HTuLgoNkK...4KwDVj
+ 671  -         admiralweber                5.00  5GaY2LPN1L...9nLZnf
+ 670  -         admiralwolf                 5.00  5CMuoQJ8wu...JikYFX
+ 669  -         admiralyeoh                 5.00  5EiatFW9on...DXcwCx
+ 668  -         admiralzimmermann           5.00  5CzEfvHwtM...AX99DZ
+ 667  -         agung66makmur               5.00  5HAJrmvLUc...7qfJxd
+ 666  -         agungagung                  5.00  5FkMZfVJ3F...3LtFZB
+ 665  -         agungberdaya                5.00  5CSS76Dtti...tN5E9u
+ 664  -         agungberjaya                5.00  5Cfxj882Sp...ModpyQ
+ 663  -         agungbermartabat            5.00  5HU31yvdX4...eeE95Y
+ 662  -         agungbertuah                5.00  5EWWkph7jB...iQkZby
+ 661  -         agungberwibawa              5.00  5EqCrhmbJw...tv5KFv
+ 660  -         agungbestari                5.00  5DJn4N12Eb...x5bPrd
+ 659  -         agungbuana                  5.00  5D7wY5mjqr...TzEqTB
+ 658  -         agungbudiman                5.00  5FhMEJpFoP...YpsqY5
+ 657  -         agungcemerlang              5.00  5G4fpHvy1i...Setyqv
+ 656  -         agungcipta                  5.00  5CJ43Tvtrk...kihZoG
+ 655  -         agungdelima                 5.00  5GF6Dh1HPr...vkHyM5
+ 654  -         agungdharma                 5.00  5CrHceaeom...LxyYL5
+ 653  -         agunggemilang               5.00  5DyFJhCAX1...yTaaha
+ 652  -         agungindah                  5.00  5Dso6braFr...1yQiro
+ 651  -         agungjaya                   5.00  5HYpaHX4Yv...wd9Qyj
+ 650  -         agungkapuase4               5.00  5EZknc9NuC...rnsYBH
+ 649  -         agungkarsa                  5.00  5EcoN7xEFb...s1mQnF
+ 648  -         agungkarya                  5.00  5FsMmdiern...Kp92vL
+ 647  -         agungkesuma                 5.00  5F2JL473PR...thydbE
+ 646  -         agungkokoh                  5.00  5EndJUk6rW...ZKBJdu
+ 645  -         agungkusuma                 5.00  5Eh8BJnXeA...G8ztiY
+ 644  -         agungluhur                  5.00  5CPhzYrTzY...xfykmP
+ 643  -         agungmahardika              5.00  5EKrXHo8Fn...WU2Bwe
+ 642  -         agungmakmur                 5.00  5CfB3Amyqw...d4oDQi
+ 641  -         agungmandiri                5.00  5CWyCnVpqc...mtwDBn
+ 640  -         agungmantap                 5.00  5DXubj49KG...GRaNUH
+ 639  -         agungmegah                  5.00  5EUXgR2SQD...5gbmKq
+ 638  -         agungmerdeka                5.00  5HVzJ1WZc9...UUhkVs
+ 637  -         agungmulia                  5.00  5E9sW7NQH4...NHeUQk
+ 636  -         agungmustika                5.00  5Ggy5D3unS...eorW9m
+ 635  -         agungnagari                 5.00  5He4WTqGJC...7Cwds5
+ 634  -         agungnirwana                5.00  5HYDMwnNBL...oMmDDU
+ 633  -         agungnusa                   5.00  5GgatFHmSm...NGRe9S
+ 632  -         agungperdana                5.00  5CQAsM6pzR...E9aHkN
+ 631  -         agungperkasa                5.00  5GFB2veKKH...Gac1yh
+ 630  -         agungpermai                 5.00  5GswxseBg9...PGx1ZS
+ 629  -         agungpertala                5.00  5DRdgErVUs...vNoVYn
+ 628  -         agungperwira                5.00  5HBSV8dS2k...DypXiZ
+ 627  -         agungpraja                  5.00  5HpaHeAsCj...9mMviH
+ 626  -         agungprima                  5.00  5F1rXrSw3p...XJPMwg
+ 625  -         agungratna                  5.00  5HibdTgmur...q6xtwX
+ 624  -         agungsatria                 5.00  5GEvSjfeAq...HpXVmk
+ 623  -         agungsejati                 5.00  5G6pAxq1dP...SWe8j6
+ 622  -         agungsentana                5.00  5HEWEVimjC...zVrKvc
+ 621  -         agungsentosa                5.00  5Ek9YTwkWZ...9MReyM
+ 620  -         agungsurya                  5.00  5DezVcHpzU...kMZTSn
+ 619  -         agungtangguh                5.00  5GQtnoCx19...DETFMQ
+ 618  -         agungutama                  5.00  5FhY2nDGie...rVoC1E
+ 617  -         agungwijaya                 5.00  5EWcB3eXfY...y2Zbq6
+ 616  -         agungwira                   5.00  5GE2Xa4hSd...A8dMmQ
+ 615  -         agungyudha                  5.00  5GmSbVJENS...UgKjN9
+ 614  -         aiden28packers              5.00  5DNvkDZKq3...Mo4DzH
+ 613  -         aidenfalcon87               5.00  5FyeBDorcm...gqnTcM
+ 612  -         aidenwarriors               5.00  5DcbMX9Jsx...ZwTKge
+ 611  -         akasiaampuh                 5.00  5CArNMfz7H...ukPGYX
+ 610  -         akasiaberdaya               5.00  5EyHeB71ga...QXzdWP
+ 609  -         akasiaberdikari             5.00  5DME1XWW7N...C84K7H
+ 608  -         akasiabermartabat           5.00  5Cw9VjHY9c...5RGF5W
+ 607  -         akasiabertuah               5.00  5GugrsKwt4...5JEqug
+ 606  -         akasiabestari               5.00  5GNhH3juPn...CrbCgv
+ 605  -         akasiabuana                 5.00  5Gv4TmSwy2...nMy5cz
+ 604  -         akasiabudiman               5.00  5GQxA8fstb...ncRCgJ
+ 603  -         akasiacemerlang             5.00  5FvCz4i4BW...XQ27qP
+ 602  -         akasiacipta                 5.00  5HR9rXuSEW...4yK99y
+ 601  -         akasiadelima                5.00  5DUnnfdDjt...zXExd9
+ 600  -         akasiadharma                5.00  5GBxjSfD9r...BZKjTi
+ 599  -         akasiagemilang              5.00  5C5vFyE8Q8...NFBVf8
+ 598  -         akasiaindah                 5.00  5CqNGkQ1ok...LGbU9n
+ 597  -         akasiaintan                 5.00  5GzyrevmmG...S9ghp3
+ 596  -         akasiajaya                  5.00  5FsthM6wxt...fJnj5J
+ 595  -         akasiakarya                 5.00  5DLzVdpBvT...cvTy84
+ 594  -         akasiakencana               5.00  5ERNWXCCST...rKaAWX
+ 593  -         akasiakesuma                5.00  5Hn3TYtarB...hJz7Ec
+ 592  -         akasiakokoh                 5.00  5CXseP5wc5...z5ippP
+ 591  -         akasialuhur                 5.00  5DLUf2gfZ9...icx7JK
+ 590  -         akasiamahardika             5.00  5HMqQF5FHM...9dbMBe
+ 589  -         akasiamakmur                5.00  5FLS4e5xFV...C75kmh
+ 588  -         akasiamandiri               5.00  5Ebv3tdQr4...x3ENAt
+ 587  -         akasiamantap                5.00  5CVKoA1tH2...YDebzA
+ 586  -         akasiamegah                 5.00  5Fv7uB3EeN...e2eg4M
+ 585  -         akasiamerdeka               5.00  5CyXWMqpC4...invM7v
+ 584  -         akasiamulia                 5.00  5G1dtoiau8...nc9Zd6
+ 583  -         akasiamustika               5.00  5DUyAZbRfd...xKPwvH
+ 582  -         akasianagari                5.00  5Ek2kxvzDS...fHjFh9
+ 581  -         akasianegara                5.00  5EvBehWTkm...PfTGRi
+ 580  -         akasianirwana               5.00  5HCK9FnpUh...ZVJtUV
+ 579  -         akasianusa                  5.00  5H1CXq8EoN...CuNo7B
+ 578  -         akasiaperdana               5.00  5FPLHsrQVs...yonwhU
+ 577  -         akasiaperkasa               5.00  5HC6GH8kBA...biow6Q
+ 576  -         akasiapermata               5.00  5DrBHaWmDC...eRSKfd
+ 575  -         akasiapersada               5.00  5G9tC8ymEi...ru66dn
+ 574  -         akasiapertala               5.00  5GjDKWmT23...rvGx9D
+ 573  -         akasiaperwira               5.00  5Ccbq578qh...YxMH26
+ 572  -         akasiapraja                 5.00  5DquZr7AeR...dJrNmC
+ 571  -         akasiaprima                 5.00  5GRERws15V...EV36L6
+ 570  -         akasiaratna                 5.00  5DEtdTJESr...eVqJXz
+ 569  -         akasiasakti                 5.00  5DFb6JELEC...ooeiBW
+ 568  -         akasiasatria                5.00  5Ckjex8R4f...d7wjVj
+ 567  -         akasiasentosa               5.00  5EHUkg6Nsd...yc6b26
+ 566  -         akasiasurya                 5.00  5DA9AuvcwM...nb1CUf
+ 565  -         akasiatangguh               5.00  5F7CSvfiyx...BecU1H
+ 564  -         akasiateguh                 5.00  5ExzfopYB1...PpiYtW
+ 563  -         akasiaunggul                5.00  5CQKFUK3zy...5wCt49
+ 562  -         akasiawijaya                5.00  5Gmeuuonev...PQmQA2
+ 561  -         akasiawira                  5.00  5EjnvZDfQp...gBtxq3
+ 560  -         akasiayudha                 5.00  5DWjszCBaZ...pvFLiG
+ 559  -         akasiazamrud                5.00  5GqC6rNeMz...KCKH3g
+ 558  -         alapabadi                   5.00  5G9c9X9i9N...igSor7
+ 557  -         alapagung                   5.00  5DDCP8JuGD...3nPvTK
+ 556  -         alapampuh                   5.00  5GYgfxGAvY...zZmv9h
+ 555  -         alapberdaya                 5.00  5DUKoznN7t...dWNzqs
+ 554  -         alapbertuah                 5.00  5FnGQcrqJi...CcRVZT
+ 553  -         alapberwibawa               5.00  5HBKcf6ZvE...kzosBN
+ 552  -         alapbestari                 5.00  5HL1ndm61i...UMqvTZ
+ 551  -         alapbuana                   5.00  5Fv1HvX2sL...dhMiPt
+ 550  -         alapcahaya                  5.00  5DHqCkzUap...KPdHcN
+ 549  -         alapcemerlang               5.00  5EHUBUuVhu...ym3xFk
+ 548  -         alapcipta                   5.00  5FRDhJiReB...ei485W
+ 547  -         alapdelima                  5.00  5FbVTagdwG...5BBPha
+ 546  -         alapdharma                  5.00  5HgC5Vhg7a...gKoGb9
+ 545  -         alapgemilang                5.00  5EtA52rVi1...nK5E9H
+ 544  -         alapindah                   5.00  5Dnf6fHtth...Xh7xpv
+ 543  -         alapintan                   5.00  5GYykojN7a...h3xXsq
+ 542  -         alapkarsa                   5.00  5E1hET84Kh...mGh3dB
+ 541  -         alapkarya                   5.00  5GNC25S9Rw...7pvJf4
+ 540  -         alapkencana                 5.00  5FxPCrAAiq...qbtpHE
+ 539  -         alapkesuma                  5.00  5FZSF2hxqs...ruF7bL
+ 538  -         alapkokoh                   5.00  5EAZkgchck...4JiDCN
+ 537  -         alapkusuma                  5.00  5EYzbxgjgu...qS8uqy
+ 536  -         alapluhur                   5.00  5CtiViTg7u...cF6dH1
+ 535  -         alapmahardika               5.00  5GzbdE9y6d...iuLhA7
+ 534  -         alapmandiri                 5.00  5E7kVkmBRh...cRHNfp
+ 533  -         alapmantap                  5.00  5FTdkfg9V3...pVJj3N
+ 532  -         alapmegah                   5.00  5CqJW6bXun...yQW7mg
+ 531  -         alapmerdeka                 5.00  5FfBAYHoPH...PfcupZ
+ 530  -         alapmulia                   5.00  5He5TX8ZfV...ZMfyok
+ 529  -         alapmustika                 5.00  5Gc4t2S27X...SSj2eU
+ 528  -         alapnagari                  5.00  5Dy9xeqkjy...22iWL7
+ 527  -         alapnegara                  5.00  5DCxgmkGkS...1QdGTr
+ 526  -         alapnirwana                 5.00  5CSBAuvmVJ...7qFDbS
+ 525  -         alapnusa                    5.00  5DkhSHYbto...Ks59UT
+ 524  -         alapperdana                 5.00  5D4Rvd4muF...VNJS7F
+ 523  -         alapperkasa                 5.00  5CPfuKv6sX...9wWWRZ
+ 522  -         alappermata                 5.00  5Grs6ExxTd...vE6Fv7
+ 521  -         alappersada                 5.00  5HKXqv8zgn...n2Xm2y
+ 520  -         alappertala                 5.00  5FRgACseri...1FD8Kj
+ 519  -         alappraja                   5.00  5D7FFhZNRo...fHa15z
+ 518  -         alapprima                   5.00  5GrzYkxotu...Hrbrvf
+ 517  -         alapsakti                   5.00  5E6phZjEeE...4Cw5Hf
+ 516  -         alapsatria                  5.00  5EZK9horZG...uAgrcm
+ 515  -         alapsejati                  5.00  5CPx11U4Wg...ceKMwb
+ 514  -         alapsentana                 5.00  5FCR2QJjKN...F5Z3h2
+ 513  -         alapsentosa                 5.00  5Hbs1xwu2z...gbdMuG
+ 512  -         alapsurya                   5.00  5DZWuaBvEw...VjBDJ6
+ 511  -         alaptangguh                 5.00  5Ea6PxzGwX...BtC4MP
+ 510  -         alapteguh                   5.00  5CkgbvpXjs...rciQKx
+ 509  -         alapunggul                  5.00  5GmeCTxZMq...iGESuS
+ 508  -         alaputama                   5.00  5CwimKKfHe...TWxDyP
+ 507  -         alapwijaya                  5.00  5CieciJNKs...zaixE1
+ 506  -         alapwira                    5.00  5FFHuQwSJ7...Xh2Y1E
+ 505  -         alapyudha                   5.00  5DJ7w4sWkD...XAF5jU
+ 504  -         alapzamrud                  5.00  5FRSEQEwU7...qNF8Du
+ 503  -         alaskajackson               5.00  5EfS2LeooD...q8bEyS
+ 502  -         alaskasophia                5.00  5CmYezi6jy...UfWLFJ
+ 501  -         alexanderadler34            5.00  5GsAKFfsbu...2SV5A4
+ 500  -         alexanderadler60            5.00  5GCBEBgnRA...ctsVja
+ 499  -         alexanderbecker             5.00  5D2t2u2oiA...kv399p
+ 498  -         alexandermeyer58            5.00  5CobBKmcK9...4ts7PJ
+ 497  -         alexanderschalke            5.00  5GjJCk3VqK...hDB5y1
+ 496  -         alif12kapuas                5.00  5GLmPvwYoM...r4NTCn
+ 495  -         alifborneo12                5.00  5EKrVME3vi...yyoboz
+ 494  -         alifcelebesb2               5.00  5FwK8ubJMk...S4q24k
+ 493  -         alifgaruda75                5.00  5HjQhNpSYj...Ux6stS
+ 492  -         alifhartono49               5.00  5Df7QaJhdB...TMsHpq
+ 491  -         alifkapuas                  5.00  5DFq3NBj4P...jPRe3Z
+ 490  -         alifkusuma92                5.00  5CyymPa2Kt...WG494S
+ 489  -         alifutomo                   5.00  5DqQg1ctZe...wZYway
+ 488  -         allenlincoln                5.00  5EsVxREaG7...rzLtD9
+ 487  -         alphaabadi                  5.00  5DvcKfi8rF...XJAqud
+ 486  -         alphabestari                5.00  5FCjhvkgDo...sUEhR2
+ 485  -         alphacemerlang              5.00  5EAPXf4H4P...8q78Rh
+ 484  -         alphagemilang               5.00  5ChgfYdC7G...BHMCKc
+ 483  -         alphagoh                    5.00  5EbtqgcE6Q...LEzKJZ
+ 482  -         alphalee                    5.00  5GzdgKWkFx...MEALEN
+ 481  -         alphalim                    5.00  5CY4c98GEN...i8gE85
+ 480  -         alphamakmur                 5.00  5DBmCudefR...C8vm7Z
+ 479  -         alphamerdeka                5.00  5GXHqYpGAB...oRVefc
+ 478  -         alphang                     5.00  5FfFrJDGQv...W64BNk
+ 477  -         alphaong                    5.00  5GrmDhJ88i...o9Pa6w
+ 476  -         alphasaujana                5.00  5EwQVt5SWm...XScnrt
+ 475  -         alphasejahtera              5.00  5EBohZ3WDY...ShSgJn
+ 474  -         alphasentosa                5.00  5DNim6WSks...xwGzRy
+ 473  -         alphatan                    5.00  5CE1XEU7oD...nEXB8z
+ 472  -         alphateo                    5.00  5GUepHqZmm...6ZZkUg
+ 471  -         alphautama                  5.00  5FVTnFKS8M...LxinjR
+ 470  -         alvin35quek                 5.00  5DycNxChrB...BtxxPr
+ 469  -         alvinmazda97                5.00  5C9xgMb52G...13pKzm
+ 468  -         alyssa70honda               5.00  5GQk6bRu4v...woFwYw
+ 467  -         alyssaserangoon7            5.00  5GQg1A2jyS...fSejGV
+ 466  -         ameliamanhattan79           5.00  5E1ainUszv...eBFfLB
+ 465  -         ameliamiller0c              5.00  5DeiAVdY3N...m1nBBL
+ 464  -         ameliapackers23             5.00  5Gzqv6ai8R...2wpnDd
+ 463  -         angga41persebaya            5.00  5E1tciZESW...vTqoEE
+ 462  -         angga57salak                5.00  5Eyw5LnNR4...gPcqaV
+ 461  -         anggaabadi                  5.00  5EXnvQkTMr...vJppjW
+ 460  -         anggadurian                 5.00  5F7QEFsQrK...84K7Kd
+ 459  -         anggakapuas                 5.00  5DHf14SSzT...tzYpJJ
+ 458  -         anggatoba9                  5.00  5CMMMGPQt1...ckUv8j
+ 457  -         anggaxenia67                5.00  5G2sfxtzQ4...7mcNQJ
+ 456  -         anggrekabadi                5.00  5HDrGweyo1...v9hy3h
+ 455  -         anggrekagung                5.00  5DPqkuo2BT...D9KXgW
+ 454  -         anggrekampuh                5.00  5CqmpzomKx...Dxj7RG
+ 453  -         anggrekbermartabat          5.00  5Fq8hWx1gi...qmSav3
+ 452  -         anggrekbertuah              5.00  5HWF3nBN7d...1s6Sp8
+ 451  -         anggrekberwibawa            5.00  5FxViUfgd6...NKjBxQ
+ 450  -         anggrekbestari              5.00  5FnMTjP6eX...y2t7Bk
+ 449  -         anggrekbuana                5.00  5CGEbGoT76...WPf4X3
+ 448  -         anggrekcahaya               5.00  5CMKesrNhD...QsxiBo
+ 447  -         anggrekcipta                5.00  5CZk1C2iFH...exANkv
+ 446  -         anggrekdharma               5.00  5GGyTCvsBS...8nsAHK
+ 445  -         anggrekintan                5.00  5FqbKpXhxZ...6X9FFa
+ 444  -         anggrekjaya                 5.00  5Fe8nMdwVe...46FRHQ
+ 443  -         anggrekkarsa                5.00  5GNAS3MQoE...VbBVqG
+ 442  -         anggrekkarya                5.00  5Ev7wsXcSa...wW8a4G
+ 441  -         anggrekkencana              5.00  5GYRPoehAu...9g1Sn8
+ 440  -         anggrekkesuma               5.00  5EjXYapYCQ...sDvm4a
+ 439  -         anggrekkokoh                5.00  5E1tc6dz77...GHEi3m
+ 438  -         anggrekkusuma               5.00  5CviYv7GQ1...sSVaBE
+ 437  -         anggrekluhur                5.00  5FnLqiQVp4...JCj93f
+ 436  -         anggrekmahardika            5.00  5GCcaJrMv9...76HT69
+ 435  -         anggrekmakmur               5.00  5CCrAHRjMh...k5Zdgn
+ 434  -         anggrekmandiri              5.00  5DXGFTn1FE...HF6YoU
+ 433  -         anggrekmantap               5.00  5FEXSrBPop...5RrA1L
+ 432  -         anggrekmegah                5.00  5CXnrEMVtY...WrH4NK
+ 431  -         anggreknegara               5.00  5DPp27oH76...WxPRSv
+ 430  -         anggreknirwana              5.00  5DsiypU5gw...UtZ2RC
+ 429  -         anggreknusa                 5.00  5G1Wyezb4Y...35NBMS
+ 428  -         anggrekperdana              5.00  5FhR82F5f3...vdGrGd
+ 427  -         anggrekperkasa              5.00  5Gst77YcFP...GB9LnK
+ 426  -         anggrekpermata              5.00  5DPmaJjtiF...6Un7jn
+ 425  -         anggrekpersada              5.00  5FR1ktLM4g...vVfduR
+ 424  -         anggrekperwira              5.00  5F9thJPMWE...ZYXSEw
+ 423  -         anggrekpraja                5.00  5Ef5UgSXqo...T5ReQJ
+ 422  -         anggrekprima                5.00  5CLe7urcAX...zhM4rA
+ 421  -         anggrekratna                5.00  5ECn55H6NP...vpX2Xq
+ 420  -         anggreksakti                5.00  5Cz3tFSAVf...ppwr86
+ 419  -         anggreksatria               5.00  5EeKJYDCss...cDyfTG
+ 418  -         anggreksentana              5.00  5FEtqA3wz7...4SmogY
+ 417  -         anggreksentosa              5.00  5EnE7TvzC3...21gSqj
+ 416  -         anggreksurya                5.00  5FBixPWXK3...xwy5Rt
+ 415  -         anggrektangguh              5.00  5FHac7PKA4...W1yfeo
+ 414  -         anggrekteguh                5.00  5HZ6DJJFPk...9iiZee
+ 413  -         anggrekunggul               5.00  5FhZ63jKhw...SqzWo2
+ 412  -         anggrekwijaya               5.00  5G13TyJu9r...xcDmrz
+ 411  -         anggrekwira                 5.00  5GR8iw3Cgo...VzQR3N
+ 410  -         anggrekyudha                5.00  5DFvzMjs81...PH1YLV
+ 409  -         anggrekzamrud               5.00  5FbV1Fs7qA...d7rYtZ
+ 408  -         angkasaabadi                5.00  5E5DeWiUA8...wK3fhj
+ 407  -         angkasaampuh                5.00  5Gzdxe8E6Z...KGXmHz
+ 406  -         angkasaberdaya              5.00  5HThwXVM2r...PRsENR
+ 405  -         angkasaberdikari            5.00  5C5oysJ3hR...YJVbCF
+ 404  -         angkasaberjaya              5.00  5DhPebzBwo...AEqp8i
+ 403  -         angkasabermartabat          5.00  5EWKXPCGHb...LBZ6aE
+ 402  -         angkasabertuah              5.00  5DfNB3VVbD...eREcJ9
+ 401  -         angkasaberwibawa            5.00  5Fno85HBFR...Gmi2Na
+ 400  -         angkasabestari              5.00  5EeDymxuS7...Xc5CHS
+ 399  -         angkasabudiman              5.00  5DehuBtRoi...3CB629
+ 398  -         angkasacahaya               5.00  5EeEEYqUCZ...DY1k4s
+ 397  -         angkasacipta                5.00  5HbSE3NeE6...57RW85
+ 396  -         angkasadelima               5.00  5GemFpf5rm...kj4nGk
+ 395  -         angkasadharma               5.00  5HBsPpvWcG...cXnm59
+ 394  -         angkasagemilang             5.00  5H1gX59q9M...Fo5Yv8
+ 393  -         angkasaindah                5.00  5G6XLWfX4e...wo2u3P
+ 392  -         angkasakarsa                5.00  5FNaju8ZEZ...B8hzPq
+ 391  -         angkasakarya                5.00  5EyMTcJ1G3...gP53GC
+ 390  -         angkasakencana              5.00  5Haf3SggeY...XS7CQj
+ 389  -         angkasakesuma               5.00  5GTdgwQPum...5Gz15e
+ 388  -         angkasakokoh                5.00  5GpCjEe2Wp...qUCz4e
+ 387  -         angkasakusuma               5.00  5HKPg3y3eC...vCMZEf
+ 386  -         angkasaluhur                5.00  5Dw4JesyXc...jHEpf5
+ 385  -         angkasamakmur               5.00  5GBZHcUScx...v4Y2ZV
+ 384  -         angkasamandiri              5.00  5GMte3kTT8...jmCVmB
+ 383  -         angkasamantap               5.00  5H8hBmvGEq...5op5ey
+ 382  -         angkasamegah                5.00  5F6g1kMimN...Hp2r2r
+ 381  -         angkasamerdeka              5.00  5GKNFh2Rba...araQVH
+ 380  -         angkasamulia                5.00  5FWpGVZf1z...pQ9Ufv
+ 379  -         angkasanagari               5.00  5E4nRKgUZd...MdDqAs
+ 378  -         angkasanegara               5.00  5HN7wdfcWS...GXS6WR
+ 377  -         angkasanirwana              5.00  5CV28MfU7x...3QRpw1
+ 376  -         angkasanusa                 5.00  5GH7dAwyoV...3N14vq
+ 375  -         angkasaperdana              5.00  5GnFvudDm7...wpSvPr
+ 374  -         angkasaperkasa              5.00  5ENV7hmzFc...m8JN6w
+ 373  -         angkasapermai               5.00  5FxajC4Ut2...GzGTqJ
+ 372  -         angkasapermata              5.00  5GGz74vAhX...3znZ8P
+ 371  -         angkasapertala              5.00  5Et49F63Zi...1B9Tg2
+ 370  -         angkasaperwira              5.00  5HpGqPeo1G...uPcYbo
+ 369  -         angkasaprima                5.00  5FWyx586TD...ixHCBT
+ 368  -         angkasaratna                5.00  5E6ze6ihVV...DpCNC3
+ 367  -         angkasasakti                5.00  5Dz2GZzMN2...S4F755
+ 366  -         angkasasejati               5.00  5DcJQ41x8p...Kc4isW
+ 365  -         angkasasentana              5.00  5ERtLRW4vq...1yjdZS
+ 364  -         angkasasentosa              5.00  5FLQTTJrkR...7LUfbE
+ 363  -         angkasatangguh              5.00  5Gwxj4DCG6...YmA998
+ 362  -         angkasateguh                5.00  5ChRvrftBD...CyoBwZ
+ 361  -         angkasaunggul               5.00  5FAHueTji9...Y5wCRP
+ 360  -         angkasautama                5.00  5H4LPcFB1z...H28uEn
+ 359  -         angkasawira                 5.00  5F1RmcXump...Dwv7jr
+ 358  -         anisa79santoso              5.00  5CMRSZEChM...66fGaU
+ 357  -         anisabeat                   5.00  5Fg2QQ3moN...ER1t4z
+ 356  -         anisapersija0c              5.00  5GCiri1E3K...fWKuUz
+ 355  -         anisasaputra71              5.00  5Dngaiv3cA...4hKLdJ
+ 354  -         anisatoba                   5.00  5HHGfBgwGC...VcjqCX
+ 353  -         anita64innova               5.00  5GUuSJiGfv...w5GdEz
+ 352  -         anitabeat50                 5.00  5GsPPXorpe...wr5NZL
+ 351  -         anitarinjani74              5.00  5HE9L7nYYp...4Lzr1S
+ 350  -         anitawijaya                 5.00  5EaBq5rDLc...DtUV8K
+ 349  -         anna17schmidt               5.00  5HYbBjpm6u...pPLyBH
+ 348  -         anna67falke                 5.00  5EtXtRt4Cu...96LqgQ
+ 347  -         annahamburgd7               5.00  5HYifur1b3...J47i6a
+ 346  -         annamunchen17               5.00  5EHQ2bq11j...eoQEsB
+ 345  -         anoaberdaya                 5.00  5CSrCPLGUV...VAaSAa
+ 344  -         anoaberjaya                 5.00  5DcfyCCUFR...7gVJ1g
+ 343  -         anoabermartabat             5.00  5DRw8ZAaZG...yd5xqn
+ 342  -         anoabertuah                 5.00  5CXjBpsTGs...DYRs27
+ 341  -         anoaberwibawa               5.00  5Dkwh9uYtu...wcieoB
+ 340  -         anoabuana                   5.00  5EX4eWpVfT...XLgSm8
+ 339  -         anoabudiman                 5.00  5Dqx7CZd2X...jauzLn
+ 338  -         anoacahaya                  5.00  5HBcgXFcNw...LgcFYH
+ 337  -         anoacemerlang               5.00  5FZLoyZSKq...zoRf5r
+ 336  -         anoacipta                   5.00  5CPdxNLBpg...84nxyz
+ 335  -         anoadelima                  5.00  5HHD63dAao...wquqJC
+ 334  -         anoadewatabenteng           5.00  5Ch86u9XkL...CgHXZy
+ 333  -         anoadewataberdaulat         5.00  5HDrp7VwFQ...UnA5di
+ 332  -         anoadewatacemerlang         5.00  5HdHNRTMa9...sCB5ja
+ 331  -         anoadewatadigdaya           5.00  5DoMrau7TU...YeaKUY
+ 330  -         anoadewatakencana           5.00  5FNxNVHd3F...RFfE8D
+ 329  -         anoadewataksatria           5.00  5CGNZAn2RC...DiEnV9
+ 328  -         anoadewataluhur             5.00  5FCKU9ZgHs...iQSCET
+ 327  -         anoadewatamahkota           5.00  5HPE9Tmfwr...kN3jpx
+ 326  -         anoadewatamakmur            5.00  5Dz3mBoV56...sM5c3D
+ 325  -         anoadewatamandraguna        5.00  5FgQTmLfJz...Kr4u5a
+ 324  -         anoadewatamulia             5.00  5EhGbc4S8f...zrDMbr
+ 323  -         anoadewataperisai           5.00  5GtKBfaYYp...uoA34j
+ 322  -         anoadewataperkasa           5.00  5CsKY16EEd...C6YHAZ
+ 321  -         anoadewatasejahtera         5.00  5DSZt3wke2...VCindX
+ 320  -         anoadewatasinggasana        5.00  5FNRjRNkgV...MakrZz
+ 319  -         anoadewatautama             5.00  5FgoRqV6mQ...ggJygu
+ 318  -         anoadharma                  5.00  5CqhtPwMjG...xaNE9k
+ 317  -         anoagemilang                5.00  5H16Ctmoo9...RC9e9X
+ 316  -         anoaindah                   5.00  5D7bg1K7LH...tBeWZL
+ 315  -         anoaintan                   5.00  5FsW5Z4YxD...63NWLG
+ 314  -         anoajaya                    5.00  5CA3n6UP3f...hPGozs
+ 313  -         anoakarsa                   5.00  5CwdQ3E3wa...uz4Qxw
+ 312  -         anoakencana                 5.00  5ENZJAbiYS...v31NsN
+ 311  -         anoakokoh                   5.00  5FL87KTkgB...AhNu6U
+ 310  -         anoakusuma                  5.00  5GvYXJdufa...NEQ2x5
+ 309  -         anoaluhur                   5.00  5DfHiVsTnJ...vfJb5X
+ 308  -         anoamahardika               5.00  5GKXf9573W...Dkt7JZ
+ 307  -         anoamakmur                  5.00  5Gj7vsckqB...SkpqNM
+ 306  -         anoamandiri                 5.00  5E7Ejd1Ps6...t5ovDo
+ 305  -         anoamantap                  5.00  5D9ng22LT2...r5mtcy
+ 304  -         anoamegah                   5.00  5Di6yn9a9S...YzLWeU
+ 303  -         anoamerdeka                 5.00  5GprPJwPah...eBfqqa
+ 302  -         anoamulia                   5.00  5EHvkAsQ1V...DYzrJL
+ 301  -         anoamustika                 5.00  5DJcVpjL13...smk7S7
+ 300  -         anoanegara                  5.00  5FCiVJGjWU...6CAo4c
+ 299  -         anoanirwana                 5.00  5HSzxG1HxW...kNaDAa
+ 298  -         anoaperdana                 5.00  5DqwBZ8Lds...Xb7P92
+ 297  -         anoaperkasa                 5.00  5DSCAZoQbf...FZeNqG
+ 296  -         anoapermai                  5.00  5HKY9vYf7V...kJ1cR6
+ 295  -         anoapermata                 5.00  5GRKZAZqfT...eJwXtC
+ 294  -         anoapersada                 5.00  5DLAMWz1y2...yH4HmM
+ 293  -         anoapertala                 5.00  5GWYrWWUJg...kuFQqj
+ 292  -         anoaperwira                 5.00  5HNJvjq4SW...qNsn9N
+ 291  -         anoapraja                   5.00  5Dm2PH7TeL...Z24vzY
+ 290  -         anoaratna                   5.00  5DJXDZsZM8...qMhn6b
+ 289  -         anoasakti                   5.00  5D9osJMSsX...kSpFM8
+ 288  -         anoasatria                  5.00  5HjLM9qt8f...yit8NH
+ 287  -         anoasejati                  5.00  5CSRsDHZ2E...DEjyh4
+ 286  -         anoasentana                 5.00  5Eccsw5c6D...8E7pkK
+ 285  -         anoasurya                   5.00  5E4iD1WkLK...XTmMkP
+ 284  -         anoatangguh                 5.00  5DJ1G3L1p4...qQPCDR
+ 283  -         anoateguh                   5.00  5GQUQiueTr...D9vv4C
+ 282  -         anoaunggul                  5.00  5FC6J5A7W1...w6NiQu
+ 281  -         anoautama                   5.00  5CcEJ3Vdvh...pAeQkP
+ 280  -         anoawijaya                  5.00  5FLRRktX5x...db2wYH
+ 279  -         anoayudha                   5.00  5GwxVPqv67...ENmLCV
+ 278  -         antarejaabadi               5.00  5GnQz8muB5...iqMJtv
+ 277  -         antarejaagung               5.00  5FQ3iVHT6z...g9YrnL
+ 276  -         antarejaberdaulat           5.00  5FQTRxa9s5...a9hGAe
+ 275  -         antarejaberdikari           5.00  5GxfxtuAx3...KKVjbv
+ 274  -         antarejaberjaya             5.00  5H6eMLBBjG...qbVypy
+ 273  -         antarejabermartabat         5.00  5ETkkJUUFp...63SmW4
+ 272  -         antarejabertuah             5.00  5Hax3BgQ9a...7gVMsA
+ 271  -         antarejabestari             5.00  5D1pdyfwYf...GYU35i
+ 270  -         antarejabuana               5.00  5Fegsx1tdM...g6fXwD
+ 269  -         antarejabudiman             5.00  5CyDhpmjX8...Jt6G3P
+ 268  -         antarejacemerlang           5.00  5Df9jRSHHn...JLCt54
+ 267  -         antarejadelima              5.00  5Fuszp3HMr...D8rzkt
+ 266  -         antarejadigdaya             5.00  5DV9xvWVCe...2AtEuL
+ 265  -         antarejagemilang            5.00  5GsNCAUXd1...4qTdGo
+ 264  -         antarejaindah               5.00  5Evc3ztnHV...H88Yas
+ 263  -         antarejaintan               5.00  5FsVwRBXYW...aFFLhG
+ 262  -         antarejajaya                5.00  5HS1vPpHBa...pzUQF4
+ 261  -         antarejakarsa               5.00  5HYA4fXzdC...QFfyqC
+ 260  -         antarejakarya               5.00  5Dem1JU5zv...jCYint
+ 259  -         antarejakencana             5.00  5GYdRgAy4F...69VUxU
+ 258  -         antarejakeris               5.00  5FdZb345HN...As8sb4
+ 257  -         antarejakesuma              5.00  5CXvD4PgzD...aYCmSj
+ 256  -         antarejakokoh               5.00  5E7odPboWX...rxaNtB
+ 255  -         antarejaksatria             5.00  5CoFaiesSn...PdTgA8
+ 254  -         antarejakusuma              5.00  5Df69brRKV...a93ycV
+ 253  -         antarejamakmur              5.00  5EsyGMMNqg...CJ3sm2
+ 252  -         antarejamandiri             5.00  5ELZzofUeJ...bhtou3
+ 251  -         antarejamandraguna          5.00  5Gdxn8Ls8w...2k8WMA
+ 250  -         antarejamantap              5.00  5CLjRcHngi...AFY6m2
+ 249  -         antarejamegah               5.00  5H3ipFJZ3P...LpoY3s
+ 248  -         antarejamerdeka             5.00  5FJE1FiYXn...fshBaz
+ 247  -         antarejamustika             5.00  5FyEXiVtsp...7vvD9J
+ 246  -         antarejanagari              5.00  5EkVN2rTUg...tGHfvp
+ 245  -         antarejanegara              5.00  5C5i2WsVkf...7gXfuS
+ 244  -         antarejanusa                5.00  5DXeyN6xK3...aLdEFZ
+ 243  -         antarejapedang              5.00  5H9SKBywgg...vXnqNG
+ 242  -         antarejaperdana             5.00  5D2q4cH9sx...PjVXwn
+ 241  -         antarejaperkasa             5.00  5FhbRBTj2U...mqWFqp
+ 240  -         antarejapermai              5.00  5D7bM7eKbw...GpYSjf
+ 239  -         antarejapermata             5.00  5EPHz3g4HS...iJiJXY
+ 238  -         antarejapertala             5.00  5FtD7jKmLg...4mEDeJ
+ 237  -         antarejaperwira             5.00  5DqjsNd6BN...fvZbUU
+ 236  -         antarejapraja               5.00  5ERxSJfbGE...qVCMZz
+ 235  -         antarejaprima               5.00  5EZ7F6jhTC...zk6hqs
+ 234  -         antarejasakti               5.00  5HGnaSF2RD...xoKivF
+ 233  -         antarejasatria              5.00  5G1PsuiqLs...u8aLPT
+ 232  -         antarejasejahtera           5.00  5HfqTpqnds...FCYfUU
+ 231  -         antarejasejati              5.00  5CiEQydEnM...LJLipo
+ 230  -         antarejasurya               5.00  5DNnA3WNkR...3HUWVv
+ 229  -         antarejatangguh             5.00  5DexkxmDdZ...huhzUz
+ 228  -         antarejateguh               5.00  5CzJY2f846...USKfe2
+ 227  -         antarejaunggul              5.00  5D4i4QV91c...mg8zNT
+ 226  -         antarejautama               5.00  5GmxaB6MFv...1DkXgs
+ 225  -         antarejawibawa              5.00  5GzFC2nDTi...LLTyW5
+ 224  -         antarejawijaya              5.00  5DtgKPFECE...GBGXmP
+ 223  -         antarejawira                5.00  5FxWBLjAp7...FRuVf9
+ 222  -         antarejayudha               5.00  5DcNXbPerJ...SWf3Tf
+ 221  -         antarejazamrud              5.00  5Ec2AtNnNV...VGuhy7
+ 220  -         anton41rhein                5.00  5GjFwpLv2p...UNVNGu
+ 219  -         antonbayern83               5.00  5FRtoJ8EbE...8pvP7U
+ 218  -         antonerdbeere               5.00  5H69W3Bhrs...DK4rMU
+ 217  -         antonhoffmann               5.00  5GvYRzkhVj...MRwv55
+ 216  -         antonkirsche8d              5.00  5HbrmL1BBr...b1mQPH
+ 215  -         antonkrause7                5.00  5EbexJPDfr...qWQU65
+ 214  -         apexbestari                 5.00  5Dg4XsXzMy...jyLBLc
+ 213  -         apexbintang                 5.00  5CNyiKQ9A4...VoiV8t
+ 212  -         apexbradford                5.00  5F7UgtvtAd...Shhtuw
+ 211  -         apexbriggs                  5.00  5EC73wLskL...1xghuo
+ 210  -         apexcarrington              5.00  5DK6mut6Ey...aLd1Re
+ 209  -         apexchapman                 5.00  5HH63UjA54...eQamRM
+ 208  -         apexcheng                   5.00  5DLg7gQHBQ...q5LBYm
+ 207  -         apexcrawford                5.00  5GJR38mHJA...aC5uuk
+ 206  -         apexcross                   5.00  5Fxob3MBjx...nxgytH
+ 205  -         apexellis                   5.00  5D7mkTQAds...xfZaUL
+ 204  -         apexgemilang                5.00  5G8GQV3WuV...gXjE49
+ 203  -         apexgoh                     5.00  5HLb9gnMsi...DnNaWn
+ 202  -         apexharmoni                 5.00  5GV7TMxsT7...McsKM9
+ 201  -         apexhollis                  5.00  5CJhtB6Tsd...2nqokW
+ 200  -         apexlee                     5.00  5FydNMr5qL...8FgkT2
+ 199  -         apexlim                     5.00  5EdZiUU4eV...SFUiTx
+ 198  -         apexmegah                   5.00  5HdZ9S1tFB...3pdA6q
+ 197  -         apexmercer                  5.00  5D5siDDapX...DfV43K
+ 196  -         apexmontgomery              5.00  5EKNaSVZtN...S3g7mm
+ 195  -         apexng                      5.00  5Ec3ewj8uL...kA6Qmj
+ 194  -         apexpalmer                  5.00  5EgLWqPKV7...G2nLEV
+ 193  -         apexpierce                  5.00  5EJ7YJ4zHM...s9q3CH
+ 192  -         apexprescott                5.00  5DFTmuu2A7...oY74rW
+ 191  -         apexsaujana                 5.00  5HFdHqri6x...QkVd7e
+ 190  -         apexsejahtera               5.00  5DCcj6C82Q...2aL4oX
+ 189  -         apexsentosa                 5.00  5FR4okbid8...GY6L6f
+ 188  -         apexsinclair                5.00  5EN9PbqySY...TbveQr
+ 187  -         apexteo                     5.00  5HRtD9Bfx7...G2y9ZJ
+ 186  -         apexthornton                5.00  5CfjfgCUvQ...VCr8D9
+ 185  -         apexvance                   5.00  5GfDYxoA4p...t7PRm2
+ 184  -         apexwawasan                 5.00  5Ck4Nwid9z...orQHeB
+ 183  -         apexwinchester              5.00  5HdsUycSgq...buj4Y3
+ 182  -         apfelerik                   5.00  5ENbr88m9g...5ZXLKn
+ 181  -         appledaniel                 5.00  5HfV4pPFeE...4uBj5E
+ 180  -         appledylan                  5.00  5DiUCQmzCx...uwmxoM
+ 179  -         appleisabella               5.00  5FE9tfmpkN...zVywB7
+ 178  -         appleowen                   5.00  5FNLNHfWGy...jyrhFY
+ 177  -         aremalestari                5.00  5GS9dNHPko...6whnBv
+ 176  -         aremarina                   5.00  5HCRgREtJ5...aW145B
+ 175  -         aremasurya                  5.00  5GQ69CJmQr...TunmTB
+ 174  -         aria92hawk                  5.00  5DDJcSNdAu...KpQUR2
+ 173  -         ariabison9f                 5.00  5FGykBfePo...vjy6sB
+ 172  -         ariablueberry               5.00  5HDfGu6j56...a2zbR9
+ 171  -         ariacampbell89              5.00  5HXrNkLSVe...em6C6M
+ 170  -         ariamiami                   5.00  5GPVqY17Lz...5mVikN
+ 169  -         ariefsaputra07              5.00  5CuRpPMrqn...2Q2P7Z
+ 168  -         ariefvariod1                5.00  5Fota6gtGD...efikgB
+ 167  -         ariefxenia48                5.00  5GrRqsQx2v...nqgVNj
+ 166  -         ariflestaride               5.00  5DZkh39sBS...wnhkBQ
+ 165  -         arifpersib                  5.00  5HXWGQwX3C...nLegvr
+ 164  -         arjunaabadi                 5.00  5CaDdMJASr...dQm9ub
+ 163  -         arjunaagung                 5.00  5DKm6nLBuV...Wbf68B
+ 162  -         arjunaampuh                 5.00  5H65r1iUzv...SrmXU7
+ 161  -         arjunabenteng               5.00  5DyGR3vxaa...nrveAH
+ 160  -         arjunaberdaulat             5.00  5H7VsyS9L7...UtJw8K
+ 159  -         arjunaberdaya               5.00  5CG6S6RFcu...tt2rne
+ 158  -         arjunaberjaya               5.00  5FnZxAuUQj...ZKwPrB
+ 157  -         arjunabermartabat           5.00  5FNP8sVyGW...fiL13w
+ 156  -         arjunabertuah               5.00  5DMAab4sf8...hgYYN2
+ 155  -         arjunaberwibawa             5.00  5C5JTx1zi2...LBq4Tm
+ 154  -         arjunabestari               5.00  5GEnQ6s6Kc...TJ1pYd
+ 153  -         arjunabudiman               5.00  5EbfqXnfPU...n3YHaH
+ 152  -         arjunacahaya                5.00  5DJ1Fi4PPW...rxqPQJ
+ 151  -         arjunacemerlang             5.00  5FC2ohTw5x...qdUJEV
+ 150  -         arjunacipta                 5.00  5ECw8EU9Wx...a3QAVk
+ 149  -         arjunadelima                5.00  5DtWvtBpns...nFcfX7
+ 148  -         arjunadharma                5.00  5D4YzbM2MU...K3CxLu
+ 147  -         arjunadigdaya               5.00  5FFSrfMhTd...iqXEwx
+ 146  -         arjunagemilang              5.00  5GRij9XGhr...Aw4pGf
+ 145  -         arjunaindah                 5.00  5H95Ddykv8...VhLfTe
+ 144  -         arjunaintan                 5.00  5D8BxAMk4w...dH7M7Y
+ 143  -         arjunajaya                  5.00  5DrSQmQsa2...JUyqu5
+ 142  -         arjunakarya                 5.00  5DhSW1JEur...eNF7rz
+ 141  -         arjunakencana               5.00  5CAUdZyLWp...UXmLz4
+ 140  -         arjunakeris                 5.00  5ESCpauHUN...GJJxYD
+ 139  -         arjunakokoh                 5.00  5D7gzgqVFN...XvkKZE
+ 138  -         arjunaksatria               5.00  5ChtMPzJ3v...79j7Kc
+ 137  -         arjunakusuma                5.00  5En96fJvqk...mZZfSM
+ 136  -         arjunaluhur                 5.00  5EyjonnZcd...uaQchM
+ 135  -         arjunamakmur                5.00  5EwT7DCa2S...gABouD
+ 134  -         arjunamandiri               5.00  5DjtNQa8TH...w3qmER
+ 133  -         arjunamandraguna            5.00  5Ezz5YfDDA...FU2fZ4
+ 132  -         arjunamantap                5.00  5G9X5fvL7R...FR7PHs
+ 131  -         arjunamegah                 5.00  5E7oksDGhK...L7bQHq
+ 130  -         arjunamulia                 5.00  5G65GNA1Qy...wRRsWG
+ 129  -         arjunamustika               5.00  5HQiezoixm...fe1nSe
+ 128  -         arjunanagari                5.00  5EewrzJHyk...Pb6ZZw
+ 127  -         arjunanirwana               5.00  5Cm17zcYfe...tZYTkf
+ 126  -         arjunapembina               5.00  5DiXYqEu2X...YEwmL6
+ 125  -         arjunaperisai               5.00  5GGVLTNyME...p6PEAU
+ 124  -         arjunaperkasa               5.00  5GbxokpqKQ...GoLHqQ
+ 123  -         arjunapermai                5.00  5G3UjfiWNf...nAo9rY
+ 122  -         arjunapermata               5.00  5Hj2RLWAY8...eex9s3
+ 121  -         arjunaperwira               5.00  5C8ToJB4jS...h3dyqn
+ 120  -         arjunaprima                 5.00  5GsvFsdWHU...W1AZVu
+ 119  -         arjunaratna                 5.00  5CiPxcL4d6...RhNpeG
+ 118  -         arjunasatria                5.00  5He6goiTbp...jMJ6c6
+ 117  -         arjunasejahtera             5.00  5CTB64zZMW...M5QYPD
+ 116  -         arjunasejati                5.00  5F9XT8Pak5...TzJEjU
+ 115  -         arjunasentana               5.00  5CwFJRDkXE...uukDDf
+ 114  -         arjunasentosa               5.00  5Fc8vq6cEF...wvk9iM
+ 113  -         arjunasinggasana            5.00  5C8A4zCab1...rAP3kG
+ 112  -         arjunasurya                 5.00  5DCQBf1ucE...M1Gc53
+ 111  -         arjunatangguh               5.00  5GUJ8V9eo4...qVZ9xL
+ 110  -         arjunateguh                 5.00  5Hg9kTP2Xr...BYtFdK
+ 109  -         arjunaunggul                5.00  5CtsM3mNUF...2Rr7gM
+ 108  -         arjunautama                 5.00  5F5RUSez9T...qbFCDa
+ 107  -         arjunawijaya                5.00  5H1ETQFoeT...Q72JSW
+ 106  -         arjunawira                  5.00  5DZzpLizvi...geSUDH
+ 105  -         arjunayudha                 5.00  5ERrrg6zgq...rJG11x
+ 104  -         aubrey24broncos             5.00  5CdfPwZBQh...5D188w
+ 103  -         aubrey37chiefs              5.00  5CUB42oPWu...CcpSvg
+ 102  -         aubreyallen                 5.00  5DYmAba5DC...kxh9hR
+ 101  -         aubreyanderson83            5.00  5GppA98Av4...k5p4Qq
+ 100  -         aubreymustangf3             5.00  5Gu2vcCNNb...VXSCJn
+  99  -         aubreyseahawks56            5.00  5GX4LgppvP...aEm44x
+  98  -         aubreywolf                  5.00  5DRBXuRQAi...QdZKx9
+  97  -         aubreyyankees11             5.00  5HToFdFkHy...HBUExi
+  96  -         audifinn                    5.00  5HVudxMC8s...ZoogHj
+  95  -         audipaul                    5.00  5GEmNVGUxs...CmpMvX
+  94  -         auroraabadi                 5.00  5HLZneRqej...xhiyzv
+  93  -         auroracahaya                5.00  5GQJPjgRxs...hAg2qZ
+  92  -         auroracemerlang             5.00  5GnxWwqWty...tbPftz
+  91  -         auroragemilang              5.00  5DbwiqBsWn...1jHajD
+  90  -         aurorajaya                  5.00  5F4Mp3kVB2...wnrUfq
+  89  -         aurorakhoo                  5.00  5EkfaiiV8B...d7Rju9
+  88  -         auroralee                   5.00  5FWcf5f3iX...iYtuT4
+  87  -         auroramakmur                5.00  5HGjdo7k7P...BedQdu
+  86  -         auroramegah                 5.00  5D6HoFRPQr...beX91q
+  85  -         auroramerdeka               5.00  5Haj15Hs1Q...oBVkAd
+  84  -         aurorang                    5.00  5EniGyzN9o...jdrwyD
+  83  -         auroraong                   5.00  5DsxD4fyKq...s8HnyX
+  82  -         auroraperdana               5.00  5DBBee9KeU...a9LcXL
+  81  -         aurorasuria                 5.00  5FkLGqjAT3...uJTHTV
+  80  -         aurorateo                   5.00  5GpuuMgrib...hPAJhE
+  79  -         auroraterbilang             5.00  5F8WS1YbAR...JFqGh6
+  78  -         auroraunggul                5.00  5HKnTDYoD4...fkms4B
+  77  -         aurorawawasan               5.00  5GZgWXbnfL...iGRQwH
+  76  -         austin22cowboys             5.00  5Gsa4Eycm6...DJVMMK
+  75  -         austinalaska                5.00  5DNQCmQnMz...AAcrD3
+  74  -         austinappled3               5.00  5HSV1Zk8YT...7XftJ6
+  73  -         austincampbell75            5.00  5CQWz8KaQN...1X48T6
+  72  -         austinramirez78             5.00  5HmtszGYRZ...yFAqRt
+  71  -         ava19bronco                 5.00  5FarCfRDGH...t2BEXw
+  70  -         ava44wrangler               5.00  5DByvGtu6g...1fghNm
+  69  -         avabroncos26                5.00  5Fu5pTLd4v...puKwSb
+  68  -         avahawaii38                 5.00  5FZ66vcgYf...8Luh7R
+  67  -         avamiller7                  5.00  5FHNbRLJKM...pmKAty
+  66  -         avanzaindra                 5.00  5EDAomjcUP...g8mrkg
+  65  -         avanzawawan                 5.00  5HApyPPe4Q...n9ohUy
+  64  -         avawolf58                   5.00  5CaEiWH3fg...KjoC7b
+  63  -         avery56corvette             5.00  5EQSDboMHf...wseRdp
+  62  -         avery70blueberry            5.00  5GC1ajdxuM...qNVuRP
+  61  -         avery73viper                5.00  5HN64wze86...YLRxSx
+  60  -         ayuhartono97                5.00  5CZRah8vvL...9JXDBX
+  59  -         ayumerapic4                 5.00  5GTgdyBSsK...5ESd6y
+  58  -         ayurambutan15               5.00  5EGftCj1eg...PKEf7B
+  57  -         ayuscoopy                   5.00  5EydTzcZoW...rMGjVh
+  56  -         babirusaabadi               5.00  5F1SXPYkhe...gbEnZC
+  55  -         babirusaagung               5.00  5EcfBgs7hQ...7soE3N
+  54  -         babirusaampuh               5.00  5FNsquN1N1...XFiZW1
+  53  -         babirusaberdaya             5.00  5H4U2CArsS...Ut8Tb9
+  52  -         babirusaberdikari           5.00  5F3y1X83kS...GR4gwg
+  51  -         babirusaberjaya             5.00  5H958aQUiS...h3WHRR
+  50  -         babirusabertuah             5.00  5E9g9dJror...GqQJJD
+  49  -         babirusaberwibawa           5.00  5DPvwwj9Np...whKay2
+  48  -         babirusabestari             5.00  5Dc93LDQCy...rHFpH1
+  47  -         babirusabudiman             5.00  5FCt6KDNMj...V1UQdW
+  46  -         babirusacahaya              5.00  5FTTKjY2g5...SLNUjX
+  45  -         babirusacemerlang           5.00  5H1SLkVkom...5p7Tdh
+  44  -         babirusacipta               5.00  5D4xUph16x...vdBghF
+  43  -         babirusadelima              5.00  5FRPHPcyBs...HEXSub
+  42  -         babirusadharma              5.00  5EuwUpkvif...ngehit
+  41  -         babirusaindah               5.00  5ED6mW13vA...WQSb9F
+  40  -         babirusaintan               5.00  5FcH2RtmGA...UR5LZK
+  39  -         babirusajaya                5.00  5HYoc85DkD...QasCdw
+  38  -         babirusakarsa               5.00  5CszFpV3TY...eHLjRn
+  37  -         babirusakarya               5.00  5Dt2gJQZW8...FHXPnK
+  36  -         babirusakencana             5.00  5DDREWB9N7...dosRsJ
+  35  -         babirusakesuma              5.00  5EtQ84RG2V...mdeaYQ
+  34  -         babirusaluhur               5.00  5G8yVb4q2W...2NnNMh
+  33  -         babirusamahardika           5.00  5G4kAVeevN...3spoeG
+  32  -         babirusamakmur              5.00  5G8nCQacZK...gW3pMF
+  31  -         babirusamandiri             5.00  5CcC8AS2ko...uiHJE9
+  30  -         babirusamantap              5.00  5CMEREQK7m...9UWuW2
+  29  -         babirusamegah               5.00  5F4DcRR7hJ...tcFYY6
+  28  -         babirusamerdeka             5.00  5FWsRN5KzB...obZ3B6
+  27  -         babirusamulia               5.00  5FnurAvLN2...6aCia9
+  26  -         babirusamustika             5.00  5DRdo89ro8...SnyobR
+  25  -         babirusanagari              5.00  5DtgESUsg1...MU2wN7
+  24  -         babirusanirwana             5.00  5GhG8S5VLc...UcXtQ5
+  23  -         babirusanusa                5.00  5CFMqchGLB...noyJVA
+  22  -         babirusaperdana             5.00  5EcKhFLa93...aiybdB
+  21  -         babirusaperkasa             5.00  5FZNPU6Mu8...G5kaWy
+  20  -         babirusapermata             5.00  5G4bkMdFdj...mr1qf2
+  19  -         babirusapersada             5.00  5FWduHVoM3...BqYnMw
+  18  -         babirusapertala             5.00  5EXNurF2RY...PMrDYp
+  17  -         babirusaperwira             5.00  5Fpt2rUBMg...deLdV8
+  16  -         babirusapraja               5.00  5Fk3oG1Ce6...ow9g9T
+  15  -         babirusaprima               5.00  5FRfyebWX7...mffCZy
+  14  -         babirusasakti               5.00  5GNbALRStr...SYKLfw
+  13  -         babirusasatria              5.00  5ExtM4bbmn...ukx3B6
+  12  -         babirusasejati              5.00  5Hij89dJvB...HRVVJt
+  11  -         babirusasentana             5.00  5GLEhdsRRX...VVqBeM
+  10  -         babirusasentosa             5.00  5GmyFfoZbT...3nkhkU
+   9  -         babirusasurya               5.00  5GvJUkus7F...T1QX27
+   8  -         babirusatangguh             5.00  5G1QxKP7Sy...knzB1t
+   7  -         babirusateguh               5.00  5HQTWueGFh...V8PZ1a
+   6  -         babirusaunggul              5.00  5C8PrNMrDe...4FN4WB
+   5  -         babirusautama               5.00  5H3YzMPYQU...jzH2au
+   4  -         babirusawijaya              5.00  5DsowV92wT...7Q7Enr
+   3  -         babirusawira                5.00  5DAnEA8Pzm...iFxYRy
+   2  -         babirusazamrud              5.00  5FEhSKvzUH...u9mxNd
+   1  -         badakabadi                  5.00  5DFe6R9Zns...28DGjR
