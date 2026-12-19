@@ -1,10 +1,14 @@
-FAUCET2 | update 2026-12-19 17:09:56
-total wallet: 1000 | klaim OK: 208 | gagal: 181 | FLOP masuk: 1040.00 | hari ini: 0 OK
+FAUCET2 | update 2026-12-19 17:11:42
+total wallet: 1000 | klaim OK: 208 | gagal: 185 | FLOP masuk: 1040.00 | hari ini: 0 OK
 sumber: faucet resmi FLOP @flop-labs/sdk — folder faucet2
 terbaru di atas | bukti = tautan FLOPScan
 
 
 --- 2026-12-19 ----------------------------------------------
+  12-19 17:11  beschuetzerritter       [GAGAL]  … try 9: the faucet is busy (capacity full); about 9 more minutes...  | 752s
+  12-19 17:11  bentalabuana            [GAGAL]  The faucet's answer is unclear (Faucet request outcome unknown: TypeEr  | 749s
+  12-19 17:11  bantengwirakencana      [GAGAL]  … try 3: the faucet is busy (capacity full); about 15 more minutes...  | 278s
+  12-19 17:10  brandonchallengerb0     [GAGAL]  maks percobaan  | 506s
   12-19 17:09  bromonegara             [GAGAL]  … try 2: the faucet is busy (capacity full); about 16 more minutes...  | 178s
   12-19 17:08  bromowira               [GAGAL]  … try 7: the faucet is busy (capacity full); about 11 more minutes...  | 587s
   12-19 17:08  bimaintan               [GAGAL]  … try 6: the faucet is busy (capacity full); about 12 more minutes...  | 586s

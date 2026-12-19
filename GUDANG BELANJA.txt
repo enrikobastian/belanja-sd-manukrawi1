@@ -1,0 +1,34 @@
+GUDANG BELANJA | update 2026-12-19 17:11:11
+1 folder berisi data | 1000 wallet | 106 aksi tercatat | 65 sukses
+satu tautan untuk semua folder; rincian ada di file masing-masing folder
+
+=== RINGKAS PER FOLDER ===
+folder      wallet    aksi  sukses  tautan
+belanja1      1000     106      65  https://github.com/enrikobastian/belanja-sd-manukrawi1/blob/main/belanja1/BELANJA1.txt
+belanja2         -       0       0  belum ada data
+belanja3         -       0       0  belum ada data
+belanja4         -       0       0  belum ada data
+belanja5         -       0       0  belum ada data
+belanja6         -       0       0  belum ada data
+belanja7         -       0       0  belum ada data
+belanja8         -       0       0  belum ada data
+belanja9         -       0       0  belum ada data
+belanja10        -       0       0  belum ada data
+belanja11        -       0       0  belum ada data
+
+=== KARTU TERAKHIR (15, dengan sumber folder) ===
+  12-19 08:42  abimanyukeris           [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 08:30  abimanyukencana         [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 08:28  abimanyukesuma          [GAGAL]  BELUM CAIR - lihat respon  | sumber: belanja1
+  12-19 08:27  abimanyukesuma          [GAGAL]  BELUM CAIR - lihat respon  | sumber: belanja1
+  12-19 08:25  abimanyukarya           [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 07:54  abimanyuintan           [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 07:44  abimanyukarsa           [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 07:44  abimanyujaya            [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 07:24  abimanyudharma          [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 07:21  abimanyudigdaya         [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 07:19  abimanyugemilang        [GAGAL]  SESI DI-REFUND - jaringan tidak bayar  | sumber: belanja1
+  12-19 06:57  abimanyucipta           [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 06:41  abimanyudelima          [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 06:38  abimanyucemerlang       [SUKSES]  0.51 FLOP  | sumber: belanja1
+  12-19 06:21  abimanyucahaya          [SUKSES]  0.51 FLOP  | sumber: belanja1
